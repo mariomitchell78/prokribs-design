@@ -12,7 +12,7 @@ HERE = Path(__file__).parent
 
 OUT.mkdir(parents=True, exist_ok=True)
 canvas = json.loads((SRC / "canvas.json").read_text())
-boards = {k: v for k, v in canvas["boards"].items() if v.get("page", "dark") == "dark"}
+boards = {k: v for k, v in canvas["boards"].items() if v.get("page", "dark") == "dark" and not k.startswith("Note_")}
 notes = {k: v for k, v in canvas.get("notes", {}).items() if v.get("page", "dark") == "dark"}
 LOGOS = {"/_blob/2cfa99538905ecb4e6ce2ff6a087981a": "logo-dark.png",
          "/_blob/fa52c3e041f2a51a5a4ad20dafd9c2fc": "logo-light.png"}
