@@ -9,19 +9,19 @@
 <script src="frame.js" defer></script>
 </head>
 <body>
-<div class="pk-bar"><a href="index.html">All screens</a><span>16c Review your stay</span></div>
+<div class="pk-bar"><a href="index.html">All screens</a><span>16c Review your stay</span><button type="button" class="pk-toggle" onclick="pkSetTheme(pkTheme() === 'Light' ? 'Dark' : 'Light')">Switch to <script>document.write(pkTheme() === "Light" ? "dark" : "light")</script> mode</button></div>
 <x-dc>
 <helmet>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-<style>body{margin:0}a{color:#E8B24A;text-decoration:none}a:hover{color:#F3C873}</style>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>body{margin:0}a{color:var(--pk-accent-text);text-decoration:none}a:hover{opacity:0.85}</style>
 </helmet>
-<div style="width: 390px; height: 844px; box-sizing: border-box; background: #0E1116; color: #F4F2EE; font-family: Inter, system-ui, sans-serif; display: flex; flex-direction: column; padding: 56px 20px 30px; gap: 14px">
+<div style="{{vars}} width: 390px; height: 844px; box-sizing: border-box; background: var(--pk-bg); color: var(--pk-text); font-family: Inter, system-ui, sans-serif; display: flex; flex-direction: column; padding: 56px 20px 30px; gap: 14px">
 <div style="display: flex; align-items: center; gap: 12px">
-<a href="Trip.html" aria-label="Back" style="width: 44px; height: 44px; border-radius: 12px; background: #171B22; display: flex; align-items: center; justify-content: center; color: #F4F2EE"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"></path></svg></a>
-<h1 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 28px; text-transform: uppercase">How was your stay?</h1>
+<a href="Trip.html" aria-label="Back" style="width: 44px; height: 44px; border-radius: 12px; background: var(--pk-card); display: flex; align-items: center; justify-content: center; color: var(--pk-text)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"></path></svg></a>
+<h1 style="margin: 0; font-family: Outfit, Inter, sans-serif; font-weight: 700; letter-spacing: -0.5px; font-size: 22px">How was your stay?</h1>
 </div>
-<div style="font-size: 13px; color: #A3A9B4">Summerlin 3BR · Feb 1 to May 31</div>
-<div style="display: flex; flex-direction: column; border-radius: 16px; background: #171B22; padding: 4px 16px">
+<div style="font-size: 13px; color: var(--pk-muted)">Summerlin 3BR · Feb 1 to May 31</div>
+<div style="display: flex; flex-direction: column; border-radius: 16px; background: var(--pk-card); padding: 4px 16px">
 <sc-for list="{{cats}}" as="c" hint-placeholder-count="5">
 <div style="display: flex; align-items: center; justify-content: space-between; min-height: 52px; border-bottom: {{c.border}}">
 <span style="font-size: 14px">{{c.label}}</span>
@@ -33,22 +33,47 @@
 </div>
 </sc-for>
 </div>
-<label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; color: #A3A9B4">Public review<textarea placeholder="What should the next player know?" style="height: 96px; border-radius: 12px; border: 1px solid #2A303B; background: #171B22; color: #F4F2EE; padding: 12px; font: 400 15px Inter, sans-serif; resize: none"></textarea></label>
-<label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; color: #A3A9B4">Private note to ProKribs (optional)<textarea style="height: 64px; border-radius: 12px; border: 1px solid #2A303B; background: #171B22; color: #F4F2EE; padding: 12px; font: 400 15px Inter, sans-serif; resize: none"></textarea></label>
-<p style="margin: 0; font-size: 12px; line-height: 1.5; color: #A3A9B4">Reviews post when both you and the host submit, or after 14 days. Your review shows your first name only.</p>
-<a href="Trip.html" style="margin-top: auto; display: flex; align-items: center; justify-content: center; height: 54px; border-radius: 14px; background: #E8B24A; color: #0E1116; font-weight: 700; font-size: 16px">Submit review</a>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; color: var(--pk-muted)">Public review<textarea placeholder="What should the next player know?" style="height: 96px; border-radius: 12px; border: 1px solid var(--pk-line); background: var(--pk-card); color: var(--pk-text); padding: 12px; font: 400 15px Inter, sans-serif; resize: none"></textarea></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; color: var(--pk-muted)">Private note to ProKribs (optional)<textarea style="height: 64px; border-radius: 12px; border: 1px solid var(--pk-line); background: var(--pk-card); color: var(--pk-text); padding: 12px; font: 400 15px Inter, sans-serif; resize: none"></textarea></label>
+<p style="margin: 0; font-size: 12px; line-height: 1.5; color: var(--pk-muted)">Reviews post when both you and the host submit, or after 14 days. Your review shows your first name only.</p>
+<a href="Trip.html" style="margin-top: auto; display: flex; align-items: center; justify-content: center; height: 54px; border-radius: 14px; background: var(--pk-accent); color: var(--pk-on-accent); font-weight: 700; font-size: 16px">Submit review</a>
 </div>
 </x-dc>
-<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+<script type="text/x-dc" data-dc-script data-props='{"theme":{"editor":"enum","options":["Dark","Light"],"default":"Dark"},"$preview":{"width":390,"height":844}}'>
 class Component extends DCLogic {
-  constructor(p) { super(p); this.state = { r: [5, 5, 4, 5, 0] }; }
+  pkTheme(mode) {
+    const T = mode === 'Light' ? {
+      bg: '#F5F6F8', bar: '#FFFFFF', card: '#FFFFFF', card2: '#EEF0F3', fill: '#E3E6EA', line: '#DDE1E6', divider: '#ECEEF1',
+      text: '#0A0B0D', muted: '#5A616C', accent: '#268EF1', 'on-accent': '#000000', 'accent-text': '#1A6FC4',
+      'accent-soft': '#E3F0FD', success: '#1F8A55', 'success-soft': '#E2F5EA', warning: '#A65F00', 'warning-soft': '#FFF1DD',
+      danger: '#C0392B', 'danger-soft': '#FDE7E4', knob: '#FFFFFF', 'star-off': '#D5D9DF', overlay: 'rgba(255,255,255,0.92)'
+    } : {
+      bg: '#0A0B0D', bar: '#101215', card: '#16181C', card2: '#1E2126', fill: '#2A2E35', line: '#2A2E35', divider: '#22252B',
+      text: '#F5F7FA', muted: '#A1A8B3', accent: '#268EF1', 'on-accent': '#000000', 'accent-text': '#5AAAF5',
+      'accent-soft': '#10233A', success: '#5FD3A0', 'success-soft': '#12301F', warning: '#F5A54A', 'warning-soft': '#3A2810',
+      danger: '#FF8A80', 'danger-soft': '#3A1616', knob: '#0A0B0D', 'star-off': '#3A3F48', overlay: 'rgba(10,11,13,0.82)'
+    };
+    return Object.keys(T).map((k) => '--pk-' + k + ': ' + T[k]).join('; ') + ';';
+  }
+  pkLogo(mode) {
+    return mode === 'Light' ? 'logo-light.png' : 'logo-dark.png';
+  }
   renderVals() {
+    const mode = this.props.theme ?? 'Dark';
+    const v = this.pkVals() || {};
+    v.vars = this.pkTheme(mode);
+    v.logo = this.pkLogo(mode);
+    return v;
+  }
+
+  constructor(p) { super(p); this.state = { r: [5, 5, 4, 5, 0] }; }
+  pkVals() {
     const labels = ['Cleanliness', 'Accuracy', 'Location and commute', 'Host communication', 'Value'];
     const r = this.state.r;
     const cats = labels.map((label, i) => ({
-      label, border: i === labels.length - 1 ? '0' : '1px solid #232833',
+      label, border: i === labels.length - 1 ? '0' : '1px solid var(--pk-divider)',
       stars: [1, 2, 3, 4, 5].map((n) => ({
-        color: n <= r[i] ? '#E8B24A' : '#3A404B', aria: label + ' ' + n + ' stars',
+        color: n <= r[i] ? 'var(--pk-accent)' : 'var(--pk-star-off)', aria: label + ' ' + n + ' stars',
         pick: () => { const x = r.slice(); x[i] = n; this.setState({ r: x }); }
       }))
     }));

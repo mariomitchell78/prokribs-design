@@ -9,44 +9,69 @@
 <script src="frame.js" defer></script>
 </head>
 <body>
-<div class="pk-bar"><a href="index.html">All screens</a><span>17 Account</span></div>
+<div class="pk-bar"><a href="index.html">All screens</a><span>17 Account</span><button type="button" class="pk-toggle" onclick="pkSetTheme(pkTheme() === 'Light' ? 'Dark' : 'Light')">Switch to <script>document.write(pkTheme() === "Light" ? "dark" : "light")</script> mode</button></div>
 <x-dc>
 <helmet>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-<style>body{margin:0}a{color:#E8B24A;text-decoration:none}a:hover{color:#F3C873}</style>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>body{margin:0}a{color:var(--pk-accent-text);text-decoration:none}a:hover{opacity:0.85}</style>
 </helmet>
-<div style="width: 390px; height: 844px; box-sizing: border-box; background: #0E1116; color: #F4F2EE; font-family: Inter, system-ui, sans-serif; display: flex; flex-direction: column">
+<div style="{{vars}} width: 390px; height: 844px; box-sizing: border-box; background: var(--pk-bg); color: var(--pk-text); font-family: Inter, system-ui, sans-serif; display: flex; flex-direction: column">
 <div style="flex: 1; overflow: hidden; padding: 56px 20px 16px; display: flex; flex-direction: column; gap: 14px">
 <div style="display: flex; align-items: center; gap: 14px">
-<div style="width: 60px; height: 60px; border-radius: 50%; background: #2A303B; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 20px">MJ</div>
-<div style="display: flex; flex-direction: column; gap: 4px"><div style="font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 26px; text-transform: uppercase">Marcus J.</div><div style="display: flex; align-items: center; gap: 6px; font-size: 12px; color: #7FB2FF; font-weight: 600"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"></path></svg>Verified player · Active roster</div></div>
+<div style="width: 60px; height: 60px; border-radius: 50%; background: var(--pk-fill); display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 20px">MJ</div>
+<div style="display: flex; flex-direction: column; gap: 4px"><div style="font-family: Outfit, Inter, sans-serif; font-weight: 700; letter-spacing: -0.5px; font-size: 21px">Marcus J.</div><div style="display: flex; align-items: center; gap: 6px; font-size: 12px; color: var(--pk-accent-text); font-weight: 600"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"></path></svg>Verified player · Active roster</div></div>
 </div>
-<a href="HostHome.html" style="display: flex; align-items: center; justify-content: space-between; padding: 12px 14px; border-radius: 14px; background: #171B22; border: 1px solid #2A303B; color: #F4F2EE; font-size: 14px; font-weight: 600">Switch to hosting<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#E8B24A" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M7 7h11l-3-3M17 17H6l3 3"></path></svg></a>
-<div style="display: flex; flex-direction: column; border-radius: 16px; background: #171B22; padding: 0 16px">
+<a href="HostHome.html" style="display: flex; align-items: center; justify-content: space-between; padding: 12px 14px; border-radius: 14px; background: var(--pk-card); border: 1px solid var(--pk-line); color: var(--pk-text); font-size: 14px; font-weight: 600">Switch to hosting<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--pk-accent-text)" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M7 7h11l-3-3M17 17H6l3 3"></path></svg></a>
+<div style="display: flex; flex-direction: column; border-radius: 16px; background: var(--pk-card); padding: 0 16px">
 <sc-for list="{{rowsA}}" as="r" hint-placeholder-count="5">
-<a href="{{r.href}}" style="display: flex; align-items: center; gap: 12px; min-height: 48px; border-bottom: {{r.border}}; color: #F4F2EE; font-size: 14px"><span style="flex: 1">{{r.label}}</span><span style="font-size: 13px; color: #A3A9B4">{{r.value}}</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#A3A9B4" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg></a>
+<a href="{{r.href}}" style="display: flex; align-items: center; gap: 12px; min-height: 48px; border-bottom: {{r.border}}; color: var(--pk-text); font-size: 14px"><span style="flex: 1">{{r.label}}</span><span style="font-size: 13px; color: var(--pk-muted)">{{r.value}}</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--pk-muted)" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg></a>
 </sc-for>
 </div>
-<div style="display: flex; flex-direction: column; border-radius: 16px; background: #171B22; padding: 0 16px">
+<div style="display: flex; flex-direction: column; border-radius: 16px; background: var(--pk-card); padding: 0 16px">
 <sc-for list="{{rowsB}}" as="r" hint-placeholder-count="3">
-<a href="{{r.href}}" style="display: flex; align-items: center; gap: 12px; min-height: 48px; border-bottom: {{r.border}}; color: #F4F2EE; font-size: 14px"><span style="flex: 1">{{r.label}}</span><span style="font-size: 13px; color: #A3A9B4">{{r.value}}</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#A3A9B4" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg></a>
+<a href="{{r.href}}" style="display: flex; align-items: center; gap: 12px; min-height: 48px; border-bottom: {{r.border}}; color: var(--pk-text); font-size: 14px"><span style="flex: 1">{{r.label}}</span><span style="font-size: 13px; color: var(--pk-muted)">{{r.value}}</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--pk-muted)" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg></a>
 </sc-for>
 </div>
-<div style="text-align: center; font-size: 11px; color: #A3A9B4">ProKribs [version] · Veteran owned</div>
+<div style="text-align: center; font-size: 11px; color: var(--pk-muted)">ProKribs [version] · Veteran owned</div>
 </div>
-<nav aria-label="Main" style="display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); padding: 8px 8px 28px; border-top: 1px solid #232833; background: #12161C">
-<a href="Home.html" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-height: 48px; font-size: 11px; color: #A3A9B4"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"></path></svg>Home</a>
-<a href="Search.html" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-height: 48px; font-size: 11px; color: #A3A9B4"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg>Search</a>
-<a href="Trip.html" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-height: 48px; font-size: 11px; color: #A3A9B4"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"></rect><path d="M9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2"></path></svg>Trips</a>
-<a href="Inbox.html" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-height: 48px; font-size: 11px; color: #A3A9B4"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"></path></svg>Inbox</a>
-<a href="Profile.html" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-height: 48px; font-size: 11px; color: #E8B24A"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 21a8 8 0 0 1 16 0"></path></svg>Profile</a>
+<nav aria-label="Main" style="display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); padding: 8px 8px 28px; border-top: 1px solid var(--pk-divider); background: var(--pk-bar)">
+<a href="Home.html" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-height: 48px; font-size: 11px; color: var(--pk-muted)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"></path></svg>Home</a>
+<a href="Search.html" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-height: 48px; font-size: 11px; color: var(--pk-muted)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg>Search</a>
+<a href="Trip.html" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-height: 48px; font-size: 11px; color: var(--pk-muted)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"></rect><path d="M9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2"></path></svg>Trips</a>
+<a href="Inbox.html" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-height: 48px; font-size: 11px; color: var(--pk-muted)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"></path></svg>Inbox</a>
+<a href="Profile.html" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-height: 48px; font-size: 11px; color: var(--pk-accent-text)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 21a8 8 0 0 1 16 0"></path></svg>Profile</a>
 </nav>
 </div>
 </x-dc>
-<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+<script type="text/x-dc" data-dc-script data-props='{"theme":{"editor":"enum","options":["Dark","Light"],"default":"Dark"},"$preview":{"width":390,"height":844}}'>
 class Component extends DCLogic {
+  pkTheme(mode) {
+    const T = mode === 'Light' ? {
+      bg: '#F5F6F8', bar: '#FFFFFF', card: '#FFFFFF', card2: '#EEF0F3', fill: '#E3E6EA', line: '#DDE1E6', divider: '#ECEEF1',
+      text: '#0A0B0D', muted: '#5A616C', accent: '#268EF1', 'on-accent': '#000000', 'accent-text': '#1A6FC4',
+      'accent-soft': '#E3F0FD', success: '#1F8A55', 'success-soft': '#E2F5EA', warning: '#A65F00', 'warning-soft': '#FFF1DD',
+      danger: '#C0392B', 'danger-soft': '#FDE7E4', knob: '#FFFFFF', 'star-off': '#D5D9DF', overlay: 'rgba(255,255,255,0.92)'
+    } : {
+      bg: '#0A0B0D', bar: '#101215', card: '#16181C', card2: '#1E2126', fill: '#2A2E35', line: '#2A2E35', divider: '#22252B',
+      text: '#F5F7FA', muted: '#A1A8B3', accent: '#268EF1', 'on-accent': '#000000', 'accent-text': '#5AAAF5',
+      'accent-soft': '#10233A', success: '#5FD3A0', 'success-soft': '#12301F', warning: '#F5A54A', 'warning-soft': '#3A2810',
+      danger: '#FF8A80', 'danger-soft': '#3A1616', knob: '#0A0B0D', 'star-off': '#3A3F48', overlay: 'rgba(10,11,13,0.82)'
+    };
+    return Object.keys(T).map((k) => '--pk-' + k + ': ' + T[k]).join('; ') + ';';
+  }
+  pkLogo(mode) {
+    return mode === 'Light' ? 'logo-light.png' : 'logo-dark.png';
+  }
   renderVals() {
-    const mk = (list) => list.map(([label, value, href], i) => ({ label, value, href, border: i === list.length - 1 ? '0' : '1px solid #232833' }));
+    const mode = this.props.theme ?? 'Dark';
+    const v = this.pkVals() || {};
+    v.vars = this.pkTheme(mode);
+    v.logo = this.pkLogo(mode);
+    return v;
+  }
+
+  pkVals() {
+    const mk = (list) => list.map(([label, value, href], i) => ({ label, value, href, border: i === list.length - 1 ? '0' : '1px solid var(--pk-divider)' }));
     return {
       rowsA: mk([
         ['Security and privacy', 'Face ID on', 'Security.html'],

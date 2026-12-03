@@ -9,51 +9,76 @@
 <script src="frame.js" defer></script>
 </head>
 <body>
-<div class="pk-bar"><a href="index.html">All screens</a><span>05 Playing status</span></div>
+<div class="pk-bar"><a href="index.html">All screens</a><span>05 Playing status</span><button type="button" class="pk-toggle" onclick="pkSetTheme(pkTheme() === 'Light' ? 'Dark' : 'Light')">Switch to <script>document.write(pkTheme() === "Light" ? "dark" : "light")</script> mode</button></div>
 <x-dc>
 <helmet>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-<style>body{margin:0}a{color:#E8B24A;text-decoration:none}a:hover{color:#F3C873}</style>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>body{margin:0}a{color:var(--pk-accent-text);text-decoration:none}a:hover{opacity:0.85}</style>
 </helmet>
-<div style="width: 390px; height: 844px; box-sizing: border-box; background: #0E1116; color: #F4F2EE; font-family: Inter, system-ui, sans-serif; display: flex; flex-direction: column; padding: 56px 24px 36px; gap: 18px">
+<div style="{{vars}} width: 390px; height: 844px; box-sizing: border-box; background: var(--pk-bg); color: var(--pk-text); font-family: Inter, system-ui, sans-serif; display: flex; flex-direction: column; padding: 56px 24px 36px; gap: 18px">
 <div style="display: flex; align-items: center; justify-content: space-between">
-<a href="VerifyID.html" aria-label="Back" style="width: 44px; height: 44px; border-radius: 12px; background: #171B22; display: flex; align-items: center; justify-content: center; color: #F4F2EE"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"></path></svg></a>
-<div style="font-size: 13px; color: #A3A9B4">Step 4 of 5</div>
+<a href="VerifyID.html" aria-label="Back" style="width: 44px; height: 44px; border-radius: 12px; background: var(--pk-card); display: flex; align-items: center; justify-content: center; color: var(--pk-text)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"></path></svg></a>
+<div style="font-size: 13px; color: var(--pk-muted)">Step 4 of 5</div>
 </div>
 <div style="display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px">
-<div style="height: 4px; border-radius: 2px; background: #E8B24A"></div><div style="height: 4px; border-radius: 2px; background: #E8B24A"></div><div style="height: 4px; border-radius: 2px; background: #E8B24A"></div><div style="height: 4px; border-radius: 2px; background: #E8B24A"></div><div style="height: 4px; border-radius: 2px; background: #2A303B"></div>
+<div style="height: 4px; border-radius: 2px; background: var(--pk-accent)"></div><div style="height: 4px; border-radius: 2px; background: var(--pk-accent)"></div><div style="height: 4px; border-radius: 2px; background: var(--pk-accent)"></div><div style="height: 4px; border-radius: 2px; background: var(--pk-accent)"></div><div style="height: 4px; border-radius: 2px; background: var(--pk-fill)"></div>
 </div>
-<h1 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 34px; text-transform: uppercase">Your playing status</h1>
+<h1 style="margin: 0; font-family: Outfit, Inter, sans-serif; font-weight: 700; letter-spacing: -0.5px; font-size: 27px">Your playing status</h1>
 <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px">
-<label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; color: #A3A9B4">League<select style="height: 50px; border-radius: 12px; border: 1px solid #2A303B; background: #171B22; color: #F4F2EE; padding: 0 12px; font: 500 15px Inter, sans-serif"><option>[League]</option></select></label>
-<label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; color: #A3A9B4">Team<select style="height: 50px; border-radius: 12px; border: 1px solid #2A303B; background: #171B22; color: #F4F2EE; padding: 0 12px; font: 500 15px Inter, sans-serif"><option>[Team]</option></select></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; color: var(--pk-muted)">League<select style="height: 50px; border-radius: 12px; border: 1px solid var(--pk-line); background: var(--pk-card); color: var(--pk-text); padding: 0 12px; font: 500 15px Inter, sans-serif"><option>[League]</option></select></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; color: var(--pk-muted)">Team<select style="height: 50px; border-radius: 12px; border: 1px solid var(--pk-line); background: var(--pk-card); color: var(--pk-text); padding: 0 12px; font: 500 15px Inter, sans-serif"><option>[Team]</option></select></label>
 </div>
 <fieldset style="border: 0; margin: 0; padding: 0">
-<legend style="font-size: 13px; color: #A3A9B4; margin-bottom: 8px">Status</legend>
-<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px; padding: 4px; border-radius: 14px; background: #171B22">
-<button type="button" style="height: 44px; border: 0; border-radius: 10px; background: #E8B24A; color: #0E1116; font: 700 13px Inter, sans-serif">Active roster</button>
-<button type="button" style="height: 44px; border: 0; border-radius: 10px; background: transparent; color: #F4F2EE; font: 600 13px Inter, sans-serif">Free agent</button>
-<button type="button" style="height: 44px; border: 0; border-radius: 10px; background: transparent; color: #F4F2EE; font: 600 13px Inter, sans-serif">Practice squad</button>
+<legend style="font-size: 13px; color: var(--pk-muted); margin-bottom: 8px">Status</legend>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px; padding: 4px; border-radius: 14px; background: var(--pk-card)">
+<button type="button" style="height: 44px; border: 0; border-radius: 10px; background: var(--pk-accent); color: var(--pk-on-accent); font: 700 13px Inter, sans-serif">Active roster</button>
+<button type="button" style="height: 44px; border: 0; border-radius: 10px; background: transparent; color: var(--pk-text); font: 600 13px Inter, sans-serif">Free agent</button>
+<button type="button" style="height: 44px; border: 0; border-radius: 10px; background: transparent; color: var(--pk-text); font: 600 13px Inter, sans-serif">Practice squad</button>
 </div>
 </fieldset>
 <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px">
-<label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; color: #A3A9B4">Season starts<input type="text" value="Feb 1, 2027" style="height: 50px; border-radius: 12px; border: 1px solid #2A303B; background: #171B22; color: #F4F2EE; padding: 0 12px; font: 500 15px Inter, sans-serif; min-width: 0"></label>
-<label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; color: #A3A9B4">Season ends<input type="text" value="May 31, 2027" style="height: 50px; border-radius: 12px; border: 1px solid #2A303B; background: #171B22; color: #F4F2EE; padding: 0 12px; font: 500 15px Inter, sans-serif; min-width: 0"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; color: var(--pk-muted)">Season starts<input type="text" value="Feb 1, 2027" style="height: 50px; border-radius: 12px; border: 1px solid var(--pk-line); background: var(--pk-card); color: var(--pk-text); padding: 0 12px; font: 500 15px Inter, sans-serif; min-width: 0"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; color: var(--pk-muted)">Season ends<input type="text" value="May 31, 2027" style="height: 50px; border-radius: 12px; border: 1px solid var(--pk-line); background: var(--pk-card); color: var(--pk-text); padding: 0 12px; font: 500 15px Inter, sans-serif; min-width: 0"></label>
 </div>
-<button type="button" style="display: flex; align-items: center; gap: 12px; padding: 14px; border-radius: 14px; background: #171B22; border: 1px dashed #2A303B; color: #F4F2EE; text-align: left; font: 500 14px Inter, sans-serif">
-<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E8B24A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5M4 20h16"></path></svg>
-<span style="display: flex; flex-direction: column; gap: 2px">Prove your status<span style="font-size: 12px; color: #A3A9B4">Team email, contract page, or agent letter</span></span>
+<button type="button" style="display: flex; align-items: center; gap: 12px; padding: 14px; border-radius: 14px; background: var(--pk-card); border: 1px dashed var(--pk-line); color: var(--pk-text); text-align: left; font: 500 14px Inter, sans-serif">
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--pk-accent-text)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5M4 20h16"></path></svg>
+<span style="display: flex; flex-direction: column; gap: 2px">Prove your status<span style="font-size: 12px; color: var(--pk-muted)">Team email, contract page, or agent letter</span></span>
 </button>
-<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px; border-radius: 14px; background: #171B22">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px; border-radius: 14px; background: var(--pk-card)">
 <div style="font-size: 14px; line-height: 1.4">Hide my team from hosts until I send a request</div>
-<div role="img" aria-label="On" style="width: 50px; height: 30px; border-radius: 15px; background: #E8B24A; position: relative; flex-shrink: 0"><div style="position: absolute; right: 3px; top: 3px; width: 24px; height: 24px; border-radius: 50%; background: #0E1116"></div></div>
+<div role="img" aria-label="On" style="width: 50px; height: 30px; border-radius: 15px; background: var(--pk-accent); position: relative; flex-shrink: 0"><div style="position: absolute; right: 3px; top: 3px; width: 24px; height: 24px; border-radius: 50%; background: var(--pk-knob)"></div></div>
 </div>
-<a href="UnderReview.html" style="margin-top: auto; display: flex; align-items: center; justify-content: center; height: 54px; border-radius: 14px; background: #E8B24A; color: #0E1116; font-weight: 700; font-size: 16px">Submit for review</a>
+<a href="UnderReview.html" style="margin-top: auto; display: flex; align-items: center; justify-content: center; height: 54px; border-radius: 14px; background: var(--pk-accent); color: var(--pk-on-accent); font-weight: 700; font-size: 16px">Submit for review</a>
 </div>
 </x-dc>
-<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+<script type="text/x-dc" data-dc-script data-props='{"theme":{"editor":"enum","options":["Dark","Light"],"default":"Dark"},"$preview":{"width":390,"height":844}}'>
 class Component extends DCLogic {
-  renderVals() { return {}; }
+  pkTheme(mode) {
+    const T = mode === 'Light' ? {
+      bg: '#F5F6F8', bar: '#FFFFFF', card: '#FFFFFF', card2: '#EEF0F3', fill: '#E3E6EA', line: '#DDE1E6', divider: '#ECEEF1',
+      text: '#0A0B0D', muted: '#5A616C', accent: '#268EF1', 'on-accent': '#000000', 'accent-text': '#1A6FC4',
+      'accent-soft': '#E3F0FD', success: '#1F8A55', 'success-soft': '#E2F5EA', warning: '#A65F00', 'warning-soft': '#FFF1DD',
+      danger: '#C0392B', 'danger-soft': '#FDE7E4', knob: '#FFFFFF', 'star-off': '#D5D9DF', overlay: 'rgba(255,255,255,0.92)'
+    } : {
+      bg: '#0A0B0D', bar: '#101215', card: '#16181C', card2: '#1E2126', fill: '#2A2E35', line: '#2A2E35', divider: '#22252B',
+      text: '#F5F7FA', muted: '#A1A8B3', accent: '#268EF1', 'on-accent': '#000000', 'accent-text': '#5AAAF5',
+      'accent-soft': '#10233A', success: '#5FD3A0', 'success-soft': '#12301F', warning: '#F5A54A', 'warning-soft': '#3A2810',
+      danger: '#FF8A80', 'danger-soft': '#3A1616', knob: '#0A0B0D', 'star-off': '#3A3F48', overlay: 'rgba(10,11,13,0.82)'
+    };
+    return Object.keys(T).map((k) => '--pk-' + k + ': ' + T[k]).join('; ') + ';';
+  }
+  pkLogo(mode) {
+    return mode === 'Light' ? 'logo-light.png' : 'logo-dark.png';
+  }
+  renderVals() {
+    const mode = this.props.theme ?? 'Dark';
+    const v = this.pkVals() || {};
+    v.vars = this.pkTheme(mode);
+    v.logo = this.pkLogo(mode);
+    return v;
+  }
+
+  pkVals() { return {}; }
 }
 </script>
 </body>

@@ -9,43 +9,68 @@
 <script src="frame.js" defer></script>
 </head>
 <body>
-<div class="pk-bar"><a href="index.html">All screens</a><span>04 ID and selfie</span></div>
+<div class="pk-bar"><a href="index.html">All screens</a><span>04 ID and selfie</span><button type="button" class="pk-toggle" onclick="pkSetTheme(pkTheme() === 'Light' ? 'Dark' : 'Light')">Switch to <script>document.write(pkTheme() === "Light" ? "dark" : "light")</script> mode</button></div>
 <x-dc>
 <helmet>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-<style>body{margin:0}a{color:#E8B24A;text-decoration:none}a:hover{color:#F3C873}</style>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>body{margin:0}a{color:var(--pk-accent-text);text-decoration:none}a:hover{opacity:0.85}</style>
 </helmet>
-<div style="width: 390px; height: 844px; box-sizing: border-box; background: #0E1116; color: #F4F2EE; font-family: Inter, system-ui, sans-serif; display: flex; flex-direction: column; padding: 56px 24px 36px; gap: 20px">
+<div style="{{vars}} width: 390px; height: 844px; box-sizing: border-box; background: var(--pk-bg); color: var(--pk-text); font-family: Inter, system-ui, sans-serif; display: flex; flex-direction: column; padding: 56px 24px 36px; gap: 20px">
 <div style="display: flex; align-items: center; justify-content: space-between">
-<a href="VerifyPhone.html" aria-label="Back" style="width: 44px; height: 44px; border-radius: 12px; background: #171B22; display: flex; align-items: center; justify-content: center; color: #F4F2EE"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"></path></svg></a>
-<div style="font-size: 13px; color: #A3A9B4">Step 3 of 5</div>
+<a href="VerifyPhone.html" aria-label="Back" style="width: 44px; height: 44px; border-radius: 12px; background: var(--pk-card); display: flex; align-items: center; justify-content: center; color: var(--pk-text)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"></path></svg></a>
+<div style="font-size: 13px; color: var(--pk-muted)">Step 3 of 5</div>
 </div>
 <div style="display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px">
-<div style="height: 4px; border-radius: 2px; background: #E8B24A"></div><div style="height: 4px; border-radius: 2px; background: #E8B24A"></div><div style="height: 4px; border-radius: 2px; background: #E8B24A"></div><div style="height: 4px; border-radius: 2px; background: #2A303B"></div><div style="height: 4px; border-radius: 2px; background: #2A303B"></div>
+<div style="height: 4px; border-radius: 2px; background: var(--pk-accent)"></div><div style="height: 4px; border-radius: 2px; background: var(--pk-accent)"></div><div style="height: 4px; border-radius: 2px; background: var(--pk-accent)"></div><div style="height: 4px; border-radius: 2px; background: var(--pk-fill)"></div><div style="height: 4px; border-radius: 2px; background: var(--pk-fill)"></div>
 </div>
-<h1 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 34px; text-transform: uppercase">Confirm it's you</h1>
-<div style="display: flex; align-items: center; gap: 8px; font-size: 13px; color: #A3A9B4"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#7FB2FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M8 11V8a4 4 0 0 1 8 0v3"></path></svg>Secured by Stripe Identity</div>
-<div style="border-radius: 24px; background: #171B22; border: 1px solid #2A303B; height: 280px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px">
-<div style="width: 150px; height: 190px; border-radius: 50%; border: 3px dashed #E8B24A; display: flex; align-items: center; justify-content: center; color: #A3A9B4; font-size: 12px">[Camera view]</div>
-<div style="font-size: 13px; color: #A3A9B4">Center your face and hold still</div>
+<h1 style="margin: 0; font-family: Outfit, Inter, sans-serif; font-weight: 700; letter-spacing: -0.5px; font-size: 27px">Confirm it's you</h1>
+<div style="display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--pk-muted)"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--pk-accent-text)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M8 11V8a4 4 0 0 1 8 0v3"></path></svg>Secured by Stripe Identity</div>
+<div style="border-radius: 24px; background: var(--pk-card); border: 1px solid var(--pk-line); height: 280px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px">
+<div style="width: 150px; height: 190px; border-radius: 50%; border: 3px dashed var(--pk-accent); display: flex; align-items: center; justify-content: center; color: var(--pk-muted); font-size: 12px">[Camera view]</div>
+<div style="font-size: 13px; color: var(--pk-muted)">Center your face and hold still</div>
 </div>
 <div style="display: flex; flex-direction: column; gap: 10px">
-<div style="display: flex; align-items: center; gap: 12px; padding: 14px; border-radius: 14px; background: #171B22">
-<div style="width: 28px; height: 28px; border-radius: 50%; background: #16352A; color: #5FD3A0; display: flex; align-items: center; justify-content: center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg></div>
-<div style="flex: 1"><div style="font-weight: 600; font-size: 14px">Government ID</div><div style="font-size: 12px; color: #A3A9B4">Driver's license captured</div></div>
+<div style="display: flex; align-items: center; gap: 12px; padding: 14px; border-radius: 14px; background: var(--pk-card)">
+<div style="width: 28px; height: 28px; border-radius: 50%; background: var(--pk-success-soft); color: var(--pk-success); display: flex; align-items: center; justify-content: center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg></div>
+<div style="flex: 1"><div style="font-weight: 600; font-size: 14px">Government ID</div><div style="font-size: 12px; color: var(--pk-muted)">Driver's license captured</div></div>
 </div>
-<div style="display: flex; align-items: center; gap: 12px; padding: 14px; border-radius: 14px; background: #171B22; border: 1px solid #E8B24A">
-<div style="width: 28px; height: 28px; border-radius: 50%; background: #3A2E14; color: #E8B24A; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 13px">2</div>
-<div style="flex: 1"><div style="font-weight: 600; font-size: 14px">Quick selfie</div><div style="font-size: 12px; color: #A3A9B4">Matched to your ID photo</div></div>
+<div style="display: flex; align-items: center; gap: 12px; padding: 14px; border-radius: 14px; background: var(--pk-card); border: 1px solid var(--pk-accent)">
+<div style="width: 28px; height: 28px; border-radius: 50%; background: var(--pk-accent-soft); color: var(--pk-accent-text); display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 13px">2</div>
+<div style="flex: 1"><div style="font-weight: 600; font-size: 14px">Quick selfie</div><div style="font-size: 12px; color: var(--pk-muted)">Matched to your ID photo</div></div>
 </div>
 </div>
-<p style="margin: 0; font-size: 12px; line-height: 1.5; color: #A3A9B4">ProKribs keeps only the result of this check. Your ID images are held by Stripe, not stored on our servers.</p>
-<a href="AthleteProfile.html" style="margin-top: auto; display: flex; align-items: center; justify-content: center; height: 54px; border-radius: 14px; background: #E8B24A; color: #0E1116; font-weight: 700; font-size: 16px">Take selfie</a>
+<p style="margin: 0; font-size: 12px; line-height: 1.5; color: var(--pk-muted)">ProKribs keeps only the result of this check. Your ID images are held by Stripe, not stored on our servers.</p>
+<a href="AthleteProfile.html" style="margin-top: auto; display: flex; align-items: center; justify-content: center; height: 54px; border-radius: 14px; background: var(--pk-accent); color: var(--pk-on-accent); font-weight: 700; font-size: 16px">Take selfie</a>
 </div>
 </x-dc>
-<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+<script type="text/x-dc" data-dc-script data-props='{"theme":{"editor":"enum","options":["Dark","Light"],"default":"Dark"},"$preview":{"width":390,"height":844}}'>
 class Component extends DCLogic {
-  renderVals() { return {}; }
+  pkTheme(mode) {
+    const T = mode === 'Light' ? {
+      bg: '#F5F6F8', bar: '#FFFFFF', card: '#FFFFFF', card2: '#EEF0F3', fill: '#E3E6EA', line: '#DDE1E6', divider: '#ECEEF1',
+      text: '#0A0B0D', muted: '#5A616C', accent: '#268EF1', 'on-accent': '#000000', 'accent-text': '#1A6FC4',
+      'accent-soft': '#E3F0FD', success: '#1F8A55', 'success-soft': '#E2F5EA', warning: '#A65F00', 'warning-soft': '#FFF1DD',
+      danger: '#C0392B', 'danger-soft': '#FDE7E4', knob: '#FFFFFF', 'star-off': '#D5D9DF', overlay: 'rgba(255,255,255,0.92)'
+    } : {
+      bg: '#0A0B0D', bar: '#101215', card: '#16181C', card2: '#1E2126', fill: '#2A2E35', line: '#2A2E35', divider: '#22252B',
+      text: '#F5F7FA', muted: '#A1A8B3', accent: '#268EF1', 'on-accent': '#000000', 'accent-text': '#5AAAF5',
+      'accent-soft': '#10233A', success: '#5FD3A0', 'success-soft': '#12301F', warning: '#F5A54A', 'warning-soft': '#3A2810',
+      danger: '#FF8A80', 'danger-soft': '#3A1616', knob: '#0A0B0D', 'star-off': '#3A3F48', overlay: 'rgba(10,11,13,0.82)'
+    };
+    return Object.keys(T).map((k) => '--pk-' + k + ': ' + T[k]).join('; ') + ';';
+  }
+  pkLogo(mode) {
+    return mode === 'Light' ? 'logo-light.png' : 'logo-dark.png';
+  }
+  renderVals() {
+    const mode = this.props.theme ?? 'Dark';
+    const v = this.pkVals() || {};
+    v.vars = this.pkTheme(mode);
+    v.logo = this.pkLogo(mode);
+    return v;
+  }
+
+  pkVals() { return {}; }
 }
 </script>
 </body>

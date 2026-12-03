@@ -12,8 +12,10 @@ HERE = Path(__file__).parent
 
 OUT.mkdir(parents=True, exist_ok=True)
 canvas = json.loads((SRC / "canvas.json").read_text())
-boards = canvas["boards"]
-notes = canvas.get("notes", {})
+boards = {k: v for k, v in canvas["boards"].items() if v.get("page", "dark") == "dark"}
+notes = {k: v for k, v in canvas.get("notes", {}).items() if v.get("page", "dark") == "dark"}
+LOGOS = {"/_blob/2cfa99538905ecb4e6ce2ff6a087981a": "logo-dark.png",
+         "/_blob/fa52c3e041f2a51a5a4ad20dafd9c2fc": "logo-light.png"}
 
 def page_name(dc):
     return dc.replace(".dc.html", ".html")
@@ -29,9 +31,13 @@ for dc, meta in boards.items():
     src = re.sub(r'([A-Za-z0-9_]+)\.dc\.html', r'\1.html', src)
     if dc == "VerifyPhone.dc.html":
         src = src.replace('<a href="SignUp.html" aria-label="Back"', '<a href="Agreements.html" aria-label="Back"', 1)
+    for blob, local in LOGOS.items():
+        src = src.replace(blob, local)
     title = meta.get("title", dc)
     bar = (f'<div class="pk-bar"><a href="index.html">All screens</a>'
-           f'<span>{html.escape(title)}</span></div>')
+           f'<span>{html.escape(title)}</span>'
+           f'<button type="button" class="pk-toggle" onclick="pkSetTheme(pkTheme() === \'Light\' ? \'Dark\' : \'Light\')">'
+           f'Switch to <script>document.write(pkTheme() === "Light" ? "dark" : "light")</script> mode</button></div>')
     src = src.replace("<body>", "<body>\n" + bar, 1)
     (OUT / page_name(dc)).write_text(src)
 
@@ -56,7 +62,7 @@ for y in sorted(rows):
 index = (HERE / "index.template.html").read_text().replace("{{SECTIONS}}", "\n".join(sections))
 (OUT / "index.html").write_text(index)
 
-for f in ["runtime.js", "frame.css", "frame.js"]:
+for f in ["runtime.js", "frame.css", "frame.js", "logo-dark.png", "logo-light.png"]:
     shutil.copy(HERE / f, OUT / f)
 (OUT / ".nojekyll").write_text("")
 print(f"Built {len(boards)} screens into {OUT}")

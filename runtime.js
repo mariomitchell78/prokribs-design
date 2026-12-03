@@ -12,6 +12,21 @@
   }
   window.DCLogic = DCLogic;
 
+  // Light or Dark: ?theme= in the URL, then the saved choice, then the device setting.
+  window.pkTheme = function () {
+    const q = (location.search.match(/[?&]theme=(Light|Dark)/i) || [])[1];
+    if (q) return q[0].toUpperCase() + q.slice(1).toLowerCase();
+    let saved = null;
+    try { saved = localStorage.getItem('pk-theme'); } catch (e) { saved = null; }
+    if (saved === 'Light' || saved === 'Dark') return saved;
+    return window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'Light' : 'Dark';
+  };
+  window.pkSetTheme = function (t) {
+    try { localStorage.setItem('pk-theme', t); } catch (e) { /* private mode */ }
+    location.reload();
+  };
+  document.documentElement.classList.add(window.pkTheme() === 'Light' ? 'pk-light' : 'pk-dark');
+
   const HOLE = /\{\{\s*([^}]+?)\s*\}\}/g;
   const WHOLE = /^\s*\{\{\s*([^}]+?)\s*\}\}\s*$/;
 
@@ -114,6 +129,7 @@
     try { props = JSON.parse(scriptEl.getAttribute('data-props') || '{}'); } catch (e) { props = {}; }
     const defaults = {};
     Object.keys(props).forEach((k) => { if (k[0] !== '$' && props[k] && 'default' in props[k]) defaults[k] = props[k].default; });
+    if ('theme' in props) defaults.theme = window.pkTheme();
     const Component = new Function('DCLogic', scriptEl.textContent + '\nreturn Component;')(DCLogic);
     const inst = new Component(defaults);
     if (!inst.props) inst.props = defaults;

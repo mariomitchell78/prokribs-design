@@ -9,50 +9,75 @@
 <script src="frame.js" defer></script>
 </head>
 <body>
-<div class="pk-bar"><a href="index.html">All screens</a><span>09 Listing detail</span></div>
+<div class="pk-bar"><a href="index.html">All screens</a><span>09 Listing detail</span><button type="button" class="pk-toggle" onclick="pkSetTheme(pkTheme() === 'Light' ? 'Dark' : 'Light')">Switch to <script>document.write(pkTheme() === "Light" ? "dark" : "light")</script> mode</button></div>
 <x-dc>
 <helmet>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-<style>body{margin:0}a{color:#E8B24A;text-decoration:none}a:hover{color:#F3C873}</style>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>body{margin:0}a{color:var(--pk-accent-text);text-decoration:none}a:hover{opacity:0.85}</style>
 </helmet>
-<div style="width: 390px; height: 844px; box-sizing: border-box; background: #0E1116; color: #F4F2EE; font-family: Inter, system-ui, sans-serif; display: flex; flex-direction: column">
-<div style="height: 290px; position: relative; background: #1E232C; flex-shrink: 0">
-<div style="position: absolute; left: 16px; bottom: 16px; font-size: 12px; color: #A3A9B4">[Listing photo 1 of 12]</div>
-<a href="Search.html" aria-label="Back" style="position: absolute; left: 16px; top: 52px; width: 44px; height: 44px; border-radius: 50%; background: rgba(14,17,22,0.8); display: flex; align-items: center; justify-content: center; color: #F4F2EE"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"></path></svg></a>
-<button type="button" aria-label="Save" style="position: absolute; right: 16px; top: 52px; width: 44px; height: 44px; border-radius: 50%; border: 0; background: rgba(14,17,22,0.8); color: #F4F2EE; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"></path></svg></button>
-<div style="position: absolute; right: 16px; bottom: 16px; padding: 6px 10px; border-radius: 999px; background: rgba(14,17,22,0.85); font-size: 12px">1 / 12</div>
+<div style="{{vars}} width: 390px; height: 844px; box-sizing: border-box; background: var(--pk-bg); color: var(--pk-text); font-family: Inter, system-ui, sans-serif; display: flex; flex-direction: column">
+<div style="height: 290px; position: relative; background: var(--pk-card2); flex-shrink: 0">
+<div style="position: absolute; left: 16px; bottom: 16px; font-size: 12px; color: var(--pk-muted)">[Listing photo 1 of 12]</div>
+<a href="Search.html" aria-label="Back" style="position: absolute; left: 16px; top: 52px; width: 44px; height: 44px; border-radius: 50%; background: var(--pk-overlay); display: flex; align-items: center; justify-content: center; color: var(--pk-text)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"></path></svg></a>
+<button type="button" aria-label="Save" style="position: absolute; right: 16px; top: 52px; width: 44px; height: 44px; border-radius: 50%; border: 0; background: var(--pk-overlay); color: var(--pk-text); display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"></path></svg></button>
+<div style="position: absolute; right: 16px; bottom: 16px; padding: 6px 10px; border-radius: 999px; background: var(--pk-overlay); font-size: 12px">1 / 12</div>
 </div>
 <div style="flex: 1; overflow: hidden; padding: 18px 20px; display: flex; flex-direction: column; gap: 16px">
 <div style="display: flex; flex-direction: column; gap: 6px">
-<h1 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 30px; line-height: 1.05; text-transform: uppercase">Modern 3BR with home gym</h1>
-<div style="font-size: 13px; color: #A3A9B4">Summerlin, Las Vegas · 3 bd · 2.5 ba · up to 4 guests</div>
-<div style="display: flex; align-items: center; gap: 6px; font-size: 12px; color: #A3A9B4"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#A3A9B4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M8 11V8a4 4 0 0 1 8 0v3"></path></svg>Exact address shared after your booking is confirmed</div>
+<h1 style="margin: 0; font-family: Outfit, Inter, sans-serif; font-weight: 700; letter-spacing: -0.5px; font-size: 24px; line-height: 1.05">Modern 3BR with home gym</h1>
+<div style="font-size: 13px; color: var(--pk-muted)">Summerlin, Las Vegas · 3 bd · 2.5 ba · up to 4 guests</div>
+<div style="display: flex; align-items: center; gap: 6px; font-size: 12px; color: var(--pk-muted)"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--pk-muted)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M8 11V8a4 4 0 0 1 8 0v3"></path></svg>Exact address shared after your booking is confirmed</div>
 </div>
-<div style="display: flex; align-items: center; gap: 12px; padding: 12px; border-radius: 14px; background: #171B22">
-<div style="width: 40px; height: 40px; border-radius: 50%; background: #2A303B; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 14px">DR</div>
-<div style="flex: 1"><div style="font-weight: 600; font-size: 14px">Hosted by Dana R.</div><div style="font-size: 12px; color: #7FB2FF">ID verified · ownership verified</div></div>
+<div style="display: flex; align-items: center; gap: 12px; padding: 12px; border-radius: 14px; background: var(--pk-card)">
+<div style="width: 40px; height: 40px; border-radius: 50%; background: var(--pk-fill); display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 14px">DR</div>
+<div style="flex: 1"><div style="font-weight: 600; font-size: 14px">Hosted by Dana R.</div><div style="font-size: 12px; color: var(--pk-accent-text)">ID verified · ownership verified</div></div>
 </div>
 <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px">
-<div style="padding: 12px 10px; border-radius: 14px; background: #171B22; display: flex; flex-direction: column; gap: 2px"><div style="font-size: 18px; font-weight: 700">14 min</div><div style="font-size: 11px; color: #A3A9B4">Practice facility</div></div>
-<div style="padding: 12px 10px; border-radius: 14px; background: #171B22; display: flex; flex-direction: column; gap: 2px"><div style="font-size: 18px; font-weight: 700">22 min</div><div style="font-size: 11px; color: #A3A9B4">Arena</div></div>
-<div style="padding: 12px 10px; border-radius: 14px; background: #171B22; display: flex; flex-direction: column; gap: 2px"><div style="font-size: 18px; font-weight: 700">18 min</div><div style="font-size: 11px; color: #A3A9B4">Airport</div></div>
+<div style="padding: 12px 10px; border-radius: 14px; background: var(--pk-card); display: flex; flex-direction: column; gap: 2px"><div style="font-size: 18px; font-weight: 700">14 min</div><div style="font-size: 11px; color: var(--pk-muted)">Practice facility</div></div>
+<div style="padding: 12px 10px; border-radius: 14px; background: var(--pk-card); display: flex; flex-direction: column; gap: 2px"><div style="font-size: 18px; font-weight: 700">22 min</div><div style="font-size: 11px; color: var(--pk-muted)">Arena</div></div>
+<div style="padding: 12px 10px; border-radius: 14px; background: var(--pk-card); display: flex; flex-direction: column; gap: 2px"><div style="font-size: 18px; font-weight: 700">18 min</div><div style="font-size: 11px; color: var(--pk-muted)">Airport</div></div>
 </div>
 <div style="display: flex; flex-direction: column; gap: 10px">
-<h2 style="margin: 0; font-size: 13px; letter-spacing: 1px; text-transform: uppercase; color: #A3A9B4; font-weight: 600">Built for recovery</h2>
+<h2 style="margin: 0; font-size: 13px; letter-spacing: 1px; text-transform: uppercase; color: var(--pk-muted); font-weight: 600">Built for recovery</h2>
 <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 12px; font-size: 14px">
 <div>Blackout bedrooms</div><div>Home gym</div><div>King beds</div><div>Gated community</div><div>Fast Wi-Fi, desk</div><div>2 car garage</div>
 </div>
 </div>
 </div>
-<div style="display: flex; align-items: center; gap: 12px; padding: 14px 20px 30px; border-top: 1px solid #232833; background: #12161C">
-<div style="flex: 1; display: flex; flex-direction: column; gap: 2px"><div style="font-size: 18px; font-weight: 700">$6,000<span style="font-weight: 400; font-size: 13px; color: #A3A9B4"> / month</span></div><div style="font-size: 12px; color: #A3A9B4">31 night minimum</div></div>
-<a href="Dates.html" style="height: 52px; padding: 0 22px; border-radius: 14px; background: #E8B24A; color: #0E1116; font-weight: 700; font-size: 15px; display: flex; align-items: center">Check dates</a>
+<div style="display: flex; align-items: center; gap: 12px; padding: 14px 20px 30px; border-top: 1px solid var(--pk-divider); background: var(--pk-bar)">
+<div style="flex: 1; display: flex; flex-direction: column; gap: 2px"><div style="font-size: 18px; font-weight: 700">$6,000<span style="font-weight: 400; font-size: 13px; color: var(--pk-muted)"> / month</span></div><div style="font-size: 12px; color: var(--pk-muted)">31 night minimum</div></div>
+<a href="Dates.html" style="height: 52px; padding: 0 22px; border-radius: 14px; background: var(--pk-accent); color: var(--pk-on-accent); font-weight: 700; font-size: 15px; display: flex; align-items: center">Check dates</a>
 </div>
 </div>
 </x-dc>
-<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+<script type="text/x-dc" data-dc-script data-props='{"theme":{"editor":"enum","options":["Dark","Light"],"default":"Dark"},"$preview":{"width":390,"height":844}}'>
 class Component extends DCLogic {
-  renderVals() { return {}; }
+  pkTheme(mode) {
+    const T = mode === 'Light' ? {
+      bg: '#F5F6F8', bar: '#FFFFFF', card: '#FFFFFF', card2: '#EEF0F3', fill: '#E3E6EA', line: '#DDE1E6', divider: '#ECEEF1',
+      text: '#0A0B0D', muted: '#5A616C', accent: '#268EF1', 'on-accent': '#000000', 'accent-text': '#1A6FC4',
+      'accent-soft': '#E3F0FD', success: '#1F8A55', 'success-soft': '#E2F5EA', warning: '#A65F00', 'warning-soft': '#FFF1DD',
+      danger: '#C0392B', 'danger-soft': '#FDE7E4', knob: '#FFFFFF', 'star-off': '#D5D9DF', overlay: 'rgba(255,255,255,0.92)'
+    } : {
+      bg: '#0A0B0D', bar: '#101215', card: '#16181C', card2: '#1E2126', fill: '#2A2E35', line: '#2A2E35', divider: '#22252B',
+      text: '#F5F7FA', muted: '#A1A8B3', accent: '#268EF1', 'on-accent': '#000000', 'accent-text': '#5AAAF5',
+      'accent-soft': '#10233A', success: '#5FD3A0', 'success-soft': '#12301F', warning: '#F5A54A', 'warning-soft': '#3A2810',
+      danger: '#FF8A80', 'danger-soft': '#3A1616', knob: '#0A0B0D', 'star-off': '#3A3F48', overlay: 'rgba(10,11,13,0.82)'
+    };
+    return Object.keys(T).map((k) => '--pk-' + k + ': ' + T[k]).join('; ') + ';';
+  }
+  pkLogo(mode) {
+    return mode === 'Light' ? 'logo-light.png' : 'logo-dark.png';
+  }
+  renderVals() {
+    const mode = this.props.theme ?? 'Dark';
+    const v = this.pkVals() || {};
+    v.vars = this.pkTheme(mode);
+    v.logo = this.pkLogo(mode);
+    return v;
+  }
+
+  pkVals() { return {}; }
 }
 </script>
 </body>
