@@ -21,7 +21,7 @@ h1{font:700 30px/1.15 Outfit,Inter,sans-serif;margin:28px 0 6px}h2{font:700 20px
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(176px,1fr));gap:14px}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;transition:transform .12s}
 .card:hover{transform:translateY(-2px);border-color:var(--accent)}
-.thumb{aspect-ratio:390/844;background:var(--card);position:relative;overflow:hidden}.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.thumb{aspect-ratio:390/844;background:var(--card);position:relative;overflow:hidden}.thumb .spr{position:absolute;inset:0;background-repeat:no-repeat}
 .badge{position:absolute;top:8px;left:8px;padding:3px 8px;border-radius:999px;font:700 10px Inter,sans-serif;letter-spacing:.4px}
 .b-new{background:var(--accent);color:#000}.b-imp{background:var(--warn);color:#000}
 .meta{padding:10px 12px 12px;display:flex;flex-direction:column;gap:6px}.meta .t{font-weight:600;font-size:13px}.meta .n{color:var(--muted);font-size:11px}
@@ -32,18 +32,22 @@ h1{font:700 30px/1.15 Outfit,Inter,sans-serif;margin:28px 0 6px}h2{font:700 20px
 .jc{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:4px}.jc:hover{border-color:var(--accent)}.jc span{color:var(--muted);font-size:12px}
 .empty{color:var(--muted);padding:40px 0;text-align:center}
 footer{color:var(--muted);font-size:12px;padding:40px 0}
-@media(max-width:600px){h1{font-size:24px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.top .hide{display:none}}
+@media(max-width:600px){header{position:static}.btn{white-space:nowrap;padding:0 10px}select{flex:1 1 40%}h1{font-size:24px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.top .hide{display:none}}
 """
 
 THEME_JS = """
 const root=document.documentElement;function getT(){try{return localStorage.getItem('pk-theme')}catch(e){return null}}
 function setT(t){root.dataset.theme=t==='Light'?'light':'dark';try{localStorage.setItem('pk-theme',t)}catch(e){}document.querySelectorAll('[data-tt]').forEach(b=>b.textContent=t==='Light'?'Dark page':'Light page');if(window.onTheme)onTheme(t)}
-const T0=getT()||(matchMedia('(prefers-color-scheme: light)').matches?'Light':'Dark');setT(T0);
+const T0=getT()||(root.dataset.theme==='light'?'Light':root.dataset.theme==='dark'?'Dark':null)||(matchMedia('(prefers-color-scheme: light)').matches?'Light':'Dark');setT(T0);
 """
 
 
 def index_html(screens, modules, journeys, improved):
-    data = [{k: s.get(k, "") for k in ("name", "title", "module", "role", "purpose", "priority", "scope", "new")} | {"imp": s["name"] in improved} for s in screens]
+    pos = {}
+    for s in screens:
+        pos.setdefault(s["module"], []).append(s["name"])
+    data = [{k: s.get(k, "") for k in ("name", "title", "module", "role", "purpose", "priority", "scope", "new")}
+            | {"imp": s["name"] in improved, "i": pos[s["module"]].index(s["name"]), "n": len(pos[s["module"]])} for s in screens]
     n_new = sum(1 for s in screens if s["new"])
     n_core = sum(1 for s in screens if s.get("scope") == "Core")
     mods = sorted({s["module"] for s in screens})
@@ -83,7 +87,7 @@ function render(){{const q=document.getElementById('q').value.toLowerCase().trim
 const L=S.filter(s=>(!q||(s.title+' '+s.name+' '+s.purpose+' '+(M[s.module]||'')).toLowerCase().includes(q))&&(!fm||s.module===fm)&&(!fr||s.role.includes(fr))&&(!fp||s.priority===fp)&&(!fs||s.scope===fs)
 &&(!fn||(fn==='new'&&s.new)||(fn==='imp'&&s.imp)||(fn==='orig'&&!s.new)));
 document.getElementById('cnt').textContent=L.length+' of '+S.length;document.getElementById('none').hidden=L.length>0;
-g.innerHTML=L.map(s=>'<a class="card" href="'+s.name+'.html?theme='+pv+'"><div class="thumb"><img loading="lazy" alt="" src="thumbs/'+pv+'/'+s.name+'.jpg">'+(s.new?'<span class="badge b-new">NEW</span>':s.imp?'<span class="badge b-imp">IMPROVED</span>':'')+'</div>'
+g.innerHTML=L.map(s=>'<a class="card" href="'+s.name+'.html?theme='+pv+'"><div class="thumb"><div class="spr" style="background-image:url(thumbs/'+pv+'-'+s.module+'.jpg);background-size:'+(s.n*100)+'% 100%;background-position:'+(s.n>1?s.i/(s.n-1)*100:0)+'% 0"></div>'+(s.new?'<span class="badge b-new">NEW</span>':s.imp?'<span class="badge b-imp">IMPROVED</span>':'')+'</div>'
 +'<div class="meta"><span class="t">'+s.title+'</span><span class="n">'+(M[s.module]||s.module)+' · '+s.role+'</span><div class="tags">'+tag(s.priority==='P0'?'p0':'',s.priority)+(s.scope==='Future'?tag('fut','Future'):s.scope==='Decision'?tag('dec','Decision'):s.scope==='Prototype'?tag('','Prototype'):tag('','Core'))+'</div></div></a>').join('')}}
 const fmv=document.getElementById('fm'),frv=document.getElementById('fr'),fpv=document.getElementById('fp'),fsv=document.getElementById('fs'),fnv=document.getElementById('fn');
 ['q','fm','fr','fp','fs','fn'].forEach(i=>document.getElementById(i).addEventListener('input',render));

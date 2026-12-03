@@ -28,7 +28,7 @@ EV = [("Sign up and sign in", [("Already registered", "DuplicateAccount"), ("Pic
       ("Team and admin", [("Departures", "TeamDepartures"), ("Athlete approval", "TeamAthleteApproval"), ("Reassign housing", "TeamReassign"), ("Emergency relocation", "TeamEmergencyReloc"),
                           ("Reject a listing", "AdminPropertyReject"), ("Protection claim (future)", "ProtectClaim")])]
 add("DemoEvents", "Event-triggered screens", screen("Event screens", [
-    topbar("Event screens", back="DemoHub"), p("These open from alerts, emails or system events in the real app.", 13),
+    topbar("Event screens", back="DemoHub"),
     *[f'<div style="display: flex; flex-direction: column; gap: 6px"><span style="font-size: 12px; font-weight: 600; letter-spacing: 0.5px; text-transform: uppercase; color: var(--pk-muted)">{g}</span><div style="display: flex; flex-wrap: wrap; gap: 6px">'
-      + "".join(f'<a href="{n}.dc.html" style="padding: 7px 11px; border-radius: 999px; border: 1px solid var(--pk-line); color: var(--pk-text); font-size: 12px">{t}</a>' for t, n in xs) + '</div></div>' for g, xs in EV],
-], gap=12), "demo", "Product team", "Direct links to screens that a notification or system event opens.", "P1", scope="Prototype", data="", states="", perm="Prototype only")
+      + "".join(f'<a href="{n}.dc.html" style="padding: 5px 9px; border-radius: 999px; border: 1px solid var(--pk-line); color: var(--pk-text); font-size: 11.5px">{t}</a>' for t, n in xs) + '</div></div>' for g, xs in EV],
+], gap=10), "demo", "Product team", "Direct links to screens that a notification or system event opens.", "P1", scope="Prototype", data="", states="", perm="Prototype only")
