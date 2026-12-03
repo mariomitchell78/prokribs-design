@@ -136,9 +136,18 @@
 
     inst.__render = function () {
       const vals = inst.renderVals ? inst.renderVals() : {};
+      // keep keyboard focus and caret in text fields across re-renders
+      const fields = () => Array.from(host.querySelectorAll('input, textarea, select'));
+      const ae = document.activeElement;
+      const fi = ae && host.contains(ae) ? fields().indexOf(ae) : -1;
+      const caret = fi >= 0 && typeof ae.selectionStart === 'number' ? [ae.selectionStart, ae.selectionEnd] : null;
       const frag = document.createDocumentFragment();
       renderChildren(tpl, vals, frag);
       host.replaceChildren(frag);
+      if (fi >= 0) {
+        const el = fields()[fi];
+        if (el) { el.focus(); if (caret && el.setSelectionRange) { try { el.setSelectionRange(caret[0], caret[1]); } catch (e) { /* not a text input */ } } }
+      }
     };
     inst.__render();
     host.style.visibility = 'visible';

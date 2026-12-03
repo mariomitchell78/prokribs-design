@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Reopen request</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>body{margin:0}a{color:var(--pk-accent-text);text-decoration:none}a:hover{opacity:0.85}</style>
+</helmet>
+<div style="{{vars}} position: relative; width: 390px; height: 844px; box-sizing: border-box; background: var(--pk-bg); color: var(--pk-text); font-family: Inter, system-ui, sans-serif; display: flex; flex-direction: column; padding: 56px 20px 24px; gap: 14px; overflow: hidden">
+<div style="display: flex; align-items: center; gap: 12px"><a href="ResolutionConfirm.dc.html" aria-label="Back" style="width: 44px; height: 44px; border-radius: 12px; background: var(--pk-card); border: 1px solid var(--pk-line); display: flex; align-items: center; justify-content: center; color: var(--pk-text); flex-shrink: 0"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"></path></svg></a><h1 style="margin: 0; flex: 1; font-family: Outfit, Inter, sans-serif; font-weight: 700; letter-spacing: -0.5px; font-size: 24px; line-height: 1.15">Still not fixed</h1></div>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; color: var(--pk-muted)">What's still wrong<textarea placeholder="" style="height: 100px; border-radius: 12px; border: 1px solid var(--pk-line); background: var(--pk-card); color: var(--pk-text); padding: 12px; font: 400 15px Inter, sans-serif; resize: none">Still leaking a little after a long cycle.</textarea></label>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px"><div role="img" aria-label="kitchen photo" style="position: relative; overflow: hidden; height: 100px; border-radius: 12px; background: linear-gradient(180deg, #EDEBE6, #CFC9BF); flex-shrink: 0"><div style="position: absolute; left: 0; right: 0; bottom: 0; height: 34%; background: linear-gradient(180deg, #CFC9BF, #6F7B86)"></div><div style="position: absolute; right: 10%; top: 14%; width: 30%; height: 40%; background: linear-gradient(160deg, #FFFFFF, #E8F2FA); border: 4px solid #CFC9BF; opacity: 0.9"></div><div style="position: absolute; left: 8%; bottom: 22%; width: 46%; height: 22%; background: #2F3A44; border-radius: 10px 10px 4px 4px"></div><div style="position: absolute; left: 12%; bottom: 36%; width: 12%; height: 10%; background: #6F7B86; border-radius: 4px"></div><div style="position: absolute; left: 10px; bottom: 10px; padding: 4px 8px; border-radius: 8px; background: rgba(0,0,0,0.55); color: #FFFFFF; font-size: 11px; font-weight: 600">Today</div></div><button type="button" aria-label="Add photo" style="height: 100px; border-radius: 12px; border: 1px dashed var(--pk-accent); background: transparent; color: var(--pk-accent-text); display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"></path><circle cx="12" cy="13" r="3.5"></circle></svg></button></div>
+<div style="display: flex; gap: 12px; padding: 14px; border-radius: 14px; background: var(--pk-accent-soft)"><div style="color: var(--pk-accent-text); flex-shrink: 0"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"></circle><circle cx="17" cy="9" r="2.5"></circle><path d="M3 20a6 6 0 0 1 12 0M15 20a4.5 4.5 0 0 1 6-4"></path></svg></div><div style="display: flex; flex-direction: column; gap: 3px"><div style="font-size: 14px; font-weight: 600; color: var(--pk-text)">ProKribs is copied</div><div style="font-size: 13px; line-height: 1.45; color: var(--pk-muted)">Reopened requests are also visible to ProKribs support.</div></div></div>
+<div style="margin-top: auto; display: flex; flex-direction: column; gap: 10px"><a href="MaintDetail.dc.html" style="display: flex; align-items: center; justify-content: center; gap: 8px; height: 54px; border-radius: 14px; background: var(--pk-accent); color: var(--pk-on-accent); border: 0; font: 700 16px Inter, sans-serif; box-sizing: border-box; width: 100%">Reopen request</a></div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"theme":{"editor":"enum","options":["Dark","Light"],"default":"Dark"},"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+
+  pkTheme(mode) {
+    const T = mode === 'Light' ? {
+      bg: '#F5F6F8', bar: '#FFFFFF', card: '#FFFFFF', card2: '#EEF0F3', fill: '#E3E6EA', line: '#DDE1E6', divider: '#ECEEF1',
+      text: '#0A0B0D', muted: '#5A616C', accent: '#268EF1', 'on-accent': '#000000', 'accent-text': '#1A6FC4',
+      'accent-soft': '#E3F0FD', success: '#1F8A55', 'success-soft': '#E2F5EA', warning: '#A65F00', 'warning-soft': '#FFF1DD',
+      danger: '#C0392B', 'danger-soft': '#FDE7E4', knob: '#FFFFFF', 'star-off': '#D5D9DF', overlay: 'rgba(255,255,255,0.92)'
+    } : {
+      bg: '#0A0B0D', bar: '#101215', card: '#16181C', card2: '#1E2126', fill: '#2A2E35', line: '#2A2E35', divider: '#22252B',
+      text: '#F5F7FA', muted: '#A1A8B3', accent: '#268EF1', 'on-accent': '#000000', 'accent-text': '#5AAAF5',
+      'accent-soft': '#10233A', success: '#5FD3A0', 'success-soft': '#12301F', warning: '#F5A54A', 'warning-soft': '#3A2810',
+      danger: '#FF8A80', 'danger-soft': '#3A1616', knob: '#0A0B0D', 'star-off': '#3A3F48', overlay: 'rgba(10,11,13,0.82)'
+    };
+    return Object.keys(T).map((k) => '--pk-' + k + ': ' + T[k]).join('; ') + ';';
+  }
+  pkLogo(mode) {
+    return mode === 'Light' ? '/_blob/fa52c3e041f2a51a5a4ad20dafd9c2fc' : '/_blob/2cfa99538905ecb4e6ce2ff6a087981a';
+  }
+  renderVals() {
+    const mode = this.props.theme ?? 'Dark';
+    const v = this.pkVals() || {};
+    v.vars = this.pkTheme(mode);
+    v.logo = this.pkLogo(mode);
+    return v;
+  }
+
+  pkVals() {
+    const s = this.state || {};
+    const v = {};
+    const C = [];
+    const on = (b) => b;
+    for (const [kind, k, n, def] of C) {
+      const cur = s[k] ?? def;
+      const max = kind === 'cal' ? n + 1 : n;
+      for (let i = 0; i < max; i++) {
+        const sel = cur === i;
+        v[k + '_' + i] = on(sel);
+        v['set_' + k + '_' + i] = () => this.setState({ [k]: i });
+        v[k + '_' + i + '_bg'] = sel ? 'var(--pk-accent)' : (kind === 'cal' ? 'transparent' : (kind === 'chip' ? 'var(--pk-card)' : 'transparent'));
+        v[k + '_' + i + '_fg'] = sel ? 'var(--pk-on-accent)' : 'var(--pk-text)';
+        v[k + '_' + i + '_bd'] = sel ? 'var(--pk-accent)' : 'var(--pk-line)';
+      }
+    }
+    const extra = (() => { return {}; })() || {};
+    return Object.assign(v, extra);
+  }
+}
+</script>
+</body>
+</html>
