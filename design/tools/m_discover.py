@@ -22,7 +22,7 @@ add("Amenities", "Amenities", screen("Amenities", [
 ]), "discover", "Athlete", "Full amenity list grouped by what athletes care about.", "P1",
     data="Amenities", states="", perm="Public")
 
-CMP = [("Monthly rent", "$6,000", "$5,200"), ("Due today", money(B.due_today), "$6,220"), ("To facility", "9 min", "11 min"), ("Bedrooms", "3", "2"), ("Home gym", "Yes", "No"), ("Pets", "1 dog", "Not allowed"), ("Host", "Verified · 4.9", "Verified · 4.7")]
+CMP = [("Monthly rent", "$6,000", "$5,200"), ("Due today", money(B.due_today), "$6,220"), ("To facility", "14 min", "11 min"), ("Bedrooms", "3", "2"), ("Home gym", "Yes", "No"), ("Pets", "1 dog", "Not allowed"), ("Host", "Verified · 4.9", "Verified · 4.7")]
 add("CompareListings", "Property comparison", screen("Compare", [
     topbar("Compare", back="Saved"),
     grid([art("living", 90, 12, "Summerlin 3BR"), art("kitchen", 90, 12, "Arcadia 2BR")], 2, 8),
@@ -34,7 +34,7 @@ add("CompareListings", "Property comparison", screen("Compare", [
 
 add("CommuteDetails", "Commute details", screen("Commute", [
     topbar("Commute", back="Listing"), map_art(180, ((30, 110, "Home", "place"), (200, 40, "Facility", "place"))),
-    rows([("Sentinels practice facility", "9 min · 4.1 mi"), ("Arena (game nights)", "22 min · 14 mi"), ("Airport", "25 min"), ("Nearest grocery", "4 min")]),
+    rows([("Sentinels practice facility", "14 min · 6.2 mi"), ("Arena (game nights)", "22 min · 14 mi"), ("Airport", "18 min"), ("Nearest grocery", "4 min")]),
     p("Drive times at 8 AM on weekdays. Exact address unlocks after booking.", 12),
 ]), "discover", "Athlete", "Drive times to facility, arena and airport.", "P1",
     data="Facility locations, route times", states="Location approximate", perm="Public; exact address after booking")

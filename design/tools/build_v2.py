@@ -14,7 +14,7 @@ HERE = Path(__file__).parent
 sys.path.insert(0, str(HERE))
 from reg import S, MODULES  # noqa: E402
 
-MODS = ["m_finance", "m_lease", "m_booking", "m_host", "m_maint", "m_team", "m_admin", "m_comms", "m_reloc", "m_discover", "m_trust", "m_protect", "m_states"]
+MODS = ["m_finance", "m_lease", "m_booking", "m_host", "m_maint", "m_team", "m_admin", "m_comms", "m_reloc", "m_discover", "m_trust", "m_protect", "m_states", "m_demo"]
 for m in MODS:
     if (HERE / f"{m}.py").exists():
         importlib.import_module(m)
@@ -30,8 +30,10 @@ for name, s in S.items():
 from existing_meta import EXISTING  # noqa: E402
 
 screens = []
+IMPROVED = json.loads((HERE / "improved.json").read_text()) if (HERE / "improved.json").exists() else {}
 for name, m in EXISTING.items():
-    screens.append(dict(m, name=name, new=False))
+    ref, _, t = m["title"].partition(" ")
+    screens.append(dict(m, name=name, new=False, title=t, v1_ref=ref, improved=IMPROVED.get(name, [])))
 for name, s in S.items():
     screens.append({k: v for k, v in s.items() if k != "html"})
 
@@ -66,7 +68,15 @@ for s in screens:
     s["entry_points"] = sorted(entries[s["name"]])
     s["broken"] = [t for t in links[s["name"]] if t not in names]
 
-(OUT / "manifest.json").write_text(json.dumps({"modules": MODULES, "screens": screens}, indent=1))
+from journeys import JOURNEYS  # noqa: E402
+from site_v2 import index_html, journeys_html  # noqa: E402
+bad = [(j, n) for j, _, _, st in JOURNEYS for n in st if n not in names]
+assert not bad, bad
+order = list(MODULES)
+screens.sort(key=lambda s: (order.index(s["module"]) if s["module"] in order else 99, s["new"]))
+(OUT / "index.html").write_text(index_html(screens, MODULES, JOURNEYS, IMPROVED))
+(OUT / "journeys.html").write_text(journeys_html(JOURNEYS, {s["name"]: s["title"] for s in screens}))
+(OUT / "manifest.json").write_text(json.dumps({"modules": MODULES, "journeys": JOURNEYS, "screens": screens}, indent=1))
 for f in ["runtime.js", "frame.css", "frame.js", "logo-dark.png", "logo-light.png"]:
     shutil.copy(TOOLS / f, OUT / f)
 (OUT / ".nojekyll").write_text("")

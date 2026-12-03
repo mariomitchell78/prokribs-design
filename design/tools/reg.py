@@ -6,7 +6,7 @@ MODULES = {
     "booking": "Booking management", "finance": "Athlete financial center", "lease": "Leases and documents",
     "stay": "Living there", "maint": "Maintenance", "reloc": "Relocation", "host": "Host property management",
     "team": "Team housing portal", "admin": "Administration", "comms": "Notifications and support",
-    "trust": "Privacy, trust and account", "protect": "Protection (proposed)", "states": "App states", "settings": "Account and settings",
+    "trust": "Privacy, trust and account", "protect": "Protection (proposed)", "states": "App states", "settings": "Account and settings", "demo": "Prototype tools",
 }
 
 
