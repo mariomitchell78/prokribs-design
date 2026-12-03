@@ -114,7 +114,7 @@ def map_art(h=220, pins=()):
     grid = ("repeating-linear-gradient(0deg, transparent 0 38px, var(--pk-line) 38px 40px), "
             "repeating-linear-gradient(90deg, transparent 0 54px, var(--pk-line) 54px 56px)")
     out = [f'<div role="img" aria-label="Map" style="position: relative; height: {h}px; border-radius: 16px; overflow: hidden; background: {grid}, var(--pk-card2)">',
-           '<div style="position: absolute; left: -10%; top: 46%; width: 120%; height: 10px; background: var(--pk-fill); transform: rotate(-12deg)"></div>']
+           '<div style="position: absolute; left: 0; top: 46%; width: 100%; height: 10px; background: var(--pk-fill); transform: skewY(-12deg)"></div>']
     for x, y, txt, kind in pins:
         if kind == "area":
             out.append(f'<div style="position: absolute; left: {x}px; top: {y}px; width: 100px; height: 100px; border-radius: 50%; background: rgba(38,142,241,0.14); border: 1px solid rgba(38,142,241,0.55)"></div>')
