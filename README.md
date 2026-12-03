@@ -1,6 +1,6 @@
 # ProKribs App Design Prototype
 
-Clickable prototype of the ProKribs mobile app: 76 screens in light and dark mode, covering signup and verification, search, Stripe booking, living in the home, hosting, team housing, admin, account settings and help.
+Clickable prototype of the ProKribs mobile app: 78 screens in light and dark mode, covering signup and verification, search, Stripe booking, living in the home, hosting, team housing, admin, account settings and help.
 
 Open index.html to see every screen, or Main.html to start the flow.
 
