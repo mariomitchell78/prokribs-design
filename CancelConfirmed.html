@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Booking cancelled</title>
+<script>window.PK_WIRE = {"Previous month": {"toast": "The prototype shows one sample month. The app pages through months here."}, "Next month": {"toast": "The prototype shows one sample month. The app pages through months here."}, "Add photos": {"toast": "Photo added. Uploads are simulated in the prototype."}, "Add photo": {"toast": "Photo added. Uploads are simulated in the prototype."}, "Download PDF": {"toast": "PDF download is simulated in the prototype."}};</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="frame.css">
+<script src="runtime.js"></script>
+<script src="frame.js" defer></script>
+</head>
+<body>
+<div class="pk-bar"><a href="index.html">All screens</a><span>Cancellation confirmation</span><button type="button" class="pk-toggle" onclick="pkSetTheme(pkTheme() === 'Light' ? 'Dark' : 'Light')">Switch theme</button></div>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>body{margin:0}a{color:var(--pk-accent-text);text-decoration:none}a:hover{opacity:0.85}</style>
+</helmet>
+<div style="{{vars}} position: relative; width: 390px; height: 844px; box-sizing: border-box; background: var(--pk-bg); color: var(--pk-text); font-family: Inter, system-ui, sans-serif; display: flex; flex-direction: column; padding: 56px 20px 24px; gap: 14px; overflow: hidden">
+<div style="flex: 1"></div>
+<div style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 14px">
+<div style="width: 80px; height: 80px; border-radius: 20px; background: var(--pk-card2); color: var(--pk-muted); display: flex; align-items: center; justify-content: center; flex-shrink: 0"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></div>
+<h1 style="margin: 0; font-family: Outfit, Inter, sans-serif; font-weight: 700; letter-spacing: -0.5px; font-size: 26px; line-height: 1.1">Booking cancelled</h1>
+<p style="margin: 0; font-size: 15px; line-height: 1.5; color: var(--pk-muted)">PK-1042 is cancelled. We told the host. Refunds follow the policy once it's final.</p>
+</div>
+<div style="display: flex; flex-direction: column; border-radius: 16px; background: var(--pk-card); border: 1px solid var(--pk-line); padding: 16px"><div style="display: flex; gap: 14px"><div style="display: flex; flex-direction: column; align-items: center"><div style="width: 22px; height: 22px; border-radius: 50%; background: var(--pk-success); color: var(--pk-bg); display: flex; align-items: center; justify-content: center"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg></div><div style="width: 2px; flex: 1; background: var(--pk-line); margin-top: 4px"></div></div><div style="display: flex; flex-direction: column; gap: 2px; padding-bottom: 14px"><div style="font-weight: 600; font-size: 14px; color: var(--pk-text)">Cancelled</div><div style="font-size: 12px; color: var(--pk-muted)">Today</div></div></div><div style="display: flex; gap: 14px"><div style="display: flex; flex-direction: column; align-items: center"><div style="width: 22px; height: 22px; border-radius: 50%; border: 3px solid var(--pk-accent); box-sizing: border-box"></div><div style="width: 2px; flex: 1; background: var(--pk-line); margin-top: 4px"></div></div><div style="display: flex; flex-direction: column; gap: 2px; padding-bottom: 14px"><div style="font-weight: 600; font-size: 14px; color: var(--pk-text)">Refund calculated</div><div style="font-size: 12px; color: var(--pk-muted)">Per cancellation policy</div></div></div><div style="display: flex; gap: 14px"><div style="display: flex; flex-direction: column; align-items: center"><div style="width: 22px; height: 22px; border-radius: 50%; background: var(--pk-fill)"></div></div><div style="display: flex; flex-direction: column; gap: 2px; padding-bottom: 0px"><div style="font-weight: 600; font-size: 14px; color: var(--pk-muted)">Refund sent</div><div style="font-size: 12px; color: var(--pk-muted)">To Visa 4242</div></div></div></div>
+<div style="flex: 1"></div>
+<div style="margin-top: auto; display: flex; flex-direction: column; gap: 10px"><a href="Search.html" style="display: flex; align-items: center; justify-content: center; gap: 8px; height: 54px; border-radius: 14px; background: var(--pk-accent); color: var(--pk-on-accent); border: 0; font: 700 16px Inter, sans-serif; box-sizing: border-box; width: 100%">Find another home</a><a href="MyTrips.html" style="display: flex; align-items: center; justify-content: center; gap: 8px; height: 54px; border-radius: 14px; background: transparent; color: var(--pk-text); border: 1px solid var(--pk-line); font: 700 16px Inter, sans-serif; box-sizing: border-box; width: 100%">Back to trips</a></div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"theme":{"editor":"enum","options":["Dark","Light"],"default":"Dark"},"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+
+  pkTheme(mode) {
+    const T = mode === 'Light' ? {
+      bg: '#F5F6F8', bar: '#FFFFFF', card: '#FFFFFF', card2: '#EEF0F3', fill: '#E3E6EA', line: '#DDE1E6', divider: '#ECEEF1',
+      text: '#0A0B0D', muted: '#5A616C', accent: '#268EF1', 'on-accent': '#000000', 'accent-text': '#1A6FC4',
+      'accent-soft': '#E3F0FD', success: '#1F8A55', 'success-soft': '#E2F5EA', warning: '#A65F00', 'warning-soft': '#FFF1DD',
+      danger: '#C0392B', 'danger-soft': '#FDE7E4', knob: '#FFFFFF', 'star-off': '#D5D9DF', overlay: 'rgba(255,255,255,0.92)'
+    } : {
+      bg: '#0A0B0D', bar: '#101215', card: '#16181C', card2: '#1E2126', fill: '#2A2E35', line: '#2A2E35', divider: '#22252B',
+      text: '#F5F7FA', muted: '#A1A8B3', accent: '#268EF1', 'on-accent': '#000000', 'accent-text': '#5AAAF5',
+      'accent-soft': '#10233A', success: '#5FD3A0', 'success-soft': '#12301F', warning: '#F5A54A', 'warning-soft': '#3A2810',
+      danger: '#FF8A80', 'danger-soft': '#3A1616', knob: '#0A0B0D', 'star-off': '#3A3F48', overlay: 'rgba(10,11,13,0.82)'
+    };
+    return Object.keys(T).map((k) => '--pk-' + k + ': ' + T[k]).join('; ') + ';';
+  }
+  pkLogo(mode) {
+    return mode === 'Light' ? 'logo-light.png' : 'logo-dark.png';
+  }
+  renderVals() {
+    const mode = this.props.theme ?? 'Dark';
+    const v = this.pkVals() || {};
+    v.vars = this.pkTheme(mode);
+    v.logo = this.pkLogo(mode);
+    return v;
+  }
+
+  pkVals() {
+    const s = this.state || {};
+    const v = {};
+    const C = [];
+    const on = (b) => b;
+    for (const [kind, k, n, def] of C) {
+      const cur = s[k] ?? def;
+      const max = kind === 'cal' ? n + 1 : n;
+      for (let i = 0; i < max; i++) {
+        const sel = cur === i;
+        v[k + '_' + i] = on(sel);
+        v['set_' + k + '_' + i] = () => this.setState({ [k]: i });
+        v[k + '_' + i + '_bg'] = sel ? 'var(--pk-accent)' : (kind === 'cal' ? 'transparent' : (kind === 'chip' ? 'var(--pk-card)' : 'transparent'));
+        v[k + '_' + i + '_fg'] = sel ? 'var(--pk-on-accent)' : 'var(--pk-text)';
+        v[k + '_' + i + '_bd'] = sel ? 'var(--pk-accent)' : 'var(--pk-line)';
+      }
+    }
+    const extra = (() => { return {}; })() || {};
+    return Object.assign(v, extra);
+  }
+}
+</script>
+</body>
+</html>

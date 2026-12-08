@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Team approval</title>
+<script>window.PK_WIRE = {"Previous month": {"toast": "The prototype shows one sample month. The app pages through months here."}, "Next month": {"toast": "The prototype shows one sample month. The app pages through months here."}, "Add photos": {"toast": "Photo added. Uploads are simulated in the prototype."}, "Add photo": {"toast": "Photo added. Uploads are simulated in the prototype."}, "Download PDF": {"toast": "PDF download is simulated in the prototype."}};</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="frame.css">
+<script src="runtime.js"></script>
+<script src="frame.js" defer></script>
+</head>
+<body>
+<div class="pk-bar"><a href="index.html">All screens</a><span>Team approval</span><button type="button" class="pk-toggle" onclick="pkSetTheme(pkTheme() === 'Light' ? 'Dark' : 'Light')">Switch theme</button></div>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>body{margin:0}a{color:var(--pk-accent-text);text-decoration:none}a:hover{opacity:0.85}</style>
+</helmet>
+<div style="{{vars}} position: relative; width: 390px; height: 844px; box-sizing: border-box; background: var(--pk-bg); color: var(--pk-text); font-family: Inter, system-ui, sans-serif; display: flex; flex-direction: column; padding: 56px 20px 24px; gap: 14px; overflow: hidden">
+<div style="display: flex; align-items: center; gap: 12px"><a href="TeamPending.html" aria-label="Back" style="width: 44px; height: 44px; border-radius: 12px; background: var(--pk-card); border: 1px solid var(--pk-line); display: flex; align-items: center; justify-content: center; color: var(--pk-text); flex-shrink: 0"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"></path></svg></a><h1 style="margin: 0; flex: 1; font-family: Outfit, Inter, sans-serif; font-weight: 700; letter-spacing: -0.5px; font-size: 24px; line-height: 1.15">Approval needed</h1></div>
+<div style="display: flex; flex-direction: column; border-radius: 16px; background: var(--pk-card); border: 1px solid var(--pk-line); padding: 0 16px"><div style="display: flex; align-items: center; gap: 12px; min-height: 46px; padding: 6px 0; border-bottom: 1px solid var(--pk-divider); color: var(--pk-text)"><span style="flex: 1; display: flex; flex-direction: column; gap: 2px; min-width: 0"><span style="font-size: 14px; color: var(--pk-text)">Athlete</span></span><span style="font-size: 13px; color: var(--pk-success); text-align: right">Kai R. · approved by athlete</span></div><div style="display: flex; align-items: center; gap: 12px; min-height: 46px; padding: 6px 0; border-bottom: 1px solid var(--pk-divider); color: var(--pk-text)"><span style="flex: 1; display: flex; flex-direction: column; gap: 2px; min-width: 0"><span style="font-size: 14px; color: var(--pk-text)">Home</span></span><span style="font-size: 13px; color: var(--pk-muted); text-align: right">Desert modern 2BR</span></div><div style="display: flex; align-items: center; gap: 12px; min-height: 46px; padding: 6px 0; border-bottom: 1px solid var(--pk-divider); color: var(--pk-text)"><span style="flex: 1; display: flex; flex-direction: column; gap: 2px; min-width: 0"><span style="font-size: 14px; color: var(--pk-text)">Dates</span></span><span style="font-size: 13px; color: var(--pk-muted); text-align: right">Mar 15 to Jul 31</span></div><div style="display: flex; align-items: center; gap: 12px; min-height: 46px; padding: 6px 0; border-bottom: 1px solid var(--pk-divider); color: var(--pk-text)"><span style="flex: 1; display: flex; flex-direction: column; gap: 2px; min-width: 0"><span style="font-size: 14px; color: var(--pk-text)">Monthly rent</span></span><span style="font-size: 13px; color: var(--pk-muted); text-align: right">$5,200</span></div><div style="display: flex; align-items: center; gap: 12px; min-height: 46px; padding: 6px 0; color: var(--pk-text)"><span style="flex: 1; display: flex; flex-direction: column; gap: 2px; min-width: 0"><span style="font-size: 14px; color: var(--pk-text)">Budget left after</span></span><span style="font-size: 13px; color: var(--pk-muted); text-align: right">$48,491.65</span></div></div>
+<div style="margin-top: auto; display: flex; flex-direction: column; gap: 10px"><button type="button" onClick="{{set_tap_1}}" style="display: flex; align-items: center; justify-content: center; gap: 8px; height: 54px; border-radius: 14px; background: var(--pk-accent); color: var(--pk-on-accent); border: 0; font: 700 16px Inter, sans-serif; width: 100%">Approve</button><a href="TeamPending.html" style="display: flex; align-items: center; justify-content: center; gap: 8px; height: 54px; border-radius: 14px; background: transparent; color: var(--pk-text); border: 1px solid var(--pk-line); font: 700 16px Inter, sans-serif; box-sizing: border-box; width: 100%">Decline</a></div>
+<sc-if value="{{tap_1}}" hint-placeholder-val="{{ false }}"><div style="position: absolute; inset: 0; background: rgba(0,0,0,0.55); display: flex; flex-direction: column; justify-content: flex-end; z-index: 5"><div role="dialog" aria-label="Approve $5,200 a month for Kai?" style="background: var(--pk-bg); border-radius: 24px 24px 0 0; padding: 12px 20px 30px; display: flex; flex-direction: column; gap: 14px"><div style="width: 40px; height: 5px; border-radius: 3px; background: var(--pk-fill); align-self: center"></div><h1 style="margin: 0; font-family: Outfit, Inter, sans-serif; font-weight: 700; letter-spacing: -0.5px; font-size: 22px; line-height: 1.1">Approve $5,200 a month for Kai?</h1><p style="margin: 0; font-size: 14px; line-height: 1.5; color: var(--pk-muted)">This uses team budget. The host still has to accept.</p><div style="display: flex; flex-direction: column; gap: 10px"><a href="TeamDashboard.html" style="display: flex; align-items: center; justify-content: center; gap: 8px; height: 54px; border-radius: 14px; background: var(--pk-accent); color: var(--pk-on-accent); border: 0; font: 700 16px Inter, sans-serif; box-sizing: border-box; width: 100%">Approve</a><button type="button" onClick="{{set_tap_0}}" style="height: 50px; border-radius: 14px; border: 1px solid var(--pk-line); background: transparent; color: var(--pk-text); font: 600 15px Inter, sans-serif">Cancel</button></div></div></div></sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"theme":{"editor":"enum","options":["Dark","Light"],"default":"Dark"},"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+
+  pkTheme(mode) {
+    const T = mode === 'Light' ? {
+      bg: '#F5F6F8', bar: '#FFFFFF', card: '#FFFFFF', card2: '#EEF0F3', fill: '#E3E6EA', line: '#DDE1E6', divider: '#ECEEF1',
+      text: '#0A0B0D', muted: '#5A616C', accent: '#268EF1', 'on-accent': '#000000', 'accent-text': '#1A6FC4',
+      'accent-soft': '#E3F0FD', success: '#1F8A55', 'success-soft': '#E2F5EA', warning: '#A65F00', 'warning-soft': '#FFF1DD',
+      danger: '#C0392B', 'danger-soft': '#FDE7E4', knob: '#FFFFFF', 'star-off': '#D5D9DF', overlay: 'rgba(255,255,255,0.92)'
+    } : {
+      bg: '#0A0B0D', bar: '#101215', card: '#16181C', card2: '#1E2126', fill: '#2A2E35', line: '#2A2E35', divider: '#22252B',
+      text: '#F5F7FA', muted: '#A1A8B3', accent: '#268EF1', 'on-accent': '#000000', 'accent-text': '#5AAAF5',
+      'accent-soft': '#10233A', success: '#5FD3A0', 'success-soft': '#12301F', warning: '#F5A54A', 'warning-soft': '#3A2810',
+      danger: '#FF8A80', 'danger-soft': '#3A1616', knob: '#0A0B0D', 'star-off': '#3A3F48', overlay: 'rgba(10,11,13,0.82)'
+    };
+    return Object.keys(T).map((k) => '--pk-' + k + ': ' + T[k]).join('; ') + ';';
+  }
+  pkLogo(mode) {
+    return mode === 'Light' ? 'logo-light.png' : 'logo-dark.png';
+  }
+  renderVals() {
+    const mode = this.props.theme ?? 'Dark';
+    const v = this.pkVals() || {};
+    v.vars = this.pkTheme(mode);
+    v.logo = this.pkLogo(mode);
+    return v;
+  }
+
+  pkVals() {
+    const s = this.state || {};
+    const v = {};
+    const C = [["seg", "tap", 2, 0]];
+    const on = (b) => b;
+    for (const [kind, k, n, def] of C) {
+      const cur = s[k] ?? def;
+      const max = kind === 'cal' ? n + 1 : n;
+      for (let i = 0; i < max; i++) {
+        const sel = cur === i;
+        v[k + '_' + i] = on(sel);
+        v['set_' + k + '_' + i] = () => this.setState({ [k]: i });
+        v[k + '_' + i + '_bg'] = sel ? 'var(--pk-accent)' : (kind === 'cal' ? 'transparent' : (kind === 'chip' ? 'var(--pk-card)' : 'transparent'));
+        v[k + '_' + i + '_fg'] = sel ? 'var(--pk-on-accent)' : 'var(--pk-text)';
+        v[k + '_' + i + '_bd'] = sel ? 'var(--pk-accent)' : 'var(--pk-line)';
+      }
+    }
+    const extra = (() => { return {}; })() || {};
+    return Object.assign(v, extra);
+  }
+}
+</script>
+</body>
+</html>

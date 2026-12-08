@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Trip</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>body{margin:0}a{color:var(--pk-accent-text);text-decoration:none}a:hover{opacity:0.85}</style>
+</helmet>
+<div style="{{vars}} width: 390px; height: 844px; box-sizing: border-box; background: var(--pk-bg); color: var(--pk-text); font-family: Inter, system-ui, sans-serif; display: flex; flex-direction: column">
+<div style="flex: 1; overflow: hidden; padding: 56px 20px 16px; display: flex; flex-direction: column; gap: 16px">
+<h1 style="margin: 0; font-family: Outfit, Inter, sans-serif; font-weight: 700; letter-spacing: -0.5px; font-size: 26px">Your trip</h1>
+<div style="border-radius: 20px; background: var(--pk-card); border: 1px solid var(--pk-line); overflow: hidden">
+<div style="height: 120px; background: var(--pk-card2); position: relative"><span style="position: absolute; left: 14px; top: 12px; padding: 4px 10px; border-radius: 999px; background: var(--pk-success-soft); color: var(--pk-success); font-size: 12px; font-weight: 700">Confirmed</span></div>
+<div style="padding: 14px 16px; display: flex; flex-direction: column; gap: 4px">
+<div style="font-weight: 600; font-size: 16px">Modern 3BR with home gym</div>
+<div style="font-size: 13px; color: var(--pk-muted)">Move in Feb 1, 3:00 PM · Move out May 31</div>
+<div style="font-size: 13px; color: var(--pk-accent-text); font-weight: 600">Move-in in 12 days</div>
+</div>
+</div>
+<div style="display: flex; align-items: center; gap: 12px; padding: 14px; border-radius: 14px; background: var(--pk-card)">
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--pk-muted)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M8 11V8a4 4 0 0 1 8 0v3"></path></svg>
+<div style="flex: 1; display: flex; flex-direction: column; gap: 2px"><div style="font-size: 14px; font-weight: 600">Address and door code</div><div style="font-size: 12px; color: var(--pk-muted)">Unlock Jan 30 at 3:00 PM</div></div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px">
+<a href="MoveIn.dc.html" style="padding: 14px; border-radius: 14px; background: var(--pk-card); color: var(--pk-text); font-size: 14px; font-weight: 600; display: flex; flex-direction: column; gap: 8px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--pk-accent-text)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h12l4 4v12H4z"></path><path d="M8 12h8M8 16h5"></path></svg>Move-in checklist</a>
+<a href="Conversations.dc.html" style="padding: 14px; border-radius: 14px; background: var(--pk-card); color: var(--pk-text); font-size: 14px; font-weight: 600; display: flex; flex-direction: column; gap: 8px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--pk-accent-text)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"></path></svg>Message host</a>
+<a href="Payments.dc.html" style="padding: 14px; border-radius: 14px; background: var(--pk-card); color: var(--pk-text); font-size: 14px; font-weight: 600; display: flex; flex-direction: column; gap: 8px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--pk-accent-text)" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"></rect><path d="M3 10h18"></path></svg>Payments</a>
+<a href="Support.dc.html" style="padding: 14px; border-radius: 14px; background: var(--pk-card); color: var(--pk-text); font-size: 14px; font-weight: 600; display: flex; flex-direction: column; gap: 8px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--pk-accent-text)" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M9.5 9.5a2.5 2.5 0 0 1 5 0c0 2-2.5 2-2.5 4M12 17h0"></path></svg>Get help</a>
+</div>
+<div style="display: flex; flex-direction: column; border-radius: 14px; background: var(--pk-card); padding: 0 14px; font-size: 14px">
+<div style="display: flex; justify-content: space-between; padding: 12px 0; border-bottom: 1px solid var(--pk-divider)"><span>Stay agreement</span><span style="color: var(--pk-success)">Signed</span></div>
+<div style="display: flex; justify-content: space-between; padding: 12px 0; border-bottom: 1px solid var(--pk-divider)"><span>Renters insurance</span><span style="color: var(--pk-success)">Active</span></div>
+<div style="display: flex; justify-content: space-between; padding: 12px 0; border-bottom: 1px solid var(--pk-divider)"><span>Standing</span><span style="color: var(--pk-success)">Good · 0 of 2 strikes</span></div>
+<a href="Review.dc.html" style="display: flex; justify-content: space-between; padding: 12px 0; color: var(--pk-text)"><span>Review your stay</span><span style="color: var(--pk-muted)">Opens at move-out</span></a>
+</div>
+</div>
+<nav aria-label="Main" style="display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); padding: 8px 8px 28px; border-top: 1px solid var(--pk-divider); background: var(--pk-bar)"><a href="Home.dc.html" aria-current="false" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-height: 48px; font-size: 11px; font-weight: 500; color: var(--pk-muted)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"></path></svg>Home</a><a href="Search.dc.html" aria-current="false" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-height: 48px; font-size: 11px; font-weight: 500; color: var(--pk-muted)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg>Search</a><a href="MyTrips.dc.html" aria-current="page" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-height: 48px; font-size: 11px; font-weight: 600; color: var(--pk-accent-text)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M3 10h18M8 3v4M16 3v4"></path></svg>Trips</a><a href="Conversations.dc.html" aria-current="false" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-height: 48px; font-size: 11px; font-weight: 500; color: var(--pk-muted)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"></path></svg>Inbox</a><a href="Profile.dc.html" aria-current="false" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-height: 48px; font-size: 11px; font-weight: 500; color: var(--pk-muted)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 21a8 8 0 0 1 16 0"></path></svg>Profile</a></nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"theme":{"editor":"enum","options":["Dark","Light"],"default":"Dark"},"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  pkTheme(mode) {
+    const T = mode === 'Light' ? {
+      bg: '#F5F6F8', bar: '#FFFFFF', card: '#FFFFFF', card2: '#EEF0F3', fill: '#E3E6EA', line: '#DDE1E6', divider: '#ECEEF1',
+      text: '#0A0B0D', muted: '#5A616C', accent: '#268EF1', 'on-accent': '#000000', 'accent-text': '#1A6FC4',
+      'accent-soft': '#E3F0FD', success: '#1F8A55', 'success-soft': '#E2F5EA', warning: '#A65F00', 'warning-soft': '#FFF1DD',
+      danger: '#C0392B', 'danger-soft': '#FDE7E4', knob: '#FFFFFF', 'star-off': '#D5D9DF', overlay: 'rgba(255,255,255,0.92)'
+    } : {
+      bg: '#0A0B0D', bar: '#101215', card: '#16181C', card2: '#1E2126', fill: '#2A2E35', line: '#2A2E35', divider: '#22252B',
+      text: '#F5F7FA', muted: '#A1A8B3', accent: '#268EF1', 'on-accent': '#000000', 'accent-text': '#5AAAF5',
+      'accent-soft': '#10233A', success: '#5FD3A0', 'success-soft': '#12301F', warning: '#F5A54A', 'warning-soft': '#3A2810',
+      danger: '#FF8A80', 'danger-soft': '#3A1616', knob: '#0A0B0D', 'star-off': '#3A3F48', overlay: 'rgba(10,11,13,0.82)'
+    };
+    return Object.keys(T).map((k) => '--pk-' + k + ': ' + T[k]).join('; ') + ';';
+  }
+  pkLogo(mode) {
+    return mode === 'Light' ? '/_blob/fa52c3e041f2a51a5a4ad20dafd9c2fc' : '/_blob/2cfa99538905ecb4e6ce2ff6a087981a';
+  }
+  renderVals() {
+    const mode = this.props.theme ?? 'Dark';
+    const v = this.pkVals() || {};
+    v.vars = this.pkTheme(mode);
+    v.logo = this.pkLogo(mode);
+    return v;
+  }
+
+  pkVals() { return {}; }
+}
+</script>
+</body>
+</html>

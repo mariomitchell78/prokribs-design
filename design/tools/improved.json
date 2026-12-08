@@ -1,0 +1,93 @@
+{
+ "AthleteProfile": [
+  "Fictional league and team instead of placeholders"
+ ],
+ "HostRequest": [
+  "Fictional team name instead of placeholder"
+ ],
+ "TeamHousing": [
+  "Fictional team name instead of placeholder",
+  "Invite button opens the invite flow"
+ ],
+ "TeamInvite": [
+  "Fictional team name instead of placeholder"
+ ],
+ "Checkout": [
+  "Pending pill for cancellation policy; taxes line added to match the central finance model",
+  "Illustrated thumbnails replace empty photo boxes"
+ ],
+ "Contact": [
+  "Removed invented 24/7 claim; contact details shown as pending"
+ ],
+ "DepositReturn": [
+  "Removed unknown business-day count"
+ ],
+ "Payments": [
+  "Pending pill for deposit timing; links to the new payment center",
+  "Payment center link"
+ ],
+ "EarlyExit": [
+  "Pending pill for early exit terms"
+ ],
+ "FAQ": [
+  "Removed bracket placeholders"
+ ],
+ "LegalDoc": [
+  "Pending date; no invented legal text or address"
+ ],
+ "MoreInfoNeeded": [
+  "No invented review time"
+ ],
+ "UnderReview": [
+  "No invented review time"
+ ],
+ "Profile": [
+  "Version label",
+  "Tab bar now opens My trips and Inbox"
+ ],
+ "UrgentIssue": [
+  "Removed invented response time guarantee"
+ ],
+ "Support": [
+  "Removed invented 24/7 availability"
+ ],
+ "Trip": [
+  "Removed invented 24/7 claim",
+  "Tab bar now opens My trips and Inbox",
+  "Inbox link"
+ ],
+ "Home": [
+  "Illustrations replace photo placeholders",
+  "Tab bar now opens My trips and Inbox"
+ ],
+ "Search": [
+  "Illustrations replace photo and map placeholders",
+  "Tab bar now opens My trips and Inbox"
+ ],
+ "Listing": [
+  "Illustration replaces photo placeholder; opens the photo gallery",
+  "Host, commute and detail links open the new discovery screens"
+ ],
+ "Main": [
+  "Illustration replaces hero photo placeholder"
+ ],
+ "VerifyID": [
+  "Camera frame instead of placeholder text"
+ ],
+ "HostHome": [
+  "Host tab bar matches V2 (Properties, Inbox, Earnings, Profile)",
+  "Illustrated thumbnails replace empty photo boxes"
+ ],
+ "Payouts": [
+  "Host tab bar matches V2 (Properties, Inbox, Earnings, Profile)"
+ ],
+ "Notifications": [
+  "Links to the new notification center and preferences"
+ ],
+ "AdminDashboard": [
+  "Admin tab bar added (Users, Queues, Money, More)"
+ ],
+ "Saved": [
+  "Illustrated thumbnails replace empty photo boxes"
+ ]
+}

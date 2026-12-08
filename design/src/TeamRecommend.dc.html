@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Recommend</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>body{margin:0}a{color:var(--pk-accent-text);text-decoration:none}a:hover{opacity:0.85}</style>
+</helmet>
+<div style="{{vars}} position: relative; width: 390px; height: 844px; box-sizing: border-box; background: var(--pk-bg); color: var(--pk-text); font-family: Inter, system-ui, sans-serif; display: flex; flex-direction: column; padding: 56px 20px 24px; gap: 14px; overflow: hidden">
+<div style="display: flex; align-items: center; gap: 12px"><a href="TeamSearch.dc.html" aria-label="Back" style="width: 44px; height: 44px; border-radius: 12px; background: var(--pk-card); border: 1px solid var(--pk-line); display: flex; align-items: center; justify-content: center; color: var(--pk-text); flex-shrink: 0"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"></path></svg></a><h1 style="margin: 0; flex: 1; font-family: Outfit, Inter, sans-serif; font-weight: 700; letter-spacing: -0.5px; font-size: 24px; line-height: 1.15">Desert modern 2BR</h1></div>
+<div role="img" aria-label="exterior photo" style="position: relative; overflow: hidden; height: 130px; border-radius: 16px; background: linear-gradient(180deg, #9CC7EB 0%, #DCEBF5 62%); flex-shrink: 0"><div style="position: absolute; left: 0; right: 0; bottom: 0; height: 38%; background: #3E5C3A"></div><div style="position: absolute; left: 18%; bottom: 30%; width: 64%; height: 42%; background: #E7D9C2; border-radius: 4px"></div><div style="position: absolute; left: 12%; bottom: 70%; width: 76%; height: 0; border-left: 20px solid transparent; border-right: 20px solid transparent; border-bottom: 18px solid #8A7660"></div><div style="position: absolute; left: 26%; bottom: 40%; width: 14%; height: 18%; background: #F4E6B8; opacity: 0.9"></div><div style="position: absolute; left: 60%; bottom: 40%; width: 14%; height: 18%; background: #F4E6B8; opacity: 0.9"></div></div>
+<p style="margin: 0; font-size: 15px; line-height: 1.5; color: var(--pk-muted)">Choose what to do for Kai R.</p>
+<div role="tablist" style="display: flex; gap: 4px; padding: 4px; border-radius: 14px; background: var(--pk-card); border: 1px solid var(--pk-line)"><button type="button" onClick="{{set_ra_0}}" style="flex: 1; height: 38px; border: 0; border-radius: 10px; background: {{ra_0_bg}}; color: {{ra_0_fg}}; font: 600 13px Inter, sans-serif; white-space: nowrap; padding: 0 8px">Recommend</button><button type="button" onClick="{{set_ra_1}}" style="flex: 1; height: 38px; border: 0; border-radius: 10px; background: {{ra_1_bg}}; color: {{ra_1_fg}}; font: 600 13px Inter, sans-serif; white-space: nowrap; padding: 0 8px">Assign</button><button type="button" onClick="{{set_ra_2}}" style="flex: 1; height: 38px; border: 0; border-radius: 10px; background: {{ra_2_bg}}; color: {{ra_2_fg}}; font: 600 13px Inter, sans-serif; white-space: nowrap; padding: 0 8px">Book for them</button></div>
+<sc-if value="{{ra_0}}" hint-placeholder-val="{{ true }}"><div style="display: flex; gap: 12px; padding: 14px; border-radius: 14px; background: var(--pk-accent-soft)"><div style="color: var(--pk-accent-text); flex-shrink: 0"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 14v6h14v-6"></path></svg></div><div style="display: flex; flex-direction: column; gap: 3px"><div style="font-size: 14px; font-weight: 600; color: var(--pk-text)">Recommend</div><div style="font-size: 13px; line-height: 1.45; color: var(--pk-muted)">Kai gets the listing with your note and decides himself.</div></div></div></sc-if>
+<sc-if value="{{ra_1}}" hint-placeholder-val="{{ false }}"><div style="display: flex; gap: 12px; padding: 14px; border-radius: 14px; background: var(--pk-accent-soft)"><div style="color: var(--pk-accent-text); flex-shrink: 0"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"></path></svg></div><div style="display: flex; flex-direction: column; gap: 3px"><div style="font-size: 14px; font-weight: 600; color: var(--pk-text)">Assign</div><div style="font-size: 13px; line-height: 1.45; color: var(--pk-muted)">The team picks this home. Kai approves before anything is booked.</div></div></div></sc-if>
+<sc-if value="{{ra_2}}" hint-placeholder-val="{{ false }}"><div style="display: flex; gap: 12px; padding: 14px; border-radius: 14px; background: var(--pk-warning-soft)"><div style="color: var(--pk-warning); flex-shrink: 0"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"></circle><circle cx="17" cy="9" r="2.5"></circle><path d="M3 20a6 6 0 0 1 12 0M15 20a4.5 4.5 0 0 1 6-4"></path></svg></div><div style="display: flex; flex-direction: column; gap: 3px"><div style="font-size: 14px; font-weight: 600; color: var(--pk-text)">Book on his behalf</div><div style="font-size: 13px; line-height: 1.45; color: var(--pk-muted)">The team sends the request. Kai and a team approver must both approve.</div></div></div></sc-if>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; color: var(--pk-muted)">Note to Kai<textarea placeholder="" style="height: 70px; border-radius: 12px; border: 1px solid var(--pk-line); background: var(--pk-card); color: var(--pk-text); padding: 12px; font: 400 15px Inter, sans-serif; resize: none">Close to the facility and allows dogs.</textarea></label>
+<div style="margin-top: auto; display: flex; flex-direction: column; gap: 10px"><a href="TeamAssign.dc.html" style="display: flex; align-items: center; justify-content: center; gap: 8px; height: 54px; border-radius: 14px; background: var(--pk-accent); color: var(--pk-on-accent); border: 0; font: 700 16px Inter, sans-serif; box-sizing: border-box; width: 100%">Continue</a></div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"theme":{"editor":"enum","options":["Dark","Light"],"default":"Dark"},"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+
+  pkTheme(mode) {
+    const T = mode === 'Light' ? {
+      bg: '#F5F6F8', bar: '#FFFFFF', card: '#FFFFFF', card2: '#EEF0F3', fill: '#E3E6EA', line: '#DDE1E6', divider: '#ECEEF1',
+      text: '#0A0B0D', muted: '#5A616C', accent: '#268EF1', 'on-accent': '#000000', 'accent-text': '#1A6FC4',
+      'accent-soft': '#E3F0FD', success: '#1F8A55', 'success-soft': '#E2F5EA', warning: '#A65F00', 'warning-soft': '#FFF1DD',
+      danger: '#C0392B', 'danger-soft': '#FDE7E4', knob: '#FFFFFF', 'star-off': '#D5D9DF', overlay: 'rgba(255,255,255,0.92)'
+    } : {
+      bg: '#0A0B0D', bar: '#101215', card: '#16181C', card2: '#1E2126', fill: '#2A2E35', line: '#2A2E35', divider: '#22252B',
+      text: '#F5F7FA', muted: '#A1A8B3', accent: '#268EF1', 'on-accent': '#000000', 'accent-text': '#5AAAF5',
+      'accent-soft': '#10233A', success: '#5FD3A0', 'success-soft': '#12301F', warning: '#F5A54A', 'warning-soft': '#3A2810',
+      danger: '#FF8A80', 'danger-soft': '#3A1616', knob: '#0A0B0D', 'star-off': '#3A3F48', overlay: 'rgba(10,11,13,0.82)'
+    };
+    return Object.keys(T).map((k) => '--pk-' + k + ': ' + T[k]).join('; ') + ';';
+  }
+  pkLogo(mode) {
+    return mode === 'Light' ? '/_blob/fa52c3e041f2a51a5a4ad20dafd9c2fc' : '/_blob/2cfa99538905ecb4e6ce2ff6a087981a';
+  }
+  renderVals() {
+    const mode = this.props.theme ?? 'Dark';
+    const v = this.pkVals() || {};
+    v.vars = this.pkTheme(mode);
+    v.logo = this.pkLogo(mode);
+    return v;
+  }
+
+  pkVals() {
+    const s = this.state || {};
+    const v = {};
+    const C = [["seg", "ra", 3, 0]];
+    const on = (b) => b;
+    for (const [kind, k, n, def] of C) {
+      const cur = s[k] ?? def;
+      const max = kind === 'cal' ? n + 1 : n;
+      for (let i = 0; i < max; i++) {
+        const sel = cur === i;
+        v[k + '_' + i] = on(sel);
+        v['set_' + k + '_' + i] = () => this.setState({ [k]: i });
+        v[k + '_' + i + '_bg'] = sel ? 'var(--pk-accent)' : (kind === 'cal' ? 'transparent' : (kind === 'chip' ? 'var(--pk-card)' : 'transparent'));
+        v[k + '_' + i + '_fg'] = sel ? 'var(--pk-on-accent)' : 'var(--pk-text)';
+        v[k + '_' + i + '_bd'] = sel ? 'var(--pk-accent)' : 'var(--pk-line)';
+      }
+    }
+    const extra = (() => { return {}; })() || {};
+    return Object.assign(v, extra);
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Review your stay</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>body{margin:0}a{color:var(--pk-accent-text);text-decoration:none}a:hover{opacity:0.85}</style>
+</helmet>
+<div style="{{vars}} width: 390px; height: 844px; box-sizing: border-box; background: var(--pk-bg); color: var(--pk-text); font-family: Inter, system-ui, sans-serif; display: flex; flex-direction: column; padding: 56px 20px 30px; gap: 14px">
+<div style="display: flex; align-items: center; gap: 12px">
+<a href="Trip.dc.html" aria-label="Back" style="width: 44px; height: 44px; border-radius: 12px; background: var(--pk-card); display: flex; align-items: center; justify-content: center; color: var(--pk-text)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"></path></svg></a>
+<h1 style="margin: 0; font-family: Outfit, Inter, sans-serif; font-weight: 700; letter-spacing: -0.5px; font-size: 22px">How was your stay?</h1>
+</div>
+<div style="font-size: 13px; color: var(--pk-muted)">Summerlin 3BR · Feb 1 to May 31</div>
+<div style="display: flex; flex-direction: column; border-radius: 16px; background: var(--pk-card); padding: 4px 16px">
+<sc-for list="{{cats}}" as="c" hint-placeholder-count="5">
+<div style="display: flex; align-items: center; justify-content: space-between; min-height: 52px; border-bottom: {{c.border}}">
+<span style="font-size: 14px">{{c.label}}</span>
+<div style="display: flex; gap: 2px">
+<sc-for list="{{c.stars}}" as="s" hint-placeholder-count="5">
+<button type="button" onClick="{{s.pick}}" aria-label="{{s.aria}}" style="width: 32px; height: 44px; border: 0; padding: 0; background: transparent; color: {{s.color}}; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"></path></svg></button>
+</sc-for>
+</div>
+</div>
+</sc-for>
+</div>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; color: var(--pk-muted)">Public review<textarea placeholder="What should the next player know?" style="height: 96px; border-radius: 12px; border: 1px solid var(--pk-line); background: var(--pk-card); color: var(--pk-text); padding: 12px; font: 400 15px Inter, sans-serif; resize: none"></textarea></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; color: var(--pk-muted)">Private note to ProKribs (optional)<textarea style="height: 64px; border-radius: 12px; border: 1px solid var(--pk-line); background: var(--pk-card); color: var(--pk-text); padding: 12px; font: 400 15px Inter, sans-serif; resize: none"></textarea></label>
+<p style="margin: 0; font-size: 12px; line-height: 1.5; color: var(--pk-muted)">Reviews post when both you and the host submit, or after 14 days. Your review shows your first name only.</p>
+<a href="Trip.dc.html" style="margin-top: auto; display: flex; align-items: center; justify-content: center; height: 54px; border-radius: 14px; background: var(--pk-accent); color: var(--pk-on-accent); font-weight: 700; font-size: 16px">Submit review</a>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"theme":{"editor":"enum","options":["Dark","Light"],"default":"Dark"},"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  pkTheme(mode) {
+    const T = mode === 'Light' ? {
+      bg: '#F5F6F8', bar: '#FFFFFF', card: '#FFFFFF', card2: '#EEF0F3', fill: '#E3E6EA', line: '#DDE1E6', divider: '#ECEEF1',
+      text: '#0A0B0D', muted: '#5A616C', accent: '#268EF1', 'on-accent': '#000000', 'accent-text': '#1A6FC4',
+      'accent-soft': '#E3F0FD', success: '#1F8A55', 'success-soft': '#E2F5EA', warning: '#A65F00', 'warning-soft': '#FFF1DD',
+      danger: '#C0392B', 'danger-soft': '#FDE7E4', knob: '#FFFFFF', 'star-off': '#D5D9DF', overlay: 'rgba(255,255,255,0.92)'
+    } : {
+      bg: '#0A0B0D', bar: '#101215', card: '#16181C', card2: '#1E2126', fill: '#2A2E35', line: '#2A2E35', divider: '#22252B',
+      text: '#F5F7FA', muted: '#A1A8B3', accent: '#268EF1', 'on-accent': '#000000', 'accent-text': '#5AAAF5',
+      'accent-soft': '#10233A', success: '#5FD3A0', 'success-soft': '#12301F', warning: '#F5A54A', 'warning-soft': '#3A2810',
+      danger: '#FF8A80', 'danger-soft': '#3A1616', knob: '#0A0B0D', 'star-off': '#3A3F48', overlay: 'rgba(10,11,13,0.82)'
+    };
+    return Object.keys(T).map((k) => '--pk-' + k + ': ' + T[k]).join('; ') + ';';
+  }
+  pkLogo(mode) {
+    return mode === 'Light' ? '/_blob/fa52c3e041f2a51a5a4ad20dafd9c2fc' : '/_blob/2cfa99538905ecb4e6ce2ff6a087981a';
+  }
+  renderVals() {
+    const mode = this.props.theme ?? 'Dark';
+    const v = this.pkVals() || {};
+    v.vars = this.pkTheme(mode);
+    v.logo = this.pkLogo(mode);
+    return v;
+  }
+
+  constructor(p) { super(p); this.state = { r: [5, 5, 4, 5, 0] }; }
+  pkVals() {
+    const labels = ['Cleanliness', 'Accuracy', 'Location and commute', 'Host communication', 'Value'];
+    const r = this.state.r;
+    const cats = labels.map((label, i) => ({
+      label, border: i === labels.length - 1 ? '0' : '1px solid var(--pk-divider)',
+      stars: [1, 2, 3, 4, 5].map((n) => ({
+        color: n <= r[i] ? 'var(--pk-accent)' : 'var(--pk-star-off)', aria: label + ' ' + n + ' stars',
+        pick: () => { const x = r.slice(); x[i] = n; this.setState({ r: x }); }
+      }))
+    }));
+    return { cats };
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Host today</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>body{margin:0}a{color:var(--pk-accent-text);text-decoration:none}a:hover{opacity:0.85}</style>
+</helmet>
+<div style="{{vars}} width: 390px; height: 844px; box-sizing: border-box; background: var(--pk-bg); color: var(--pk-text); font-family: Inter, system-ui, sans-serif; display: flex; flex-direction: column">
+<div style="flex: 1; overflow: hidden; padding: 56px 20px 16px; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; flex-direction: column; gap: 2px"><div style="font-size: 13px; color: var(--pk-muted)">Host</div><div style="font-family: Outfit, Inter, sans-serif; font-weight: 700; letter-spacing: -0.5px; font-size: 24px">Hi, Dana</div></div>
+<a href="HostRequest.dc.html" style="display: flex; align-items: center; gap: 14px; padding: 16px; border-radius: 16px; background: var(--pk-accent); color: var(--pk-on-accent)">
+<div style="width: 40px; height: 40px; border-radius: 12px; background: rgba(0,0,0,0.12); display: flex; align-items: center; justify-content: center; font-weight: 700">1</div>
+<div style="flex: 1"><div style="font-weight: 700; font-size: 15px">New booking request</div><div style="font-size: 13px">Respond within 23h 12m</div></div>
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg>
+</a>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px">
+<div style="padding: 14px; border-radius: 16px; background: var(--pk-card); display: flex; flex-direction: column; gap: 4px"><div style="font-size: 12px; color: var(--pk-muted)">If you accept</div><div style="font-size: 22px; font-weight: 700">$21,600</div><div style="font-size: 12px; color: var(--pk-muted)">Paid $5,400 a month</div></div>
+<div style="padding: 14px; border-radius: 16px; background: var(--pk-card); display: flex; flex-direction: column; gap: 4px"><div style="font-size: 12px; color: var(--pk-muted)">Listings live</div><div style="font-size: 22px; font-weight: 700">1 of 2</div><div style="font-size: 12px; color: var(--pk-muted)">1 needs attention</div></div>
+</div>
+<div style="display: flex; align-items: center; justify-content: space-between"><h2 style="margin: 0; font-family: Outfit, Inter, sans-serif; font-weight: 700; letter-spacing: -0.5px; font-size: 18px">Your listings</h2><a href="ListingEditor.dc.html" style="font-size: 13px">Add listing</a></div>
+<a href="ListingEditor.dc.html" style="display: flex; gap: 12px; align-items: center; padding: 12px; border-radius: 16px; background: var(--pk-card); color: var(--pk-text)">
+<div role="img" aria-label="living photo" style="position: relative; overflow: hidden; height: 64px; border-radius: 12px; background: linear-gradient(180deg, #E9DCC9, #C9B497); flex-shrink: 0; width: 64px"><div style="position: absolute; left: 0; right: 0; bottom: 0; height: 34%; background: linear-gradient(180deg, #C9B497, #8C6E52)"></div><div style="position: absolute; right: 10%; top: 14%; width: 30%; height: 40%; background: linear-gradient(160deg, #FFFFFF, #E8F2FA); border: 4px solid #C9B497; opacity: 0.9"></div><div style="position: absolute; left: 8%; bottom: 22%; width: 46%; height: 22%; background: #4E6E8E; border-radius: 10px 10px 4px 4px"></div><div style="position: absolute; left: 12%; bottom: 36%; width: 12%; height: 10%; background: #8C6E52; border-radius: 4px"></div></div>
+<div style="flex: 1; display: flex; flex-direction: column; gap: 3px"><div style="font-weight: 600; font-size: 14px">Summerlin 3BR</div><div style="font-size: 12px; color: var(--pk-muted)">$6,000 / month</div><div style="font-size: 12px; color: var(--pk-success); font-weight: 600">Live · 1 request pending</div></div>
+</a>
+<a href="ListingEditor.dc.html" style="display: flex; gap: 12px; align-items: center; padding: 12px; border-radius: 16px; background: var(--pk-card); color: var(--pk-text)">
+<div role="img" aria-label="townhome photo" style="position: relative; overflow: hidden; height: 64px; border-radius: 12px; background: linear-gradient(180deg, #A8CFEA 0%, #DCEBF5 62%); flex-shrink: 0; width: 64px"><div style="position: absolute; left: 0; right: 0; bottom: 0; height: 38%; background: #4A6A42"></div><div style="position: absolute; left: 18%; bottom: 30%; width: 64%; height: 42%; background: #D9CBB5; border-radius: 4px"></div><div style="position: absolute; left: 12%; bottom: 70%; width: 76%; height: 0; border-left: 20px solid transparent; border-right: 20px solid transparent; border-bottom: 18px solid #9B7F64"></div><div style="position: absolute; left: 26%; bottom: 40%; width: 14%; height: 18%; background: #F4E6B8; opacity: 0.9"></div><div style="position: absolute; left: 60%; bottom: 40%; width: 14%; height: 18%; background: #F4E6B8; opacity: 0.9"></div></div>
+<div style="flex: 1; display: flex; flex-direction: column; gap: 3px"><div style="font-weight: 600; font-size: 14px">Henderson 2BR</div><div style="font-size: 12px; color: var(--pk-muted)">$4,200 / month</div><div style="font-size: 12px; color: var(--pk-warning); font-weight: 600">Needs 2 more photos</div></div>
+</a>
+</div>
+<nav aria-label="Main" style="display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); padding: 8px 8px 28px; border-top: 1px solid var(--pk-divider); background: var(--pk-bar)"><a href="HostHome.dc.html" aria-current="page" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-height: 48px; font-size: 11px; font-weight: 600; color: var(--pk-accent-text)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M3 10h18M8 3v4M16 3v4"></path></svg>Today</a><a href="Portfolio.dc.html" aria-current="false" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-height: 48px; font-size: 11px; font-weight: 500; color: var(--pk-muted)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V5l8-2v18M12 21V9l8 2v10M8 8h.01M8 12h.01M8 16h.01M16 14h.01M16 17h.01"></path></svg>Properties</a><a href="Conversations.dc.html" aria-current="false" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-height: 48px; font-size: 11px; font-weight: 500; color: var(--pk-muted)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"></path></svg>Inbox</a><a href="HostEarnings.dc.html" aria-current="false" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-height: 48px; font-size: 11px; font-weight: 500; color: var(--pk-muted)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M16 7.5c0-1.9-1.8-3-4-3s-4 1.1-4 3 1.8 2.6 4 3 4 1.1 4 3-1.8 3-4 3-4-1.1-4-3"></path></svg>Earnings</a><a href="Profile.dc.html" aria-current="false" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-height: 48px; font-size: 11px; font-weight: 500; color: var(--pk-muted)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 21a8 8 0 0 1 16 0"></path></svg>Profile</a></nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"theme":{"editor":"enum","options":["Dark","Light"],"default":"Dark"},"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  pkTheme(mode) {
+    const T = mode === 'Light' ? {
+      bg: '#F5F6F8', bar: '#FFFFFF', card: '#FFFFFF', card2: '#EEF0F3', fill: '#E3E6EA', line: '#DDE1E6', divider: '#ECEEF1',
+      text: '#0A0B0D', muted: '#5A616C', accent: '#268EF1', 'on-accent': '#000000', 'accent-text': '#1A6FC4',
+      'accent-soft': '#E3F0FD', success: '#1F8A55', 'success-soft': '#E2F5EA', warning: '#A65F00', 'warning-soft': '#FFF1DD',
+      danger: '#C0392B', 'danger-soft': '#FDE7E4', knob: '#FFFFFF', 'star-off': '#D5D9DF', overlay: 'rgba(255,255,255,0.92)'
+    } : {
+      bg: '#0A0B0D', bar: '#101215', card: '#16181C', card2: '#1E2126', fill: '#2A2E35', line: '#2A2E35', divider: '#22252B',
+      text: '#F5F7FA', muted: '#A1A8B3', accent: '#268EF1', 'on-accent': '#000000', 'accent-text': '#5AAAF5',
+      'accent-soft': '#10233A', success: '#5FD3A0', 'success-soft': '#12301F', warning: '#F5A54A', 'warning-soft': '#3A2810',
+      danger: '#FF8A80', 'danger-soft': '#3A1616', knob: '#0A0B0D', 'star-off': '#3A3F48', overlay: 'rgba(10,11,13,0.82)'
+    };
+    return Object.keys(T).map((k) => '--pk-' + k + ': ' + T[k]).join('; ') + ';';
+  }
+  pkLogo(mode) {
+    return mode === 'Light' ? '/_blob/fa52c3e041f2a51a5a4ad20dafd9c2fc' : '/_blob/2cfa99538905ecb4e6ce2ff6a087981a';
+  }
+  renderVals() {
+    const mode = this.props.theme ?? 'Dark';
+    const v = this.pkVals() || {};
+    v.vars = this.pkTheme(mode);
+    v.logo = this.pkLogo(mode);
+    return v;
+  }
+
+  pkVals() { return {}; }
+}
+</script>
+</body>
+</html>

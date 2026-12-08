@@ -3,13 +3,14 @@
 <head>
 <meta charset="utf-8">
 <title>FAQ</title>
+<script>window.PK_WIRE = {"Previous month": {"toast": "The prototype shows one sample month. The app pages through months here."}, "Next month": {"toast": "The prototype shows one sample month. The app pages through months here."}, "Add photos": {"toast": "Photo added. Uploads are simulated in the prototype."}, "Add photo": {"toast": "Photo added. Uploads are simulated in the prototype."}, "Download PDF": {"toast": "PDF download is simulated in the prototype."}};</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="stylesheet" href="frame.css">
 <script src="runtime.js"></script>
 <script src="frame.js" defer></script>
 </head>
 <body>
-<div class="pk-bar"><a href="index.html">All screens</a><span>28 FAQ</span><button type="button" class="pk-toggle" onclick="pkSetTheme(pkTheme() === 'Light' ? 'Dark' : 'Light')">Switch to <script>document.write(pkTheme() === "Light" ? "dark" : "light")</script> mode</button></div>
+<div class="pk-bar"><a href="index.html">All screens</a><span>FAQ</span><button type="button" class="pk-toggle" onclick="pkSetTheme(pkTheme() === 'Light' ? 'Dark' : 'Light')">Switch theme</button></div>
 <x-dc>
 <helmet>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
@@ -71,14 +72,14 @@ class Component extends DCLogic {
         ['Who can book on ProKribs?', 'Verified professional athletes and their approved households. Every member passes ID, selfie and playing status checks before booking.'],
         ['Why is the minimum stay 31 nights?', 'ProKribs is built for season length stays. Stays of 31 nights or more are treated as monthly rentals, not short term hotel stays.'],
         ['When is my card charged?', 'Your card is only held when you request. It is charged when the host accepts. After that, rent is charged on the same day each month.'],
-        ['What if I am traded or released?', 'Tell us right away from Help. You can end your stay early under the trade or release policy. [Terms pending]'],
-        ['How do I get my deposit back?', 'Complete the move-out checklist with photos. Your $500 deposit is returned within [X] days unless the host files an approved damage claim.'],
+        ['What if I am traded or released?', 'Tell us right away from Help. You can end your stay early under the trade or release policy. Terms are a pending business decision.'],
+        ['How do I get my deposit back?', 'Complete the move-out checklist with photos. Your $500 deposit is returned after move-out unless the host files an approved damage claim.'],
         ['Who can see my information?', 'Hosts see your first name, last initial and verification badges. Your full name, team and contact info are shared only after a booking is confirmed.']
       ]],
       ['Hosts', [
         ['How do I get paid?', 'Payouts go to your bank through Stripe each month, minus the 10% host fee. Month one is released 24 hours after move-in.'],
         ['What do I need to list?', 'At least 5 photos, proof you own or can sublease the home, house rules, and a connected Stripe account.'],
-        ['What if there is damage?', 'File a claim with photos within [X] days of move-out. We compare it to the move-in checklist before using the deposit.'],
+        ['What if there is damage?', 'File a claim with photos within the claim window after move-out (window is a pending decision). We compare it to the move-in checklist before using the deposit.'],
         ['Can I choose who stays?', 'Yes. You accept or decline each request. Declines need a reason and must follow our nondiscrimination policy.']
       ]],
       ['Account', [

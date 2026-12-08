@@ -1,0 +1,2007 @@
+{
+"v": 3,
+"createdOnFiles": {
+"v": 1,
+"at": "2026-10-23T09:20:00Z"
+},
+"title": "ProKribs App Design",
+"launch": {
+"view": "canvas",
+"page": "dark"
+},
+"pages": [
+{
+"id": "dark",
+"name": "Dark mode"
+},
+{
+"id": "light",
+"name": "Light mode"
+}
+],
+"boards": {
+"Main.dc.html": {
+"x": 0,
+"y": 0,
+"w": 390,
+"h": 844,
+"title": "01 Welcome",
+"is_interactive": true,
+"radius": 36,
+"page": "dark"
+},
+"SignUp.dc.html": {
+"x": 470,
+"y": 0,
+"w": 390,
+"h": 844,
+"title": "02 Create account",
+"is_interactive": true,
+"radius": 36,
+"page": "dark"
+},
+"Agreements.dc.html": {
+"x": 940,
+"y": 0,
+"w": 390,
+"h": 844,
+"title": "02b Terms and agreements",
+"is_interactive": true,
+"radius": 36,
+"page": "dark"
+},
+"VerifyPhone.dc.html": {
+"x": 1410,
+"y": 0,
+"w": 390,
+"h": 844,
+"title": "03 Verify phone and email",
+"is_interactive": true,
+"radius": 36,
+"page": "dark"
+},
+"VerifyID.dc.html": {
+"x": 1880,
+"y": 0,
+"w": 390,
+"h": 844,
+"title": "04 ID and selfie",
+"is_interactive": true,
+"radius": 36,
+"page": "dark"
+},
+"AthleteProfile.dc.html": {
+"x": 2350,
+"y": 0,
+"w": 390,
+"h": 844,
+"title": "05 Playing status",
+"is_interactive": true,
+"radius": 36,
+"page": "dark"
+},
+"UnderReview.dc.html": {
+"x": 2820,
+"y": 0,
+"w": 390,
+"h": 844,
+"title": "06 Under review",
+"is_interactive": true,
+"radius": 36,
+"page": "dark"
+},
+"Home.dc.html": {
+"x": 0,
+"y": 1244,
+"w": 390,
+"h": 844,
+"title": "07 Home",
+"is_interactive": true,
+"radius": 36,
+"page": "dark"
+},
+"Search.dc.html": {
+"x": 470,
+"y": 1244,
+"w": 390,
+"h": 844,
+"title": "08 Search and map",
+"is_interactive": true,
+"radius": 36,
+"page": "dark"
+},
+"Listing.dc.html": {
+"x": 940,
+"y": 1244,
+"w": 390,
+"h": 844,
+"title": "09 Listing detail",
+"is_interactive": true,
+"radius": 36,
+"page": "dark"
+},
+"Dates.dc.html": {
+"x": 1410,
+"y": 1244,
+"w": 390,
+"h": 844,
+"title": "10 Choose your stay",
+"is_interactive": true,
+"radius": 36,
+"page": "dark"
+},
+"Saved.dc.html": {
+"x": 1880,
+"y": 1244,
+"w": 390,
+"h": 844,
+"title": "10b Saved homes",
+"is_interactive": true,
+"radius": 36,
+"page": "dark"
+},
+"Checkout.dc.html": {
+"x": 0,
+"y": 2488,
+"w": 390,
+"h": 844,
+"title": "11 Review and pay",
+"is_interactive": true,
+"radius": 36,
+"page": "dark"
+},
+"Requested.dc.html": {
+"x": 470,
+"y": 2488,
+"w": 390,
+"h": 844,
+"title": "12 Request sent",
+"is_interactive": true,
+"radius": 36,
+"page": "dark"
+},
+"Trip.dc.html": {
+"x": 940,
+"y": 2488,
+"w": 390,
+"h": 844,
+"title": "13 Trip",
+"is_interactive": true,
+"radius": 36,
+"page": "dark"
+},
+"Payments.dc.html": {
+"x": 1410,
+"y": 2488,
+"w": 390,
+"h": 844,
+"title": "14 Payment schedule",
+"is_interactive": true,
+"radius": 36,
+"page": "dark"
+},
+"Inbox.dc.html": {
+"x": 0,
+"y": 3732,
+"w": 390,
+"h": 844,
+"title": "15 Messages",
+"is_interactive": true,
+"radius": 36,
+"page": "dark"
+},
+"Support.dc.html": {
+"x": 470,
+"y": 3732,
+"w": 390,
+"h": 844,
+"title": "16 Help 24/7",
+"is_interactive": true,
+"radius": 36,
+"page": "dark"
+},
+"MoveIn.dc.html": {
+"x": 940,
+"y": 3732,
+"w": 390,
+"h": 844,
+"title": "16b Move-in checklist",
+"is_interactive": true,
+"radius": 36,
+"page": "dark"
+},
+"Review.dc.html": {
+"x": 1410,
+"y": 3732,
+"w": 390,
+"h": 844,
+"title": "16c Review your stay",
+"is_interactive": true,
+"radius": 36,
+"page": "dark"
+},
+"HostHome.dc.html": {
+"x": 0,
+"y": 4976,
+"w": 390,
+"h": 844,
+"title": "18 Host today",
+"is_interactive": true,
+"radius": 36,
+"page": "dark"
+},
+"HostRequest.dc.html": {
+"x": 470,
+"y": 4976,
+"w": 390,
+"h": 844,
+"title": "19 Booking request",
+"is_interactive": true,
+"radius": 36,
+"page": "dark"
+},
+"ListingEditor.dc.html": {
+"x": 940,
+"y": 4976,
+"w": 390,
+"h": 844,
+"title": "20 Listing editor",
+"is_interactive": true,
+"radius": 36,
+"page": "dark"
+},
+"Payouts.dc.html": {
+"x": 1410,
+"y": 4976,
+"w": 390,
+"h": 844,
+"title": "21 Payouts",
+"is_interactive": true,
+"radius": 36,
+"page": "dark"
+},
+"TeamHousing.dc.html": {
+"x": 0,
+"y": 6220,
+"w": 390,
+"h": 844,
+"title": "22 Team housing",
+"is_interactive": true,
+"radius": 36,
+"page": "dark"
+},
+"AdminVerify.dc.html": {
+"x": 470,
+"y": 6220,
+"w": 390,
+"h": 844,
+"title": "23 Admin: verify member",
+"is_interactive": true,
+"radius": 36,
+"page": "dark"
+},
+"AdminListing.dc.html": {
+"x": 940,
+"y": 6220,
+"w": 390,
+"h": 844,
+"title": "24 Admin: review listing",
+"is_interactive": true,
+"radius": 36,
+"page": "dark"
+},
+"Profile.dc.html": {
+"x": 0,
+"y": 7464,
+"w": 390,
+"h": 844,
+"title": "17 Account",
+"is_interactive": true,
+"radius": 36,
+"page": "dark"
+},
+"Security.dc.html": {
+"x": 470,
+"y": 7464,
+"w": 390,
+"h": 844,
+"title": "25 Security and privacy",
+"is_interactive": true,
+"radius": 36,
+"page": "dark"
+},
+"Notifications.dc.html": {
+"x": 940,
+"y": 7464,
+"w": 390,
+"h": 844,
+"title": "26 Notifications",
+"is_interactive": true,
+"radius": 36,
+"page": "dark"
+},
+"Appearance.dc.html": {
+"x": 1410,
+"y": 7464,
+"w": 390,
+"h": 844,
+"title": "27 Appearance",
+"is_interactive": true,
+"radius": 36,
+"page": "dark"
+},
+"FAQ.dc.html": {
+"x": 1880,
+"y": 7464,
+"w": 390,
+"h": 844,
+"title": "28 FAQ",
+"is_interactive": true,
+"radius": 36,
+"page": "dark"
+},
+"Contact.dc.html": {
+"x": 2350,
+"y": 7464,
+"w": 390,
+"h": 844,
+"title": "29 Contact us",
+"is_interactive": true,
+"radius": 36,
+"page": "dark"
+},
+"Main_Light.dc.html": {
+"x": 0,
+"y": 0,
+"w": 390,
+"h": 844,
+"title": "01 Welcome (light)",
+"radius": 36,
+"page": "light"
+},
+"SignUp_Light.dc.html": {
+"x": 470,
+"y": 0,
+"w": 390,
+"h": 844,
+"title": "02 Create account (light)",
+"radius": 36,
+"page": "light"
+},
+"Agreements_Light.dc.html": {
+"x": 940,
+"y": 0,
+"w": 390,
+"h": 844,
+"title": "02b Terms and agreements (light)",
+"radius": 36,
+"page": "light"
+},
+"VerifyPhone_Light.dc.html": {
+"x": 1410,
+"y": 0,
+"w": 390,
+"h": 844,
+"title": "03 Verify phone and email (light)",
+"radius": 36,
+"page": "light"
+},
+"VerifyID_Light.dc.html": {
+"x": 1880,
+"y": 0,
+"w": 390,
+"h": 844,
+"title": "04 ID and selfie (light)",
+"radius": 36,
+"page": "light"
+},
+"AthleteProfile_Light.dc.html": {
+"x": 2350,
+"y": 0,
+"w": 390,
+"h": 844,
+"title": "05 Playing status (light)",
+"radius": 36,
+"page": "light"
+},
+"UnderReview_Light.dc.html": {
+"x": 2820,
+"y": 0,
+"w": 390,
+"h": 844,
+"title": "06 Under review (light)",
+"radius": 36,
+"page": "light"
+},
+"Home_Light.dc.html": {
+"x": 0,
+"y": 1244,
+"w": 390,
+"h": 844,
+"title": "07 Home (light)",
+"radius": 36,
+"page": "light"
+},
+"Search_Light.dc.html": {
+"x": 470,
+"y": 1244,
+"w": 390,
+"h": 844,
+"title": "08 Search and map (light)",
+"radius": 36,
+"page": "light"
+},
+"Listing_Light.dc.html": {
+"x": 940,
+"y": 1244,
+"w": 390,
+"h": 844,
+"title": "09 Listing detail (light)",
+"radius": 36,
+"page": "light"
+},
+"Dates_Light.dc.html": {
+"x": 1410,
+"y": 1244,
+"w": 390,
+"h": 844,
+"title": "10 Choose your stay (light)",
+"radius": 36,
+"page": "light"
+},
+"Saved_Light.dc.html": {
+"x": 1880,
+"y": 1244,
+"w": 390,
+"h": 844,
+"title": "10b Saved homes (light)",
+"radius": 36,
+"page": "light"
+},
+"Checkout_Light.dc.html": {
+"x": 0,
+"y": 2488,
+"w": 390,
+"h": 844,
+"title": "11 Review and pay (light)",
+"radius": 36,
+"page": "light"
+},
+"Requested_Light.dc.html": {
+"x": 470,
+"y": 2488,
+"w": 390,
+"h": 844,
+"title": "12 Request sent (light)",
+"radius": 36,
+"page": "light"
+},
+"Trip_Light.dc.html": {
+"x": 940,
+"y": 2488,
+"w": 390,
+"h": 844,
+"title": "13 Trip (light)",
+"radius": 36,
+"page": "light"
+},
+"Payments_Light.dc.html": {
+"x": 1410,
+"y": 2488,
+"w": 390,
+"h": 844,
+"title": "14 Payment schedule (light)",
+"radius": 36,
+"page": "light"
+},
+"Inbox_Light.dc.html": {
+"x": 0,
+"y": 3732,
+"w": 390,
+"h": 844,
+"title": "15 Messages (light)",
+"radius": 36,
+"page": "light"
+},
+"Support_Light.dc.html": {
+"x": 470,
+"y": 3732,
+"w": 390,
+"h": 844,
+"title": "16 Help 24/7 (light)",
+"radius": 36,
+"page": "light"
+},
+"MoveIn_Light.dc.html": {
+"x": 940,
+"y": 3732,
+"w": 390,
+"h": 844,
+"title": "16b Move-in checklist (light)",
+"radius": 36,
+"page": "light"
+},
+"Review_Light.dc.html": {
+"x": 1410,
+"y": 3732,
+"w": 390,
+"h": 844,
+"title": "16c Review your stay (light)",
+"radius": 36,
+"page": "light"
+},
+"HostHome_Light.dc.html": {
+"x": 0,
+"y": 4976,
+"w": 390,
+"h": 844,
+"title": "18 Host today (light)",
+"radius": 36,
+"page": "light"
+},
+"HostRequest_Light.dc.html": {
+"x": 470,
+"y": 4976,
+"w": 390,
+"h": 844,
+"title": "19 Booking request (light)",
+"radius": 36,
+"page": "light"
+},
+"ListingEditor_Light.dc.html": {
+"x": 940,
+"y": 4976,
+"w": 390,
+"h": 844,
+"title": "20 Listing editor (light)",
+"radius": 36,
+"page": "light"
+},
+"Payouts_Light.dc.html": {
+"x": 1410,
+"y": 4976,
+"w": 390,
+"h": 844,
+"title": "21 Payouts (light)",
+"radius": 36,
+"page": "light"
+},
+"TeamHousing_Light.dc.html": {
+"x": 0,
+"y": 6220,
+"w": 390,
+"h": 844,
+"title": "22 Team housing (light)",
+"radius": 36,
+"page": "light"
+},
+"AdminVerify_Light.dc.html": {
+"x": 470,
+"y": 6220,
+"w": 390,
+"h": 844,
+"title": "23 Admin: verify member (light)",
+"radius": 36,
+"page": "light"
+},
+"AdminListing_Light.dc.html": {
+"x": 940,
+"y": 6220,
+"w": 390,
+"h": 844,
+"title": "24 Admin: review listing (light)",
+"radius": 36,
+"page": "light"
+},
+"Profile_Light.dc.html": {
+"x": 0,
+"y": 7464,
+"w": 390,
+"h": 844,
+"title": "17 Account (light)",
+"radius": 36,
+"page": "light"
+},
+"Security_Light.dc.html": {
+"x": 470,
+"y": 7464,
+"w": 390,
+"h": 844,
+"title": "25 Security and privacy (light)",
+"radius": 36,
+"page": "light"
+},
+"Notifications_Light.dc.html": {
+"x": 940,
+"y": 7464,
+"w": 390,
+"h": 844,
+"title": "26 Notifications (light)",
+"radius": 36,
+"page": "light"
+},
+"Appearance_Light.dc.html": {
+"x": 1410,
+"y": 7464,
+"w": 390,
+"h": 844,
+"title": "27 Appearance (light)",
+"radius": 36,
+"page": "light"
+},
+"FAQ_Light.dc.html": {
+"x": 1880,
+"y": 7464,
+"w": 390,
+"h": 844,
+"title": "28 FAQ (light)",
+"radius": 36,
+"page": "light"
+},
+"Contact_Light.dc.html": {
+"x": 2350,
+"y": 7464,
+"w": 390,
+"h": 844,
+"title": "29 Contact us (light)",
+"radius": 36,
+"page": "light"
+},
+"Note_Security.dc.html": {
+"x": 3310,
+"y": -300,
+"w": 460,
+"h": 642,
+"title": "Note: Security baseline for the build",
+"radius": 20,
+"page": "dark"
+},
+"Note_Onboarding.dc.html": {
+"x": 3850,
+"y": -300,
+"w": 460,
+"h": 586,
+"title": "Note: Onboarding rules",
+"radius": 20,
+"page": "dark"
+},
+"Note_Brand.dc.html": {
+"x": 4390,
+"y": -300,
+"w": 460,
+"h": 749,
+"title": "Note: Brand and colors",
+"radius": 20,
+"page": "dark"
+},
+"Note_Search.dc.html": {
+"x": 2350,
+"y": 1244,
+"w": 460,
+"h": 625,
+"title": "Note: How search protects players",
+"radius": 20,
+"page": "dark"
+},
+"Note_Stripe.dc.html": {
+"x": 1880,
+"y": 2488,
+"w": 460,
+"h": 761,
+"title": "Note: Stripe booking flow",
+"radius": 20,
+"page": "dark"
+},
+"Note_Athletes.dc.html": {
+"x": 1880,
+"y": 3732,
+"w": 460,
+"h": 616,
+"title": "Note: Ideas added for pro athletes",
+"radius": 20,
+"page": "dark"
+},
+"Note_Hosts.dc.html": {
+"x": 1880,
+"y": 4976,
+"w": 460,
+"h": 545,
+"title": "Note: Host rules",
+"radius": 20,
+"page": "dark"
+},
+"Note_Admin.dc.html": {
+"x": 1410,
+"y": 6220,
+"w": 460,
+"h": 513,
+"title": "Note: Team ops and admin rules",
+"radius": 20,
+"page": "dark"
+},
+"Note_Launch.dc.html": {
+"x": 2820,
+"y": 7464,
+"w": 460,
+"h": 576,
+"title": "Note: Other things the app needs",
+"radius": 20,
+"page": "dark"
+},
+"Note_LightMode.dc.html": {
+"x": 3310,
+"y": -300,
+"w": 460,
+"h": 381,
+"title": "Note: Light mode",
+"radius": 20,
+"page": "light"
+},
+"SignIn.dc.html": {
+"x": 0,
+"y": 8708,
+"w": 390,
+"h": 844,
+"title": "30 Sign in",
+"is_interactive": true,
+"radius": 36,
+"page": "dark"
+},
+"SignIn_Light.dc.html": {
+"x": 0,
+"y": 8708,
+"w": 390,
+"h": 844,
+"title": "30 Sign in (light)",
+"radius": 36,
+"page": "light"
+},
+"ForgotPassword.dc.html": {
+"x": 470,
+"y": 8708,
+"w": 390,
+"h": 844,
+"title": "30b Reset password",
+"is_interactive": true,
+"radius": 36,
+"page": "dark"
+},
+"ForgotPassword_Light.dc.html": {
+"x": 470,
+"y": 8708,
+"w": 390,
+"h": 844,
+"title": "30b Reset password (light)",
+"radius": 36,
+"page": "light"
+},
+"SignInLocked.dc.html": {
+"x": 940,
+"y": 8708,
+"w": 390,
+"h": 844,
+"title": "31 Too many attempts",
+"is_interactive": true,
+"radius": 36,
+"page": "dark"
+},
+"SignInLocked_Light.dc.html": {
+"x": 940,
+"y": 8708,
+"w": 390,
+"h": 844,
+"title": "31 Too many attempts (light)",
+"radius": 36,
+"page": "light"
+},
+"TwoStep.dc.html": {
+"x": 1410,
+"y": 8708,
+"w": 390,
+"h": 844,
+"title": "32 Two step code",
+"is_interactive": true,
+"radius": 36,
+"page": "dark"
+},
+"TwoStep_Light.dc.html": {
+"x": 1410,
+"y": 8708,
+"w": 390,
+"h": 844,
+"title": "32 Two step code (light)",
+"radius": 36,
+"page": "light"
+},
+"Devices.dc.html": {
+"x": 1880,
+"y": 8708,
+"w": 390,
+"h": 844,
+"title": "33 Signed in devices",
+"is_interactive": true,
+"radius": 36,
+"page": "dark"
+},
+"Devices_Light.dc.html": {
+"x": 1880,
+"y": 8708,
+"w": 390,
+"h": 844,
+"title": "33 Signed in devices (light)",
+"radius": 36,
+"page": "light"
+},
+"NewSignInAlert.dc.html": {
+"x": 2350,
+"y": 8708,
+"w": 390,
+"h": 844,
+"title": "34 New sign in alert",
+"is_interactive": true,
+"radius": 36,
+"page": "dark"
+},
+"NewSignInAlert_Light.dc.html": {
+"x": 2350,
+"y": 8708,
+"w": 390,
+"h": 844,
+"title": "34 New sign in alert (light)",
+"radius": 36,
+"page": "light"
+},
+"SecureAccount.dc.html": {
+"x": 2820,
+"y": 8708,
+"w": 390,
+"h": 844,
+"title": "34b Account secured",
+"is_interactive": true,
+"radius": 36,
+"page": "dark"
+},
+"SecureAccount_Light.dc.html": {
+"x": 2820,
+"y": 8708,
+"w": 390,
+"h": 844,
+"title": "34b Account secured (light)",
+"radius": 36,
+"page": "light"
+},
+"SessionExpired.dc.html": {
+"x": 3290,
+"y": 8708,
+"w": 390,
+"h": 844,
+"title": "35 Session timed out",
+"is_interactive": true,
+"radius": 36,
+"page": "dark"
+},
+"SessionExpired_Light.dc.html": {
+"x": 3290,
+"y": 8708,
+"w": 390,
+"h": 844,
+"title": "35 Session timed out (light)",
+"radius": 36,
+"page": "light"
+},
+"NoAccess.dc.html": {
+"x": 3760,
+"y": 8708,
+"w": 390,
+"h": 844,
+"title": "36 No access",
+"is_interactive": true,
+"radius": 36,
+"page": "dark"
+},
+"NoAccess_Light.dc.html": {
+"x": 3760,
+"y": 8708,
+"w": 390,
+"h": 844,
+"title": "36 No access (light)",
+"radius": 36,
+"page": "light"
+},
+"EmailVerified.dc.html": {
+"x": 0,
+"y": 9952,
+"w": 390,
+"h": 844,
+"title": "37 Email confirmed",
+"is_interactive": true,
+"radius": 36,
+"page": "dark"
+},
+"EmailVerified_Light.dc.html": {
+"x": 0,
+"y": 9952,
+"w": 390,
+"h": 844,
+"title": "37 Email confirmed (light)",
+"radius": 36,
+"page": "light"
+},
+"ResumeSignup.dc.html": {
+"x": 470,
+"y": 9952,
+"w": 390,
+"h": 844,
+"title": "38 Pick up where you left off",
+"is_interactive": true,
+"radius": 36,
+"page": "dark"
+},
+"ResumeSignup_Light.dc.html": {
+"x": 470,
+"y": 9952,
+"w": 390,
+"h": 844,
+"title": "38 Pick up where you left off (light)",
+"radius": 36,
+"page": "light"
+},
+"DuplicateAccount.dc.html": {
+"x": 940,
+"y": 9952,
+"w": 390,
+"h": 844,
+"title": "39 Already registered",
+"is_interactive": true,
+"radius": 36,
+"page": "dark"
+},
+"DuplicateAccount_Light.dc.html": {
+"x": 940,
+"y": 9952,
+"w": 390,
+"h": 844,
+"title": "39 Already registered (light)",
+"radius": 36,
+"page": "light"
+},
+"TeamInvite.dc.html": {
+"x": 1410,
+"y": 9952,
+"w": 390,
+"h": 844,
+"title": "40 Team staff invite",
+"is_interactive": true,
+"radius": 36,
+"page": "dark"
+},
+"TeamInvite_Light.dc.html": {
+"x": 1410,
+"y": 9952,
+"w": 390,
+"h": 844,
+"title": "40 Team staff invite (light)",
+"radius": 36,
+"page": "light"
+},
+"PolicyUpdate.dc.html": {
+"x": 1880,
+"y": 9952,
+"w": 390,
+"h": 844,
+"title": "41 Updated terms",
+"is_interactive": true,
+"radius": 36,
+"page": "dark"
+},
+"PolicyUpdate_Light.dc.html": {
+"x": 1880,
+"y": 9952,
+"w": 390,
+"h": 844,
+"title": "41 Updated terms (light)",
+"radius": 36,
+"page": "light"
+},
+"MoreInfoNeeded.dc.html": {
+"x": 2350,
+"y": 9952,
+"w": 390,
+"h": 844,
+"title": "42 More info needed",
+"is_interactive": true,
+"radius": 36,
+"page": "dark"
+},
+"MoreInfoNeeded_Light.dc.html": {
+"x": 2350,
+"y": 9952,
+"w": 390,
+"h": 844,
+"title": "42 More info needed (light)",
+"radius": 36,
+"page": "light"
+},
+"Filters.dc.html": {
+"x": 0,
+"y": 11196,
+"w": 390,
+"h": 844,
+"title": "43 Filters",
+"is_interactive": true,
+"radius": 36,
+"page": "dark"
+},
+"Filters_Light.dc.html": {
+"x": 0,
+"y": 11196,
+"w": 390,
+"h": 844,
+"title": "43 Filters (light)",
+"radius": 36,
+"page": "light"
+},
+"NoResults.dc.html": {
+"x": 470,
+"y": 11196,
+"w": 390,
+"h": 844,
+"title": "44 No homes found",
+"is_interactive": true,
+"radius": 36,
+"page": "dark"
+},
+"NoResults_Light.dc.html": {
+"x": 470,
+"y": 11196,
+"w": 390,
+"h": 844,
+"title": "44 No homes found (light)",
+"radius": 36,
+"page": "light"
+},
+"PhotosLocked.dc.html": {
+"x": 940,
+"y": 11196,
+"w": 390,
+"h": 844,
+"title": "45 Photos locked until approved",
+"is_interactive": true,
+"radius": 36,
+"page": "dark"
+},
+"PhotosLocked_Light.dc.html": {
+"x": 940,
+"y": 11196,
+"w": 390,
+"h": 844,
+"title": "45 Photos locked until approved (light)",
+"radius": 36,
+"page": "light"
+},
+"CheckInDetails.dc.html": {
+"x": 1410,
+"y": 11196,
+"w": 390,
+"h": 844,
+"title": "46 Check-in details unlocked",
+"is_interactive": true,
+"radius": 36,
+"page": "dark"
+},
+"CheckInDetails_Light.dc.html": {
+"x": 1410,
+"y": 11196,
+"w": 390,
+"h": 844,
+"title": "46 Check-in details unlocked (light)",
+"radius": 36,
+"page": "light"
+},
+"AddCard.dc.html": {
+"x": 0,
+"y": 12440,
+"w": 390,
+"h": 844,
+"title": "47 Add a card",
+"is_interactive": true,
+"radius": 36,
+"page": "dark"
+},
+"AddCard_Light.dc.html": {
+"x": 0,
+"y": 12440,
+"w": 390,
+"h": 844,
+"title": "47 Add a card (light)",
+"radius": 36,
+"page": "light"
+},
+"RequestDeclined.dc.html": {
+"x": 470,
+"y": 12440,
+"w": 390,
+"h": 844,
+"title": "48 Request declined",
+"is_interactive": true,
+"radius": 36,
+"page": "dark"
+},
+"RequestDeclined_Light.dc.html": {
+"x": 470,
+"y": 12440,
+"w": 390,
+"h": 844,
+"title": "48 Request declined (light)",
+"radius": 36,
+"page": "light"
+},
+"RequestExpired.dc.html": {
+"x": 940,
+"y": 12440,
+"w": 390,
+"h": 844,
+"title": "49 Request expired",
+"is_interactive": true,
+"radius": 36,
+"page": "dark"
+},
+"RequestExpired_Light.dc.html": {
+"x": 940,
+"y": 12440,
+"w": 390,
+"h": 844,
+"title": "49 Request expired (light)",
+"radius": 36,
+"page": "light"
+},
+"RentReminder.dc.html": {
+"x": 1410,
+"y": 12440,
+"w": 390,
+"h": 844,
+"title": "50 Rent reminder",
+"is_interactive": true,
+"radius": 36,
+"page": "dark"
+},
+"RentReminder_Light.dc.html": {
+"x": 1410,
+"y": 12440,
+"w": 390,
+"h": 844,
+"title": "50 Rent reminder (light)",
+"radius": 36,
+"page": "light"
+},
+"PaymentFailed.dc.html": {
+"x": 1880,
+"y": 12440,
+"w": 390,
+"h": 844,
+"title": "51 Payment didn't go through",
+"is_interactive": true,
+"radius": 36,
+"page": "dark"
+},
+"PaymentFailed_Light.dc.html": {
+"x": 1880,
+"y": 12440,
+"w": 390,
+"h": 844,
+"title": "51 Payment didn't go through (light)",
+"radius": 36,
+"page": "light"
+},
+"DepositReturn.dc.html": {
+"x": 2350,
+"y": 12440,
+"w": 390,
+"h": 844,
+"title": "52 Deposit return",
+"is_interactive": true,
+"radius": 36,
+"page": "dark"
+},
+"DepositReturn_Light.dc.html": {
+"x": 2350,
+"y": 12440,
+"w": 390,
+"h": 844,
+"title": "52 Deposit return (light)",
+"radius": 36,
+"page": "light"
+},
+"EarlyExit.dc.html": {
+"x": 0,
+"y": 13684,
+"w": 390,
+"h": 844,
+"title": "53 Traded or released",
+"is_interactive": true,
+"radius": 36,
+"page": "dark"
+},
+"EarlyExit_Light.dc.html": {
+"x": 0,
+"y": 13684,
+"w": 390,
+"h": 844,
+"title": "53 Traded or released (light)",
+"radius": 36,
+"page": "light"
+},
+"EarlyExitConfirm.dc.html": {
+"x": 470,
+"y": 13684,
+"w": 390,
+"h": 844,
+"title": "54 Early move-out confirmed",
+"is_interactive": true,
+"radius": 36,
+"page": "dark"
+},
+"EarlyExitConfirm_Light.dc.html": {
+"x": 470,
+"y": 13684,
+"w": 390,
+"h": 844,
+"title": "54 Early move-out confirmed (light)",
+"radius": 36,
+"page": "light"
+},
+"UrgentIssue.dc.html": {
+"x": 940,
+"y": 13684,
+"w": 390,
+"h": 844,
+"title": "55 Report an urgent issue",
+"is_interactive": true,
+"radius": 36,
+"page": "dark"
+},
+"UrgentIssue_Light.dc.html": {
+"x": 940,
+"y": 13684,
+"w": 390,
+"h": 844,
+"title": "55 Report an urgent issue (light)",
+"radius": 36,
+"page": "light"
+},
+"StrikeNotice.dc.html": {
+"x": 1410,
+"y": 13684,
+"w": 390,
+"h": 844,
+"title": "56 Strike notice",
+"is_interactive": true,
+"radius": 36,
+"page": "dark"
+},
+"StrikeNotice_Light.dc.html": {
+"x": 1410,
+"y": 13684,
+"w": 390,
+"h": 844,
+"title": "56 Strike notice (light)",
+"radius": 36,
+"page": "light"
+},
+"HouseRules.dc.html": {
+"x": 1880,
+"y": 13684,
+"w": 390,
+"h": 844,
+"title": "57 House rules and strikes",
+"is_interactive": true,
+"radius": 36,
+"page": "dark"
+},
+"HouseRules_Light.dc.html": {
+"x": 1880,
+"y": 13684,
+"w": 390,
+"h": 844,
+"title": "57 House rules and strikes (light)",
+"radius": 36,
+"page": "light"
+},
+"MoveOut.dc.html": {
+"x": 2350,
+"y": 13684,
+"w": 390,
+"h": 844,
+"title": "58 Move-out checklist",
+"is_interactive": true,
+"radius": 36,
+"page": "dark"
+},
+"MoveOut_Light.dc.html": {
+"x": 2350,
+"y": 13684,
+"w": 390,
+"h": 844,
+"title": "58 Move-out checklist (light)",
+"radius": 36,
+"page": "light"
+},
+"HostAgreements.dc.html": {
+"x": 0,
+"y": 14928,
+"w": 390,
+"h": 844,
+"title": "59 Host agreements",
+"is_interactive": true,
+"radius": 36,
+"page": "dark"
+},
+"HostAgreements_Light.dc.html": {
+"x": 0,
+"y": 14928,
+"w": 390,
+"h": 844,
+"title": "59 Host agreements (light)",
+"radius": 36,
+"page": "light"
+},
+"ConnectPayouts.dc.html": {
+"x": 470,
+"y": 14928,
+"w": 390,
+"h": 844,
+"title": "60 Set up payouts",
+"is_interactive": true,
+"radius": 36,
+"page": "dark"
+},
+"ConnectPayouts_Light.dc.html": {
+"x": 470,
+"y": 14928,
+"w": 390,
+"h": 844,
+"title": "60 Set up payouts (light)",
+"radius": 36,
+"page": "light"
+},
+"OwnershipProof.dc.html": {
+"x": 940,
+"y": 14928,
+"w": 390,
+"h": 844,
+"title": "61 Proof of ownership",
+"is_interactive": true,
+"radius": 36,
+"page": "dark"
+},
+"OwnershipProof_Light.dc.html": {
+"x": 940,
+"y": 14928,
+"w": 390,
+"h": 844,
+"title": "61 Proof of ownership (light)",
+"radius": 36,
+"page": "light"
+},
+"DeclineReason.dc.html": {
+"x": 1410,
+"y": 14928,
+"w": 390,
+"h": 844,
+"title": "62 Decline with a reason",
+"is_interactive": true,
+"radius": 36,
+"page": "dark"
+},
+"DeclineReason_Light.dc.html": {
+"x": 1410,
+"y": 14928,
+"w": 390,
+"h": 844,
+"title": "62 Decline with a reason (light)",
+"radius": 36,
+"page": "light"
+},
+"DamageClaim.dc.html": {
+"x": 1880,
+"y": 14928,
+"w": 390,
+"h": 844,
+"title": "63 File a damage claim",
+"is_interactive": true,
+"radius": 36,
+"page": "dark"
+},
+"DamageClaim_Light.dc.html": {
+"x": 1880,
+"y": 14928,
+"w": 390,
+"h": 844,
+"title": "63 File a damage claim (light)",
+"radius": 36,
+"page": "light"
+},
+"AdminDashboard.dc.html": {
+"x": 0,
+"y": 16172,
+"w": 390,
+"h": 844,
+"title": "64 Admin dashboard",
+"is_interactive": true,
+"radius": 36,
+"page": "dark"
+},
+"AdminDashboard_Light.dc.html": {
+"x": 0,
+"y": 16172,
+"w": 390,
+"h": 844,
+"title": "64 Admin dashboard (light)",
+"radius": 36,
+"page": "light"
+},
+"AdminAudit.dc.html": {
+"x": 470,
+"y": 16172,
+"w": 390,
+"h": 844,
+"title": "65 Admin activity log",
+"is_interactive": true,
+"radius": 36,
+"page": "dark"
+},
+"AdminAudit_Light.dc.html": {
+"x": 470,
+"y": 16172,
+"w": 390,
+"h": 844,
+"title": "65 Admin activity log (light)",
+"radius": 36,
+"page": "light"
+},
+"AdminDecline.dc.html": {
+"x": 940,
+"y": 16172,
+"w": 390,
+"h": 844,
+"title": "66 Admin: decline with reason",
+"is_interactive": true,
+"radius": 36,
+"page": "dark"
+},
+"AdminDecline_Light.dc.html": {
+"x": 940,
+"y": 16172,
+"w": 390,
+"h": 844,
+"title": "66 Admin: decline with reason (light)",
+"radius": 36,
+"page": "light"
+},
+"AdminClaim.dc.html": {
+"x": 1410,
+"y": 16172,
+"w": 390,
+"h": 844,
+"title": "67 Admin: review damage claim",
+"is_interactive": true,
+"radius": 36,
+"page": "dark"
+},
+"AdminClaim_Light.dc.html": {
+"x": 1410,
+"y": 16172,
+"w": 390,
+"h": 844,
+"title": "67 Admin: review damage claim (light)",
+"radius": 36,
+"page": "light"
+},
+"LegalDoc.dc.html": {
+"x": 0,
+"y": 17416,
+"w": 390,
+"h": 844,
+"title": "68 Terms of Service",
+"is_interactive": true,
+"radius": 36,
+"page": "dark"
+},
+"LegalDoc_Light.dc.html": {
+"x": 0,
+"y": 17416,
+"w": 390,
+"h": 844,
+"title": "68 Terms of Service (light)",
+"radius": 36,
+"page": "light"
+},
+"DeleteAccount.dc.html": {
+"x": 470,
+"y": 17416,
+"w": 390,
+"h": 844,
+"title": "69 Delete account",
+"is_interactive": true,
+"radius": 36,
+"page": "dark"
+},
+"DeleteAccount_Light.dc.html": {
+"x": 470,
+"y": 17416,
+"w": 390,
+"h": 844,
+"title": "69 Delete account (light)",
+"radius": 36,
+"page": "light"
+},
+"PushPermission.dc.html": {
+"x": 940,
+"y": 17416,
+"w": 390,
+"h": 844,
+"title": "70 Turn on notifications",
+"is_interactive": true,
+"radius": 36,
+"page": "dark"
+},
+"PushPermission_Light.dc.html": {
+"x": 940,
+"y": 17416,
+"w": 390,
+"h": 844,
+"title": "70 Turn on notifications (light)",
+"radius": 36,
+"page": "light"
+},
+"Offline.dc.html": {
+"x": 1410,
+"y": 17416,
+"w": 390,
+"h": 844,
+"title": "71 No connection",
+"is_interactive": true,
+"radius": 36,
+"page": "dark"
+},
+"Offline_Light.dc.html": {
+"x": 1410,
+"y": 17416,
+"w": 390,
+"h": 844,
+"title": "71 No connection (light)",
+"radius": 36,
+"page": "light"
+},
+"ErrorScreen.dc.html": {
+"x": 1880,
+"y": 17416,
+"w": 390,
+"h": 844,
+"title": "72 Something went wrong",
+"is_interactive": true,
+"radius": 36,
+"page": "dark"
+},
+"ErrorScreen_Light.dc.html": {
+"x": 1880,
+"y": 17416,
+"w": 390,
+"h": 844,
+"title": "72 Something went wrong (light)",
+"radius": 36,
+"page": "light"
+}
+},
+"order": [
+"Main.dc.html",
+"SignUp.dc.html",
+"Agreements.dc.html",
+"VerifyPhone.dc.html",
+"VerifyID.dc.html",
+"AthleteProfile.dc.html",
+"UnderReview.dc.html",
+"Home.dc.html",
+"Search.dc.html",
+"Listing.dc.html",
+"Dates.dc.html",
+"Saved.dc.html",
+"Checkout.dc.html",
+"Requested.dc.html",
+"Trip.dc.html",
+"Payments.dc.html",
+"Inbox.dc.html",
+"Support.dc.html",
+"MoveIn.dc.html",
+"Review.dc.html",
+"HostHome.dc.html",
+"HostRequest.dc.html",
+"ListingEditor.dc.html",
+"Payouts.dc.html",
+"TeamHousing.dc.html",
+"AdminVerify.dc.html",
+"AdminListing.dc.html",
+"Profile.dc.html",
+"Security.dc.html",
+"Notifications.dc.html",
+"Appearance.dc.html",
+"FAQ.dc.html",
+"Contact.dc.html",
+"Main_Light.dc.html",
+"SignUp_Light.dc.html",
+"Agreements_Light.dc.html",
+"VerifyPhone_Light.dc.html",
+"VerifyID_Light.dc.html",
+"AthleteProfile_Light.dc.html",
+"UnderReview_Light.dc.html",
+"Home_Light.dc.html",
+"Search_Light.dc.html",
+"Listing_Light.dc.html",
+"Dates_Light.dc.html",
+"Saved_Light.dc.html",
+"Checkout_Light.dc.html",
+"Requested_Light.dc.html",
+"Trip_Light.dc.html",
+"Payments_Light.dc.html",
+"Inbox_Light.dc.html",
+"Support_Light.dc.html",
+"MoveIn_Light.dc.html",
+"Review_Light.dc.html",
+"HostHome_Light.dc.html",
+"HostRequest_Light.dc.html",
+"ListingEditor_Light.dc.html",
+"Payouts_Light.dc.html",
+"TeamHousing_Light.dc.html",
+"AdminVerify_Light.dc.html",
+"AdminListing_Light.dc.html",
+"Profile_Light.dc.html",
+"Security_Light.dc.html",
+"Notifications_Light.dc.html",
+"Appearance_Light.dc.html",
+"FAQ_Light.dc.html",
+"Contact_Light.dc.html",
+"Note_Security.dc.html",
+"Note_Onboarding.dc.html",
+"Note_Brand.dc.html",
+"Note_Search.dc.html",
+"Note_Stripe.dc.html",
+"Note_Athletes.dc.html",
+"Note_Hosts.dc.html",
+"Note_Admin.dc.html",
+"Note_Launch.dc.html",
+"Note_LightMode.dc.html",
+"SignIn.dc.html",
+"ForgotPassword.dc.html",
+"SignInLocked.dc.html",
+"TwoStep.dc.html",
+"Devices.dc.html",
+"NewSignInAlert.dc.html",
+"SecureAccount.dc.html",
+"SessionExpired.dc.html",
+"NoAccess.dc.html",
+"EmailVerified.dc.html",
+"ResumeSignup.dc.html",
+"DuplicateAccount.dc.html",
+"TeamInvite.dc.html",
+"PolicyUpdate.dc.html",
+"MoreInfoNeeded.dc.html",
+"Filters.dc.html",
+"NoResults.dc.html",
+"PhotosLocked.dc.html",
+"CheckInDetails.dc.html",
+"AddCard.dc.html",
+"RequestDeclined.dc.html",
+"RequestExpired.dc.html",
+"RentReminder.dc.html",
+"PaymentFailed.dc.html",
+"DepositReturn.dc.html",
+"EarlyExit.dc.html",
+"EarlyExitConfirm.dc.html",
+"UrgentIssue.dc.html",
+"StrikeNotice.dc.html",
+"HouseRules.dc.html",
+"MoveOut.dc.html",
+"HostAgreements.dc.html",
+"ConnectPayouts.dc.html",
+"OwnershipProof.dc.html",
+"DeclineReason.dc.html",
+"DamageClaim.dc.html",
+"AdminDashboard.dc.html",
+"AdminAudit.dc.html",
+"AdminDecline.dc.html",
+"AdminClaim.dc.html",
+"LegalDoc.dc.html",
+"DeleteAccount.dc.html",
+"PushPermission.dc.html",
+"Offline.dc.html",
+"ErrorScreen.dc.html",
+"SignIn_Light.dc.html",
+"ForgotPassword_Light.dc.html",
+"SignInLocked_Light.dc.html",
+"TwoStep_Light.dc.html",
+"Devices_Light.dc.html",
+"NewSignInAlert_Light.dc.html",
+"SecureAccount_Light.dc.html",
+"SessionExpired_Light.dc.html",
+"NoAccess_Light.dc.html",
+"EmailVerified_Light.dc.html",
+"ResumeSignup_Light.dc.html",
+"DuplicateAccount_Light.dc.html",
+"TeamInvite_Light.dc.html",
+"PolicyUpdate_Light.dc.html",
+"MoreInfoNeeded_Light.dc.html",
+"Filters_Light.dc.html",
+"NoResults_Light.dc.html",
+"PhotosLocked_Light.dc.html",
+"CheckInDetails_Light.dc.html",
+"AddCard_Light.dc.html",
+"RequestDeclined_Light.dc.html",
+"RequestExpired_Light.dc.html",
+"RentReminder_Light.dc.html",
+"PaymentFailed_Light.dc.html",
+"DepositReturn_Light.dc.html",
+"EarlyExit_Light.dc.html",
+"EarlyExitConfirm_Light.dc.html",
+"UrgentIssue_Light.dc.html",
+"StrikeNotice_Light.dc.html",
+"HouseRules_Light.dc.html",
+"MoveOut_Light.dc.html",
+"HostAgreements_Light.dc.html",
+"ConnectPayouts_Light.dc.html",
+"OwnershipProof_Light.dc.html",
+"DeclineReason_Light.dc.html",
+"DamageClaim_Light.dc.html",
+"AdminDashboard_Light.dc.html",
+"AdminAudit_Light.dc.html",
+"AdminDecline_Light.dc.html",
+"AdminClaim_Light.dc.html",
+"LegalDoc_Light.dc.html",
+"DeleteAccount_Light.dc.html",
+"PushPermission_Light.dc.html",
+"Offline_Light.dc.html",
+"ErrorScreen_Light.dc.html"
+],
+"notes": {
+"t1": {
+"x": 0,
+"y": -300,
+"text": "1. Join and get verified",
+"kind": "title1",
+"maxW": 3210,
+"page": "dark"
+},
+"t2": {
+"x": 0,
+"y": 944,
+"text": "2. Find a home",
+"kind": "title1",
+"maxW": 2270,
+"page": "dark"
+},
+"t3": {
+"x": 0,
+"y": 2188,
+"text": "3. Book and pay with Stripe",
+"kind": "title1",
+"maxW": 1800,
+"page": "dark"
+},
+"t4": {
+"x": 0,
+"y": 3432,
+"text": "4. Living there",
+"kind": "title1",
+"maxW": 1800,
+"page": "dark"
+},
+"t5": {
+"x": 0,
+"y": 4676,
+"text": "5. Hosts",
+"kind": "title1",
+"maxW": 1800,
+"page": "dark"
+},
+"t6": {
+"x": 0,
+"y": 5920,
+"text": "6. Team ops and admin",
+"kind": "title1",
+"maxW": 1330,
+"page": "dark"
+},
+"t7": {
+"x": 0,
+"y": 7164,
+"text": "7. Account, help and settings",
+"kind": "title1",
+"maxW": 2740,
+"page": "dark"
+},
+"t1L": {
+"x": 0,
+"y": -300,
+"text": "1. Join and get verified",
+"kind": "title1",
+"maxW": 3210,
+"page": "light"
+},
+"t2L": {
+"x": 0,
+"y": 944,
+"text": "2. Find a home",
+"kind": "title1",
+"maxW": 2270,
+"page": "light"
+},
+"t3L": {
+"x": 0,
+"y": 2188,
+"text": "3. Book and pay with Stripe",
+"kind": "title1",
+"maxW": 1800,
+"page": "light"
+},
+"t4L": {
+"x": 0,
+"y": 3432,
+"text": "4. Living there",
+"kind": "title1",
+"maxW": 1800,
+"page": "light"
+},
+"t5L": {
+"x": 0,
+"y": 4676,
+"text": "5. Hosts",
+"kind": "title1",
+"maxW": 1800,
+"page": "light"
+},
+"t6L": {
+"x": 0,
+"y": 5920,
+"text": "6. Team ops and admin",
+"kind": "title1",
+"maxW": 1330,
+"page": "light"
+},
+"t7L": {
+"x": 0,
+"y": 7164,
+"text": "7. Account, help and settings",
+"kind": "title1",
+"maxW": 2740,
+"page": "light"
+},
+"t8": {
+"x": 0,
+"y": 8408,
+"text": "8. Sign in and security",
+"kind": "title1",
+"maxW": 4150,
+"page": "dark"
+},
+"t8L": {
+"x": 0,
+"y": 8408,
+"text": "8. Sign in and security",
+"kind": "title1",
+"maxW": 4150,
+"page": "light"
+},
+"t9": {
+"x": 0,
+"y": 9652,
+"text": "9. Onboarding details",
+"kind": "title1",
+"maxW": 2740,
+"page": "dark"
+},
+"t9L": {
+"x": 0,
+"y": 9652,
+"text": "9. Onboarding details",
+"kind": "title1",
+"maxW": 2740,
+"page": "light"
+},
+"t10": {
+"x": 0,
+"y": 10896,
+"text": "10. Search details",
+"kind": "title1",
+"maxW": 1800,
+"page": "dark"
+},
+"t10L": {
+"x": 0,
+"y": 10896,
+"text": "10. Search details",
+"kind": "title1",
+"maxW": 1800,
+"page": "light"
+},
+"t11": {
+"x": 0,
+"y": 12140,
+"text": "11. Payments",
+"kind": "title1",
+"maxW": 2740,
+"page": "dark"
+},
+"t11L": {
+"x": 0,
+"y": 12140,
+"text": "11. Payments",
+"kind": "title1",
+"maxW": 2740,
+"page": "light"
+},
+"t12": {
+"x": 0,
+"y": 13384,
+"text": "12. Athlete extras",
+"kind": "title1",
+"maxW": 2740,
+"page": "dark"
+},
+"t12L": {
+"x": 0,
+"y": 13384,
+"text": "12. Athlete extras",
+"kind": "title1",
+"maxW": 2740,
+"page": "light"
+},
+"t13": {
+"x": 0,
+"y": 14628,
+"text": "13. Host details",
+"kind": "title1",
+"maxW": 2270,
+"page": "dark"
+},
+"t13L": {
+"x": 0,
+"y": 14628,
+"text": "13. Host details",
+"kind": "title1",
+"maxW": 2270,
+"page": "light"
+},
+"t14": {
+"x": 0,
+"y": 15872,
+"text": "14. Admin tools",
+"kind": "title1",
+"maxW": 1800,
+"page": "dark"
+},
+"t14L": {
+"x": 0,
+"y": 15872,
+"text": "14. Admin tools",
+"kind": "title1",
+"maxW": 1800,
+"page": "light"
+},
+"t15": {
+"x": 0,
+"y": 17116,
+"text": "15. Before launch",
+"kind": "title1",
+"maxW": 2270,
+"page": "dark"
+},
+"t15L": {
+"x": 0,
+"y": 17116,
+"text": "15. Before launch",
+"kind": "title1",
+"maxW": 2270,
+"page": "light"
+}
+},
+"designSystems": []
+}

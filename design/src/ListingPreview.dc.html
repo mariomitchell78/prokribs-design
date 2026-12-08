@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Preview</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>body{margin:0}a{color:var(--pk-accent-text);text-decoration:none}a:hover{opacity:0.85}</style>
+</helmet>
+<div style="{{vars}} position: relative; width: 390px; height: 844px; box-sizing: border-box; background: var(--pk-bg); color: var(--pk-text); font-family: Inter, system-ui, sans-serif; display: flex; flex-direction: column; padding: 56px 20px 24px; gap: 14px; overflow: hidden">
+<div style="display: flex; align-items: center; gap: 12px"><a href="ListingEditor.dc.html" aria-label="Back" style="width: 44px; height: 44px; border-radius: 12px; background: var(--pk-card); border: 1px solid var(--pk-line); display: flex; align-items: center; justify-content: center; color: var(--pk-text); flex-shrink: 0"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"></path></svg></a><h1 style="margin: 0; flex: 1; font-family: Outfit, Inter, sans-serif; font-weight: 700; letter-spacing: -0.5px; font-size: 24px; line-height: 1.15">Preview as a player</h1></div>
+<div role="img" aria-label="exterior photo" style="position: relative; overflow: hidden; height: 170px; border-radius: 16px; background: linear-gradient(180deg, #9CC7EB 0%, #DCEBF5 62%); flex-shrink: 0"><div style="position: absolute; left: 0; right: 0; bottom: 0; height: 38%; background: #3E5C3A"></div><div style="position: absolute; left: 18%; bottom: 30%; width: 64%; height: 42%; background: #E7D9C2; border-radius: 4px"></div><div style="position: absolute; left: 12%; bottom: 70%; width: 76%; height: 0; border-left: 20px solid transparent; border-right: 20px solid transparent; border-bottom: 18px solid #8A7660"></div><div style="position: absolute; left: 26%; bottom: 40%; width: 14%; height: 18%; background: #F4E6B8; opacity: 0.9"></div><div style="position: absolute; left: 60%; bottom: 40%; width: 14%; height: 18%; background: #F4E6B8; opacity: 0.9"></div><div style="position: absolute; left: 10px; bottom: 10px; padding: 4px 8px; border-radius: 8px; background: rgba(0,0,0,0.55); color: #FFFFFF; font-size: 11px; font-weight: 600">Preview</div></div>
+<h1 style="margin: 0; font-family: Outfit, Inter, sans-serif; font-weight: 700; letter-spacing: -0.5px; font-size: 24px; line-height: 1.1">Desert modern 2BR</h1>
+<p style="margin: 0; font-size: 15px; line-height: 1.5; color: var(--pk-muted)">Henderson · 2 bd · 2 ba · up to 3 guests</p>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px"><div style="padding: 14px; border-radius: 16px; background: var(--pk-card); border: 1px solid var(--pk-line); display: flex; flex-direction: column; gap: 4px; color: var(--pk-text); min-width: 0"><span style="font: 800 22px Outfit, Inter, sans-serif; color: var(--pk-text)">17 min</span><span style="font-size: 12px; color: var(--pk-muted); line-height: 1.3">Practice facility</span></div><div style="padding: 14px; border-radius: 16px; background: var(--pk-card); border: 1px solid var(--pk-line); display: flex; flex-direction: column; gap: 4px; color: var(--pk-text); min-width: 0"><span style="font: 800 22px Outfit, Inter, sans-serif; color: var(--pk-text)">24 min</span><span style="font-size: 12px; color: var(--pk-muted); line-height: 1.3">Arena</span></div><div style="padding: 14px; border-radius: 16px; background: var(--pk-card); border: 1px solid var(--pk-line); display: flex; flex-direction: column; gap: 4px; color: var(--pk-text); min-width: 0"><span style="font: 800 22px Outfit, Inter, sans-serif; color: var(--pk-text)">15 min</span><span style="font-size: 12px; color: var(--pk-muted); line-height: 1.3">Airport</span></div></div>
+<div style="display: flex; gap: 12px; padding: 14px; border-radius: 14px; background: var(--pk-accent-soft)"><div style="color: var(--pk-accent-text); flex-shrink: 0"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"></path><circle cx="12" cy="12" r="3"></circle></svg></div><div style="display: flex; flex-direction: column; gap: 3px"><div style="font-size: 14px; font-weight: 600; color: var(--pk-text)">This is how verified players see it</div><div style="font-size: 13px; line-height: 1.45; color: var(--pk-muted)">The exact address stays hidden until a booking is confirmed.</div></div></div>
+<div style="margin-top: auto; display: flex; flex-direction: column; gap: 10px"><a href="ListingApprovalStatus.dc.html" style="display: flex; align-items: center; justify-content: center; gap: 8px; height: 54px; border-radius: 14px; background: var(--pk-accent); color: var(--pk-on-accent); border: 0; font: 700 16px Inter, sans-serif; box-sizing: border-box; width: 100%">Submit for review</a></div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"theme":{"editor":"enum","options":["Dark","Light"],"default":"Dark"},"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+
+  pkTheme(mode) {
+    const T = mode === 'Light' ? {
+      bg: '#F5F6F8', bar: '#FFFFFF', card: '#FFFFFF', card2: '#EEF0F3', fill: '#E3E6EA', line: '#DDE1E6', divider: '#ECEEF1',
+      text: '#0A0B0D', muted: '#5A616C', accent: '#268EF1', 'on-accent': '#000000', 'accent-text': '#1A6FC4',
+      'accent-soft': '#E3F0FD', success: '#1F8A55', 'success-soft': '#E2F5EA', warning: '#A65F00', 'warning-soft': '#FFF1DD',
+      danger: '#C0392B', 'danger-soft': '#FDE7E4', knob: '#FFFFFF', 'star-off': '#D5D9DF', overlay: 'rgba(255,255,255,0.92)'
+    } : {
+      bg: '#0A0B0D', bar: '#101215', card: '#16181C', card2: '#1E2126', fill: '#2A2E35', line: '#2A2E35', divider: '#22252B',
+      text: '#F5F7FA', muted: '#A1A8B3', accent: '#268EF1', 'on-accent': '#000000', 'accent-text': '#5AAAF5',
+      'accent-soft': '#10233A', success: '#5FD3A0', 'success-soft': '#12301F', warning: '#F5A54A', 'warning-soft': '#3A2810',
+      danger: '#FF8A80', 'danger-soft': '#3A1616', knob: '#0A0B0D', 'star-off': '#3A3F48', overlay: 'rgba(10,11,13,0.82)'
+    };
+    return Object.keys(T).map((k) => '--pk-' + k + ': ' + T[k]).join('; ') + ';';
+  }
+  pkLogo(mode) {
+    return mode === 'Light' ? '/_blob/fa52c3e041f2a51a5a4ad20dafd9c2fc' : '/_blob/2cfa99538905ecb4e6ce2ff6a087981a';
+  }
+  renderVals() {
+    const mode = this.props.theme ?? 'Dark';
+    const v = this.pkVals() || {};
+    v.vars = this.pkTheme(mode);
+    v.logo = this.pkLogo(mode);
+    return v;
+  }
+
+  pkVals() {
+    const s = this.state || {};
+    const v = {};
+    const C = [];
+    const on = (b) => b;
+    for (const [kind, k, n, def] of C) {
+      const cur = s[k] ?? def;
+      const max = kind === 'cal' ? n + 1 : n;
+      for (let i = 0; i < max; i++) {
+        const sel = cur === i;
+        v[k + '_' + i] = on(sel);
+        v['set_' + k + '_' + i] = () => this.setState({ [k]: i });
+        v[k + '_' + i + '_bg'] = sel ? 'var(--pk-accent)' : (kind === 'cal' ? 'transparent' : (kind === 'chip' ? 'var(--pk-card)' : 'transparent'));
+        v[k + '_' + i + '_fg'] = sel ? 'var(--pk-on-accent)' : 'var(--pk-text)';
+        v[k + '_' + i + '_bd'] = sel ? 'var(--pk-accent)' : 'var(--pk-line)';
+      }
+    }
+    const extra = (() => { return {}; })() || {};
+    return Object.assign(v, extra);
+  }
+}
+</script>
+</body>
+</html>
