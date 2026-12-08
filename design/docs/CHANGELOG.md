@@ -1,5 +1,23 @@
 # Changelog
 
+## Design V2 final (branch design-v2)
+
+### Fixed
+- 134 buttons on 59 screens did nothing when tapped. Every button now does something: opens the next screen, acts as a single or multi choice (reasons, filters, role pickers, categories), steps a number (guests and pets), or shows a short message for an action the prototype can only simulate (downloads, uploads, share sheet, maps, exports). Buttons the design shows as disabled until a step is done stay disabled.
+- The Home "Near your facility" carousel now scrolls sideways and runs edge to edge instead of being clipped.
+- The showcase role filter missed 37 team screens because they were labeled "Team coordinator" while the filter looked for "Team staff". Role metadata now uses the five project roles: Athlete, Host, Team housing coordinator, Administrator and Restricted administrator.
+
+### Changed
+- The repository root now holds the V2 build, so GitHub Pages serves V2 once design-v2 is merged into main. Root index.html is the V2 showcase; Main.html still starts the app flow.
+- PRODUCT_REQUIREMENTS lists Team housing coordinator, Administrator and Restricted administrator as separate roles.
+- FRONTEND_HANDOFF lists every simulated action as a backend or device dependency.
+
+### Added
+- design/tools/wire.py and runtime support for prototype behavior on unwired buttons.
+- design/tools/release.sh: one command to build, screenshot, regenerate docs and check.
+- check_v2.js now fails on inert buttons and ignores content inside horizontally scrolling rows.
+- .gitignore for Python caches, which were committed by mistake and are now removed.
+
 ## Design V2 (branch design-v2, not yet merged or published)
 
 ### Added
@@ -23,7 +41,7 @@
 - Visual identity: logo, black, ProKribs blue #268EF1 and white, type, spacing and component styling.
 
 ### Not done in V2
-- GitHub Pages still serves V1. Publishing V2 needs approval.
+- GitHub Pages still serves V1 until design-v2 is merged. Publishing V2 needs approval.
 - The Claude canvas still holds V1 only (file limit).
 - No React Native, backend, payments or authentication were built.
 

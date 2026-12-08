@@ -2173,13 +2173,13 @@ Scope key: Core is planned product, Future is a proposed feature pending commerc
 ### Team housing (TeamHousing)
 
 - Status: Improved in V2 (V1 ref 22)
-- Role: Team staff
+- Role: Team housing coordinator
 - Purpose: Roster housing status.
 - Entry points: Housing activity overview (TeamActivity), Budget allocation per athlete (TeamAllocation), Upcoming arrivals (TeamArrivals), Housing assignment details (TeamAssignmentDetail), Active housing assignments (TeamAssignments), Athlete profile and housing status (TeamAthlete), Athlete housing history (TeamAthleteHistory), Team housing budget (TeamBudget), Team dashboard (TeamDashboard), Upcoming departures (TeamDepartures), Monthly housing expenses (TeamExpenses), Add or invite athlete (TeamInviteAthlete), Team invoice history (TeamInvoices), Upcoming move-in (TeamMoveIn), Pending approvals (TeamPending), Pending athlete invitation (TeamPendingInvite), Relocation alerts (TeamRelocAlerts), Remove athlete from roster (TeamRemoveAthlete), Search properties for athletes (TeamSearch), Team settings (TeamSettings), Team staff directory (TeamStaff)
 - Actions and destinations: Add or invite athlete (TeamInviteAthlete)
 - Data: Roster status
 - States: None
-- Permissions: Team staff
+- Permissions: Team housing coordinator
 - Priority: P0
 - Scope: Core
 - V2 changes: Fictional team name instead of placeholder; Invite button opens the invite flow
@@ -2201,7 +2201,7 @@ Scope key: Core is planned product, Future is a proposed feature pending commerc
 ### Team dashboard (TeamDashboard)
 
 - Status: New in V2
-- Role: Team coordinator
+- Role: Team housing coordinator
 - Purpose: Season snapshot: who is housed, what needs approval, budget and alerts.
 - Entry points: Prototype role switcher (DemoHub), Rejected state (RejectedState), Housing activity overview (TeamActivity), Budget allocation per athlete (TeamAllocation), Team approval (TeamApproval), Upcoming arrivals (TeamArrivals), Housing assignment details (TeamAssignmentDetail), Active housing assignments (TeamAssignments), Athlete profile and housing status (TeamAthlete), Athlete housing history (TeamAthleteHistory), Team housing budget (TeamBudget), Upcoming departures (TeamDepartures), Monthly housing expenses (TeamExpenses), Team invoice history (TeamInvoices), Upcoming move-in (TeamMoveIn), Pending approvals (TeamPending), Relocation alerts (TeamRelocAlerts), Search properties for athletes (TeamSearch), Team settings (TeamSettings), Team staff directory (TeamStaff)
 - Actions and destinations: Housing activity overview (TeamActivity), Team approval (TeamApproval), Upcoming arrivals (TeamArrivals), Housing assignment details (TeamAssignmentDetail), Active housing assignments (TeamAssignments), Team housing budget (TeamBudget), Team housing (TeamHousing), Pending approvals (TeamPending), Relocation alerts (TeamRelocAlerts), Team settings (TeamSettings)
@@ -2214,7 +2214,7 @@ Scope key: Core is planned product, Future is a proposed feature pending commerc
 ### Housing activity overview (TeamActivity)
 
 - Status: New in V2
-- Role: Team coordinator
+- Role: Team housing coordinator
 - Purpose: Timeline of housing events across the roster.
 - Entry points: Team dashboard (TeamDashboard)
 - Actions and destinations: Team approval (TeamApproval), Active housing assignments (TeamAssignments), Athlete profile and housing status (TeamAthlete), Team housing budget (TeamBudget), Team dashboard (TeamDashboard), Team housing (TeamHousing), Team settings (TeamSettings)
@@ -2227,7 +2227,7 @@ Scope key: Core is planned product, Future is a proposed feature pending commerc
 ### Upcoming arrivals (TeamArrivals)
 
 - Status: New in V2
-- Role: Team coordinator
+- Role: Team housing coordinator
 - Purpose: Athletes moving in soon and anything blocking them.
 - Entry points: Team dashboard (TeamDashboard), Upcoming move-in (TeamMoveIn)
 - Actions and destinations: Team approval (TeamApproval), Housing assignment details (TeamAssignmentDetail), Active housing assignments (TeamAssignments), Team housing budget (TeamBudget), Team dashboard (TeamDashboard), Team housing (TeamHousing), Upcoming move-in (TeamMoveIn), Team settings (TeamSettings)
@@ -2240,7 +2240,7 @@ Scope key: Core is planned product, Future is a proposed feature pending commerc
 ### Upcoming departures (TeamDepartures)
 
 - Status: New in V2
-- Role: Team coordinator
+- Role: Team housing coordinator
 - Purpose: Athletes leaving soon and possible extensions.
 - Entry points: Event-triggered screens (DemoEvents)
 - Actions and destinations: Active housing assignments (TeamAssignments), Athlete profile and housing status (TeamAthlete), Team housing budget (TeamBudget), Team dashboard (TeamDashboard), Team housing (TeamHousing), Team settings (TeamSettings)
@@ -2253,7 +2253,7 @@ Scope key: Core is planned product, Future is a proposed feature pending commerc
 ### Active housing assignments (TeamAssignments)
 
 - Status: New in V2
-- Role: Team coordinator
+- Role: Team housing coordinator
 - Purpose: Every athlete with a home and their dates.
 - Entry points: Prototype role switcher (DemoHub), Housing activity overview (TeamActivity), Budget allocation per athlete (TeamAllocation), Upcoming arrivals (TeamArrivals), Housing assignment details (TeamAssignmentDetail), Athlete profile and housing status (TeamAthlete), Athlete housing history (TeamAthleteHistory), Team housing budget (TeamBudget), Team dashboard (TeamDashboard), Upcoming departures (TeamDepartures), Monthly housing expenses (TeamExpenses), Team invoice history (TeamInvoices), Upcoming move-in (TeamMoveIn), Pending approvals (TeamPending), Housing reassignment (TeamReassign), Relocation alerts (TeamRelocAlerts), Search properties for athletes (TeamSearch), Team settings (TeamSettings), Team staff directory (TeamStaff)
 - Actions and destinations: Assign property to athlete (TeamAssign), Housing assignment details (TeamAssignmentDetail), Team housing budget (TeamBudget), Team dashboard (TeamDashboard), Team housing (TeamHousing), Search properties for athletes (TeamSearch), Team settings (TeamSettings)
@@ -2266,7 +2266,7 @@ Scope key: Core is planned product, Future is a proposed feature pending commerc
 ### Pending approvals (TeamPending)
 
 - Status: New in V2
-- Role: Team coordinator
+- Role: Team housing coordinator
 - Purpose: Everything waiting on the team.
 - Entry points: Team approval (TeamApproval), Team dashboard (TeamDashboard), Payment approval (TeamPaymentApproval)
 - Actions and destinations: Team approval (TeamApproval), Active housing assignments (TeamAssignments), Team housing budget (TeamBudget), Team dashboard (TeamDashboard), Team housing (TeamHousing), Payment approval (TeamPaymentApproval), Team settings (TeamSettings)
@@ -2279,7 +2279,7 @@ Scope key: Core is planned product, Future is a proposed feature pending commerc
 ### Relocation alerts (TeamRelocAlerts)
 
 - Status: New in V2
-- Role: Team coordinator
+- Role: Team housing coordinator
 - Purpose: Trades, releases and emergencies that need housing action.
 - Entry points: Team dashboard (TeamDashboard), Emergency relocation (team) (TeamEmergencyReloc), Trade or release relocation (team) (TeamTradeReloc)
 - Actions and destinations: Active housing assignments (TeamAssignments), Team housing budget (TeamBudget), Team dashboard (TeamDashboard), Team housing (TeamHousing), Team settings (TeamSettings), Trade or release relocation (team) (TeamTradeReloc)
@@ -2292,7 +2292,7 @@ Scope key: Core is planned product, Future is a proposed feature pending commerc
 ### Athlete profile and housing status (TeamAthlete)
 
 - Status: New in V2
-- Role: Team coordinator
+- Role: Team housing coordinator
 - Purpose: One athlete's profile, verification and current housing.
 - Entry points: Housing activity overview (TeamActivity), Athlete housing history (TeamAthleteHistory), Upcoming departures (TeamDepartures), Remove athlete from roster (TeamRemoveAthlete)
 - Actions and destinations: Housing assignment details (TeamAssignmentDetail), Active housing assignments (TeamAssignments), Athlete housing history (TeamAthleteHistory), Team housing budget (TeamBudget), Team dashboard (TeamDashboard), Team housing (TeamHousing), Remove athlete from roster (TeamRemoveAthlete), Team settings (TeamSettings)
@@ -2305,7 +2305,7 @@ Scope key: Core is planned product, Future is a proposed feature pending commerc
 ### Add or invite athlete (TeamInviteAthlete)
 
 - Status: New in V2
-- Role: Team coordinator
+- Role: Team housing coordinator
 - Purpose: Add an athlete to the team's managed roster.
 - Entry points: Team housing (TeamHousing)
 - Actions and destinations: Budget allocation per athlete (TeamAllocation), Team housing (TeamHousing), Pending athlete invitation (TeamPendingInvite)
@@ -2318,7 +2318,7 @@ Scope key: Core is planned product, Future is a proposed feature pending commerc
 ### Pending athlete invitation (TeamPendingInvite)
 
 - Status: New in V2
-- Role: Team coordinator
+- Role: Team housing coordinator
 - Purpose: Track an invite until the athlete is verified.
 - Entry points: Add or invite athlete (TeamInviteAthlete)
 - Actions and destinations: Team housing (TeamHousing)
@@ -2331,7 +2331,7 @@ Scope key: Core is planned product, Future is a proposed feature pending commerc
 ### Remove athlete from roster (TeamRemoveAthlete)
 
 - Status: New in V2
-- Role: Team coordinator
+- Role: Team housing coordinator
 - Purpose: Remove an athlete with a confirmation; bookings stay with the athlete.
 - Entry points: Athlete profile and housing status (TeamAthlete)
 - Actions and destinations: Athlete profile and housing status (TeamAthlete), Team housing (TeamHousing)
@@ -2344,7 +2344,7 @@ Scope key: Core is planned product, Future is a proposed feature pending commerc
 ### Athlete housing history (TeamAthleteHistory)
 
 - Status: New in V2
-- Role: Team coordinator
+- Role: Team housing coordinator
 - Purpose: Past and current stays for one athlete.
 - Entry points: Athlete profile and housing status (TeamAthlete)
 - Actions and destinations: Active housing assignments (TeamAssignments), Athlete profile and housing status (TeamAthlete), Team housing budget (TeamBudget), Team dashboard (TeamDashboard), Team housing (TeamHousing), Team settings (TeamSettings)
@@ -2357,7 +2357,7 @@ Scope key: Core is planned product, Future is a proposed feature pending commerc
 ### Search properties for athletes (TeamSearch)
 
 - Status: New in V2
-- Role: Team coordinator
+- Role: Team housing coordinator
 - Purpose: Search homes with an athlete's needs in mind.
 - Entry points: Rejected state (RejectedState), Active housing assignments (TeamAssignments), Recommend property to athlete (TeamRecommend)
 - Actions and destinations: Active housing assignments (TeamAssignments), Team housing budget (TeamBudget), Team dashboard (TeamDashboard), Team housing (TeamHousing), Recommend property to athlete (TeamRecommend), Team settings (TeamSettings)
@@ -2370,7 +2370,7 @@ Scope key: Core is planned product, Future is a proposed feature pending commerc
 ### Recommend property to athlete (TeamRecommend)
 
 - Status: New in V2
-- Role: Team coordinator
+- Role: Team housing coordinator
 - Purpose: Recommend, assign or book a home for an athlete.
 - Entry points: Assign property to athlete (TeamAssign), Search properties for athletes (TeamSearch)
 - Actions and destinations: Assign property to athlete (TeamAssign), Search properties for athletes (TeamSearch)
@@ -2383,7 +2383,7 @@ Scope key: Core is planned product, Future is a proposed feature pending commerc
 ### Assign property to athlete (TeamAssign)
 
 - Status: New in V2
-- Role: Team coordinator
+- Role: Team housing coordinator
 - Purpose: Propose an assignment that needs athlete and team approval.
 - Entry points: Active housing assignments (TeamAssignments), Request booking on behalf of athlete (TeamBookOnBehalf), Housing reassignment (TeamReassign), Recommend property to athlete (TeamRecommend)
 - Actions and destinations: Request booking on behalf of athlete (TeamBookOnBehalf), Recommend property to athlete (TeamRecommend)
@@ -2396,7 +2396,7 @@ Scope key: Core is planned product, Future is a proposed feature pending commerc
 ### Request booking on behalf of athlete (TeamBookOnBehalf)
 
 - Status: New in V2
-- Role: Team coordinator
+- Role: Team housing coordinator
 - Purpose: Send a booking request for an athlete with dual approval.
 - Entry points: Assign property to athlete (TeamAssign)
 - Actions and destinations: Team approval (TeamApproval), Assign property to athlete (TeamAssign)
@@ -2422,7 +2422,7 @@ Scope key: Core is planned product, Future is a proposed feature pending commerc
 ### Team approval (TeamApproval)
 
 - Status: New in V2
-- Role: Team approver
+- Role: Team housing coordinator
 - Purpose: Team approver signs off on budget before the host gets the request.
 - Entry points: Housing activity overview (TeamActivity), Upcoming arrivals (TeamArrivals), Request booking on behalf of athlete (TeamBookOnBehalf), Team dashboard (TeamDashboard), Pending approvals (TeamPending)
 - Actions and destinations: Team dashboard (TeamDashboard), Pending approvals (TeamPending)
@@ -2435,7 +2435,7 @@ Scope key: Core is planned product, Future is a proposed feature pending commerc
 ### Housing assignment details (TeamAssignmentDetail)
 
 - Status: New in V2
-- Role: Team coordinator
+- Role: Team housing coordinator
 - Purpose: One assignment with the same numbers the athlete and host see.
 - Entry points: Upcoming arrivals (TeamArrivals), Active housing assignments (TeamAssignments), Athlete profile and housing status (TeamAthlete), Team dashboard (TeamDashboard)
 - Actions and destinations: Active housing assignments (TeamAssignments), Team housing budget (TeamBudget), Team dashboard (TeamDashboard), Team housing (TeamHousing), Team settings (TeamSettings)
@@ -2448,7 +2448,7 @@ Scope key: Core is planned product, Future is a proposed feature pending commerc
 ### Upcoming move-in (TeamMoveIn)
 
 - Status: New in V2
-- Role: Team coordinator
+- Role: Team housing coordinator
 - Purpose: What's left before an athlete moves in.
 - Entry points: Upcoming arrivals (TeamArrivals)
 - Actions and destinations: Upcoming arrivals (TeamArrivals), Active housing assignments (TeamAssignments), Team housing budget (TeamBudget), Team dashboard (TeamDashboard), Team housing (TeamHousing), Team settings (TeamSettings)
@@ -2461,7 +2461,7 @@ Scope key: Core is planned product, Future is a proposed feature pending commerc
 ### Housing reassignment (TeamReassign)
 
 - Status: New in V2
-- Role: Team coordinator
+- Role: Team housing coordinator
 - Purpose: Move an athlete to a different home.
 - Entry points: Event-triggered screens (DemoEvents)
 - Actions and destinations: Assign property to athlete (TeamAssign), Active housing assignments (TeamAssignments)
@@ -2474,7 +2474,7 @@ Scope key: Core is planned product, Future is a proposed feature pending commerc
 ### Emergency relocation (team) (TeamEmergencyReloc)
 
 - Status: New in V2
-- Role: Team coordinator
+- Role: Team housing coordinator
 - Purpose: Start an urgent move for an athlete.
 - Entry points: Event-triggered screens (DemoEvents)
 - Actions and destinations: Relocation status (RelocationStatus), Relocation alerts (TeamRelocAlerts)
@@ -2487,7 +2487,7 @@ Scope key: Core is planned product, Future is a proposed feature pending commerc
 ### Trade or release relocation (team) (TeamTradeReloc)
 
 - Status: New in V2
-- Role: Team coordinator
+- Role: Team housing coordinator
 - Purpose: Close out housing for a traded or released athlete.
 - Entry points: Relocation alerts (TeamRelocAlerts)
 - Actions and destinations: Traded or released (EarlyExit), Relocation alerts (TeamRelocAlerts)
@@ -2500,7 +2500,7 @@ Scope key: Core is planned product, Future is a proposed feature pending commerc
 ### Team housing budget (TeamBudget)
 
 - Status: New in V2
-- Role: Team coordinator
+- Role: Team housing coordinator
 - Purpose: Season budget, committed spend and where to drill in.
 - Entry points: Prototype role switcher (DemoHub), Housing activity overview (TeamActivity), Budget allocation per athlete (TeamAllocation), Upcoming arrivals (TeamArrivals), Housing assignment details (TeamAssignmentDetail), Active housing assignments (TeamAssignments), Athlete profile and housing status (TeamAthlete), Athlete housing history (TeamAthleteHistory), Consolidated billing (TeamBilling), Team dashboard (TeamDashboard), Upcoming departures (TeamDepartures), Monthly housing expenses (TeamExpenses), Team invoice history (TeamInvoices), Upcoming move-in (TeamMoveIn), Payment approval (TeamPaymentApproval), Pending approvals (TeamPending), Relocation alerts (TeamRelocAlerts), Expense reports (TeamReports), Search properties for athletes (TeamSearch), Team settings (TeamSettings), Team staff directory (TeamStaff)
 - Actions and destinations: Budget allocation per athlete (TeamAllocation), Active housing assignments (TeamAssignments), Consolidated billing (TeamBilling), Team dashboard (TeamDashboard), Monthly housing expenses (TeamExpenses), Team housing (TeamHousing), Expense reports (TeamReports), Team settings (TeamSettings)
@@ -2513,7 +2513,7 @@ Scope key: Core is planned product, Future is a proposed feature pending commerc
 ### Budget allocation per athlete (TeamAllocation)
 
 - Status: New in V2
-- Role: Team coordinator
+- Role: Team housing coordinator
 - Purpose: How much each athlete may spend and is spending.
 - Entry points: Team housing budget (TeamBudget), Add or invite athlete (TeamInviteAthlete)
 - Actions and destinations: Active housing assignments (TeamAssignments), Team housing budget (TeamBudget), Team dashboard (TeamDashboard), Team housing (TeamHousing), Team settings (TeamSettings)
@@ -2526,7 +2526,7 @@ Scope key: Core is planned product, Future is a proposed feature pending commerc
 ### Monthly housing expenses (TeamExpenses)
 
 - Status: New in V2
-- Role: Team coordinator
+- Role: Team housing coordinator
 - Purpose: Team-paid housing cost by month.
 - Entry points: Team housing budget (TeamBudget), Expense details (TeamExpenseDetail)
 - Actions and destinations: Active housing assignments (TeamAssignments), Team housing budget (TeamBudget), Team dashboard (TeamDashboard), Expense details (TeamExpenseDetail), Team housing (TeamHousing), Team settings (TeamSettings)
@@ -2539,7 +2539,7 @@ Scope key: Core is planned product, Future is a proposed feature pending commerc
 ### Consolidated billing (TeamBilling)
 
 - Status: New in V2
-- Role: Team coordinator
+- Role: Team housing coordinator
 - Purpose: One bill for all team-paid housing in a month.
 - Entry points: Team housing budget (TeamBudget), Team invoice history (TeamInvoices), Team settings (TeamSettings)
 - Actions and destinations: Team housing budget (TeamBudget), Team invoice history (TeamInvoices), Payment approval (TeamPaymentApproval)
@@ -2552,7 +2552,7 @@ Scope key: Core is planned product, Future is a proposed feature pending commerc
 ### Team invoice history (TeamInvoices)
 
 - Status: New in V2
-- Role: Team coordinator
+- Role: Team housing coordinator
 - Purpose: Past consolidated bills.
 - Entry points: Consolidated billing (TeamBilling)
 - Actions and destinations: Active housing assignments (TeamAssignments), Consolidated billing (TeamBilling), Team housing budget (TeamBudget), Team dashboard (TeamDashboard), Expense details (TeamExpenseDetail), Team housing (TeamHousing), Team settings (TeamSettings)
@@ -2565,7 +2565,7 @@ Scope key: Core is planned product, Future is a proposed feature pending commerc
 ### Expense details (TeamExpenseDetail)
 
 - Status: New in V2
-- Role: Team coordinator
+- Role: Team housing coordinator
 - Purpose: Breakdown of one team-paid booking.
 - Entry points: Monthly housing expenses (TeamExpenses), Team invoice history (TeamInvoices)
 - Actions and destinations: Monthly housing expenses (TeamExpenses)
@@ -2578,7 +2578,7 @@ Scope key: Core is planned product, Future is a proposed feature pending commerc
 ### Payment approval (TeamPaymentApproval)
 
 - Status: New in V2
-- Role: Team approver
+- Role: Team housing coordinator
 - Purpose: Finance approves a consolidated bill.
 - Entry points: Consolidated billing (TeamBilling), Pending approvals (TeamPending)
 - Actions and destinations: Team housing budget (TeamBudget), Pending approvals (TeamPending)
@@ -2591,7 +2591,7 @@ Scope key: Core is planned product, Future is a proposed feature pending commerc
 ### Expense reports (TeamReports)
 
 - Status: New in V2
-- Role: Team coordinator
+- Role: Team housing coordinator
 - Purpose: Spending reports for team finance.
 - Entry points: Team housing budget (TeamBudget), Report export (TeamReportExport)
 - Actions and destinations: Team housing budget (TeamBudget), Report export (TeamReportExport)
@@ -2604,7 +2604,7 @@ Scope key: Core is planned product, Future is a proposed feature pending commerc
 ### Report export (TeamReportExport)
 
 - Status: New in V2
-- Role: Team coordinator
+- Role: Team housing coordinator
 - Purpose: Download a report in a chosen format.
 - Entry points: Expense reports (TeamReports)
 - Actions and destinations: Expense reports (TeamReports)
@@ -2617,7 +2617,7 @@ Scope key: Core is planned product, Future is a proposed feature pending commerc
 ### Team staff directory (TeamStaff)
 
 - Status: New in V2
-- Role: Team coordinator
+- Role: Team housing coordinator
 - Purpose: Who on the team can use the portal.
 - Entry points: Invite team staff (TeamInviteStaff), Staff permissions (TeamPermissions), Team settings (TeamSettings)
 - Actions and destinations: Active housing assignments (TeamAssignments), Team housing budget (TeamBudget), Team dashboard (TeamDashboard), Team housing (TeamHousing), Invite team staff (TeamInviteStaff), Staff permissions (TeamPermissions), Team settings (TeamSettings)
@@ -2630,7 +2630,7 @@ Scope key: Core is planned product, Future is a proposed feature pending commerc
 ### Invite team staff (TeamInviteStaff)
 
 - Status: New in V2
-- Role: Team coordinator
+- Role: Team housing coordinator
 - Purpose: Invite a staff member with a role.
 - Entry points: Team staff directory (TeamStaff)
 - Actions and destinations: Team staff directory (TeamStaff)
@@ -2643,7 +2643,7 @@ Scope key: Core is planned product, Future is a proposed feature pending commerc
 ### Staff roles (TeamRoles)
 
 - Status: New in V2
-- Role: Team coordinator
+- Role: Team housing coordinator
 - Purpose: What each team role can do.
 - Entry points: Team settings (TeamSettings)
 - Actions and destinations: Staff permissions (TeamPermissions), Team settings (TeamSettings)
@@ -2656,7 +2656,7 @@ Scope key: Core is planned product, Future is a proposed feature pending commerc
 ### Staff permissions (TeamPermissions)
 
 - Status: New in V2
-- Role: Team coordinator
+- Role: Team housing coordinator
 - Purpose: Fine-tune what one staff member can do.
 - Entry points: Staff roles (TeamRoles), Team staff directory (TeamStaff)
 - Actions and destinations: Team staff directory (TeamStaff)
@@ -2669,7 +2669,7 @@ Scope key: Core is planned product, Future is a proposed feature pending commerc
 ### Team settings (TeamSettings)
 
 - Status: New in V2
-- Role: Team coordinator
+- Role: Team housing coordinator
 - Purpose: Team profile, season and portal settings.
 - Entry points: Housing activity overview (TeamActivity), Team activity history (TeamActivityLog), Budget allocation per athlete (TeamAllocation), Upcoming arrivals (TeamArrivals), Housing assignment details (TeamAssignmentDetail), Active housing assignments (TeamAssignments), Athlete profile and housing status (TeamAthlete), Athlete housing history (TeamAthleteHistory), Team housing budget (TeamBudget), Team dashboard (TeamDashboard), Upcoming departures (TeamDepartures), Monthly housing expenses (TeamExpenses), Team invoice history (TeamInvoices), Upcoming move-in (TeamMoveIn), Pending approvals (TeamPending), Relocation alerts (TeamRelocAlerts), Staff roles (TeamRoles), Search properties for athletes (TeamSearch), Team staff directory (TeamStaff)
 - Actions and destinations: Team activity history (TeamActivityLog), Active housing assignments (TeamAssignments), Consolidated billing (TeamBilling), Team housing budget (TeamBudget), Team dashboard (TeamDashboard), Team housing (TeamHousing), Staff roles (TeamRoles), Team staff directory (TeamStaff)
@@ -2682,7 +2682,7 @@ Scope key: Core is planned product, Future is a proposed feature pending commerc
 ### Team activity history (TeamActivityLog)
 
 - Status: New in V2
-- Role: Team coordinator
+- Role: Team housing coordinator
 - Purpose: Who on staff did what, and when.
 - Entry points: Team settings (TeamSettings)
 - Actions and destinations: Team settings (TeamSettings)

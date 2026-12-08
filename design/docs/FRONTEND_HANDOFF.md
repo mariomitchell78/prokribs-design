@@ -12,19 +12,20 @@ For the team building the React Native app. The design is an HTML prototype; do 
 | design/tools/m_*.py | Screen definitions by module, with metadata |
 | design/tools/existing_meta.py | Metadata for the 78 V1 screens |
 | design/tools/journeys.py | The nine end to end journeys |
+| design/tools/wire.py | Prototype behavior for buttons the templates leave without a handler: navigation, simulated actions, choice groups |
+| design/tools/release.sh | One command build, screenshot, docs and check |
 | design/docs/DESIGN_INVENTORY.md | Every screen with role, purpose, entry points, destinations, data, states, permissions, priority and scope |
 | design/docs/USER_FLOWS.md | Journeys as ordered steps |
 
 ## Build the showcase locally
 
 ```
-python3 design/tools/build_v2.py . /tmp/v2site
-NODE_PATH=$(npm root -g) node design/tools/shoot.js /tmp/v2site
-python3 design/tools/thumbs.py /tmp/v2site
-python3 design/tools/gen_docs.py /tmp/v2site design/docs
+design/tools/release.sh
 ```
 
-Then open /tmp/v2site/index.html. Each screen page accepts ?theme=Dark or ?theme=Light.
+This rebuilds every screen into the repository root (the folder GitHub Pages serves), takes the thumbnails, regenerates DESIGN_INVENTORY.md and USER_FLOWS.md, and runs check_v2.js. The check fails if any screen has a layout overflow, an unfilled placeholder, a script error or a button with no behavior. It needs python3 with Pillow and node with Playwright.
+
+To build somewhere else without touching the root: `python3 design/tools/build_v2.py . /tmp/v2site`. Each screen page accepts ?theme=Dark or ?theme=Light.
 
 ## Suggested app structure
 
@@ -49,7 +50,41 @@ TopBar, TabBar, Button, StickyFooter, Card, Rows, ListItem, StatusPill, PendingP
 
 ## Interactions in the prototype
 
-Working in the HTML: navigation between all screens, tab bars, segmented tabs, filter chips, live search on Users, Inbox and Transactions, calendars, confirmation sheets, toggles, signature pad, theme switching and the role switcher (DemoHub). Form submissions are simulated and move to the next screen.
+Working in the HTML: navigation between all screens, every button (none is inert), single and multi choice groups, number steppers, tab bars, segmented tabs, filter chips, live search on Users, Inbox and Transactions, calendars, confirmation sheets, toggles, signature pad, theme switching and the role switcher (DemoHub). Form submissions are simulated and move to the next screen.
+
+## Simulated actions (future backend or device dependencies)
+
+These buttons show a short message in the prototype instead of doing the real thing. Each one is a backend call, a device API or a vendor SDK the app must supply. Defined in design/tools/wire.py.
+
+| Screen | Button | What the prototype says |
+| --- | --- | --- |
+| All screens | Previous month | The prototype shows one sample month. The app pages through months here. |
+| All screens | Next month | The prototype shows one sample month. The app pages through months here. |
+| All screens | Add photos | Photo added. Uploads are simulated in the prototype. |
+| All screens | Add photo | Photo added. Uploads are simulated in the prototype. |
+| All screens | Download PDF | PDF download is simulated in the prototype. |
+| AddCard | Pay with Apple Pay | Apple Pay is simulated. The app uses Stripe's wallet sheet here. |
+| AdminAudit | Export log | Audit log export is simulated in the prototype. |
+| AthleteProfile | Prove your status | File attached. Uploads are simulated in the prototype. |
+| AttachmentPreview | Save | Saved to your documents. |
+| CheckInDetails | Get directions | The app opens the phone's maps app here. |
+| Devices | Sign out all other devices | Signed out of all other devices. |
+| DocumentDetail | Download | PDF download is simulated in the prototype. |
+| DocumentDetail | Share | The app opens the phone's share sheet here. |
+| DocumentUpload | Take a photo or choose a file | File attached. Uploads are simulated in the prototype. |
+| EarlyExit | Add proof | File attached. Uploads are simulated in the prototype. |
+| Inbox | Send | Message sent. |
+| LeasePending | Send a reminder | Reminder sent to the host. |
+| Listing | Save | Saved to your homes. |
+| MoreInfoNeeded | Upload a new document | File attached. Uploads are simulated in the prototype. |
+| PhotosLocked | Save this home | Saved to your homes. |
+| RecentlyViewed | Clear history | Recently viewed homes cleared. |
+| Search | Sort: commute | Sorted by commute time to the practice facility. |
+| ShareListing | Copy link | Private link copied. It expires in 7 days. |
+| TeamPendingInvite | Resend invite | Invite sent again. |
+| TeamReportExport | Export | Report export is simulated. The app emails a CSV or PDF here. |
+| TeamTradeReloc | Invite Phoenix coordinator | Invite sent to the Phoenix housing coordinator. |
+| UrgentIssue | Call ProKribs now | Calling is simulated. Support hours and phone line are a pending decision (D9). |
 
 ## Known gaps for engineering
 

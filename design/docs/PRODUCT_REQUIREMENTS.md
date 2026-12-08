@@ -8,8 +8,9 @@ Requirements implied by the V2 design. Each module lists what the product must d
 | --- | --- | --- |
 | Athlete | Verified pro athlete booking a 31+ night stay | Own bookings, payments, documents, messages |
 | Host | Verified owner or authorized manager | Own properties, reservations, tenants, earnings |
-| Team staff | Team housing coordinator, owner or viewer | Only athletes and housing records they are authorized to manage |
-| Administrator | ProKribs staff, full or restricted | Queues and records allowed by their admin role |
+| Team housing coordinator | Team staff who manage housing: coordinator, approver, owner or viewer | Only athletes and housing records they are authorized to manage |
+| Administrator | ProKribs staff with full admin access | All queues, records, money actions and role management |
+| Restricted administrator | ProKribs staff with a limited admin role | Assigned queues only; no money, suspension or verification decisions (see AdminRestricted) |
 
 ## Requirements by module
 

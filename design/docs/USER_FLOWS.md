@@ -44,7 +44,7 @@ Roles: Athlete
 
 ## Athlete: trade or release to relocation
 
-Roles: Athlete, Team staff
+Roles: Athlete, Team housing coordinator
 
 1. Active stay (ActiveStay)
 2. Emergency relocation request (RelocEmergency)
@@ -112,7 +112,7 @@ Roles: Athlete, Host
 
 ## Team: housing assignment to approval
 
-Roles: Team staff, Athlete
+Roles: Team housing coordinator, Athlete
 
 1. Team dashboard (TeamDashboard)
 2. Team housing (TeamHousing)
