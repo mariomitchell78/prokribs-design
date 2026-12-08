@@ -28,6 +28,7 @@ for name, s in S.items():
     (SRC / f"{name}.dc.html").write_text(s["html"])
 
 from existing_meta import EXISTING  # noqa: E402
+from wire import SCREENS as WIRE_SCREENS, rules_for  # noqa: E402
 
 screens = []
 IMPROVED = json.loads((HERE / "improved.json").read_text()) if (HERE / "improved.json").exists() else {}
@@ -38,6 +39,8 @@ for name, s in S.items():
     screens.append({k: v for k, v in s.items() if k != "html"})
 
 names = {s["name"] for s in screens}
+bad_wire = [(n, r.get("go")) for n, rs in WIRE_SCREENS.items() for r in rs.values() if n not in names or ("go" in r and r["go"] not in names)]
+assert not bad_wire, bad_wire
 LOGOS = {"/_blob/2cfa99538905ecb4e6ce2ff6a087981a": "logo-dark.png", "/_blob/fa52c3e041f2a51a5a4ad20dafd9c2fc": "logo-light.png"}
 HEAD = """<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="stylesheet" href="frame.css">
@@ -49,7 +52,8 @@ links = {}
 for s in screens:
     src = (SRC / f'{s["name"]}.dc.html').read_text()
     links[s["name"]] = sorted(set(re.findall(r'href="([A-Za-z0-9_]+)\.dc\.html"', src)) | set(re.findall(r"'([A-Za-z0-9_]+)\.dc\.html'", src)))
-    src = src.replace('<script src="./support.js"></script>', HEAD)
+    wire_js = '<script>window.PK_WIRE = ' + json.dumps(rules_for(s["name"])) + ';</script>\n'
+    src = src.replace('<script src="./support.js"></script>', wire_js + HEAD)
     src = re.sub(r"([A-Za-z0-9_]+)\.dc\.html", r"\1.html", src)
     for blob, local in LOGOS.items():
         src = src.replace(blob, local)
