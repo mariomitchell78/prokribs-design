@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Financial overview</title>
+<script>window.PK_WIRE = {"Previous month": {"toast": "The prototype shows one sample month. The app pages through months here."}, "Next month": {"toast": "The prototype shows one sample month. The app pages through months here."}, "Add photos": {"toast": "Photo added. Uploads are simulated in the prototype."}, "Add photo": {"toast": "Photo added. Uploads are simulated in the prototype."}, "Download PDF": {"toast": "PDF download is simulated in the prototype."}};</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="frame.css">
+<script src="runtime.js"></script>
+<script src="frame.js" defer></script>
+</head>
+<body>
+<div class="pk-bar"><a href="index.html">All screens</a><span>Financial overview</span><button type="button" class="pk-toggle" onclick="pkSetTheme(pkTheme() === 'Light' ? 'Dark' : 'Light')">Switch theme</button></div>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>body{margin:0}a{color:var(--pk-accent-text);text-decoration:none}a:hover{opacity:0.85}</style>
+</helmet>
+<div style="{{vars}} position: relative; width: 390px; height: 844px; box-sizing: border-box; background: var(--pk-bg); color: var(--pk-text); font-family: Inter, system-ui, sans-serif; display: flex; flex-direction: column; padding: 0; gap: 0px; overflow: hidden">
+<div style="flex: 1; min-height: 0; overflow: hidden; padding: 56px 20px 24px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; align-items: center; gap: 12px"><a href="Profile.html" aria-label="Back" style="width: 44px; height: 44px; border-radius: 12px; background: var(--pk-card); border: 1px solid var(--pk-line); display: flex; align-items: center; justify-content: center; color: var(--pk-text); flex-shrink: 0"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"></path></svg></a><h1 style="margin: 0; flex: 1; font-family: Outfit, Inter, sans-serif; font-weight: 700; letter-spacing: -0.5px; font-size: 24px; line-height: 1.15">Money</h1><a href="Invoices.html" aria-label="Invoices" style="width: 44px; height: 44px; border-radius: 12px; background: var(--pk-card); border: 1px solid var(--pk-line); display: flex; align-items: center; justify-content: center; color: var(--pk-text)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"></path><path d="M9 8h6M9 12h6"></path></svg></a></div>
+<div style="display: flex; flex-direction: column; border-radius: 16px; background: var(--pk-card); border: 1px solid var(--pk-line); padding: 18px"><div style="display: flex; flex-direction: column; gap: 10px"><span style="font-size: 13px; color: var(--pk-muted)">Paid so far on PK-1042</span><span style="font: 800 34px Outfit, Inter, sans-serif">$7,100 <span style="font: 500 15px Inter, sans-serif; color: var(--pk-muted)">of $26,900</span></span><div style="height: 8px; border-radius: 4px; background: var(--pk-fill); overflow: hidden"><div style="width: 26%; height: 8px; background: var(--pk-accent)"></div></div><div style="display: flex; justify-content: space-between; font-size: 12px; color: var(--pk-muted)"><span>Next: $6,600 on Mar 1</span><span>Deposit held $500</span></div></div></div>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px"><a href="UpcomingPayments.html" style="padding: 14px; border-radius: 16px; background: var(--pk-card); border: 1px solid var(--pk-line); display: flex; flex-direction: column; gap: 4px; color: var(--pk-text); min-width: 0"><span style="font: 800 22px Outfit, Inter, sans-serif; color: var(--pk-accent-text)">$6,600</span><span style="font-size: 12px; color: var(--pk-muted); line-height: 1.3">Due Mar 1</span></a><a href="Autopay.html" style="padding: 14px; border-radius: 16px; background: var(--pk-card); border: 1px solid var(--pk-line); display: flex; flex-direction: column; gap: 4px; color: var(--pk-text); min-width: 0"><span style="font: 800 22px Outfit, Inter, sans-serif; color: var(--pk-text)">Visa 4242</span><span style="font-size: 12px; color: var(--pk-muted); line-height: 1.3">Autopay on</span></a><a href="DepositReturn.html" style="padding: 14px; border-radius: 16px; background: var(--pk-card); border: 1px solid var(--pk-line); display: flex; flex-direction: column; gap: 4px; color: var(--pk-text); min-width: 0"><span style="font: 800 22px Outfit, Inter, sans-serif; color: var(--pk-success)">$500</span><span style="font-size: 12px; color: var(--pk-muted); line-height: 1.3">Deposit held</span></a><a href="RefundStatus.html" style="padding: 14px; border-radius: 16px; background: var(--pk-card); border: 1px solid var(--pk-line); display: flex; flex-direction: column; gap: 4px; color: var(--pk-text); min-width: 0"><span style="font: 800 22px Outfit, Inter, sans-serif; color: var(--pk-text)">0</span><span style="font-size: 12px; color: var(--pk-muted); line-height: 1.3">Open refunds</span></a></div>
+<div style="display: flex; align-items: center; justify-content: space-between"><div style="font-size: 12px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; color: var(--pk-muted)">Recent activity</div><a href="Transactions.html" style="font-size: 13px; font-weight: 600">See all</a></div>
+<div style="display: flex; flex-direction: column; border-radius: 16px; background: var(--pk-card); border: 1px solid var(--pk-line); padding: 0 14px"><a href="TransactionDetail.html" style="display: flex; align-items: center; gap: 12px; padding: 12px 0; min-height: 44px; border-bottom: 1px solid var(--pk-divider); color: var(--pk-text)"><div style="width: 36px; height: 36px; border-radius: 10px; background: var(--pk-card2); color: var(--pk-text); display: flex; align-items: center; justify-content: center; flex-shrink: 0"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"></rect><path d="M3 10h18"></path></svg></div><span style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px"><span style="font-size: 14px; font-weight: 600; color: var(--pk-text)">Feb rent, fee and deposit</span><span style="font-size: 12px; color: var(--pk-muted); line-height: 1.35">Feb 1 · Visa 4242</span></span><div style="display: flex; flex-direction: column; align-items: flex-end; gap: 4px; flex-shrink: 0"><span style="font-weight: 600">$7,100</span><span style="display: inline-flex; align-self: flex-start; align-items: center; height: 26px; padding: 0 10px; border-radius: 999px; background: var(--pk-success-soft); color: var(--pk-success); font-size: 12px; font-weight: 600">Paid</span></div><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--pk-muted)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg></a><a href="Transactions.html" style="display: flex; align-items: center; gap: 12px; padding: 12px 0; min-height: 44px; color: var(--pk-text)"><div style="width: 36px; height: 36px; border-radius: 10px; background: var(--pk-card2); color: var(--pk-text); display: flex; align-items: center; justify-content: center; flex-shrink: 0"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 5.7M20 4v7h-7"></path></svg></div><span style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px"><span style="font-size: 14px; font-weight: 600; color: var(--pk-text)">Card hold released</span><span style="font-size: 12px; color: var(--pk-muted); line-height: 1.35">Jan 12 · Request PK-0998 declined</span></span><div style="display: flex; flex-direction: column; align-items: flex-end; gap: 4px; flex-shrink: 0"><span style="font-weight: 600">$7,100</span><span style="display: inline-flex; align-self: flex-start; align-items: center; height: 26px; padding: 0 10px; border-radius: 999px; background: var(--pk-success-soft); color: var(--pk-success); font-size: 12px; font-weight: 600">Released</span></div><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--pk-muted)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg></a></div>
+<div style="display: flex; align-items: center; gap: 10px"><a href="Payments.html" style="display: flex; align-items: center; justify-content: center; gap: 8px; height: 54px; border-radius: 14px; background: transparent; color: var(--pk-text); border: 1px solid var(--pk-line); font: 700 16px Inter, sans-serif; box-sizing: border-box; width: 100%">Payment schedule</a><a href="PaymentMethods.html" style="display: flex; align-items: center; justify-content: center; gap: 8px; height: 54px; border-radius: 14px; background: transparent; color: var(--pk-text); border: 1px solid var(--pk-line); font: 700 16px Inter, sans-serif; box-sizing: border-box; width: 100%">Payment methods</a></div>
+</div>
+<nav aria-label="Main" style="display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); padding: 8px 8px 28px; border-top: 1px solid var(--pk-divider); background: var(--pk-bar)"><a href="Home.html" aria-current="false" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-height: 48px; font-size: 11px; font-weight: 500; color: var(--pk-muted)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"></path></svg>Home</a><a href="Search.html" aria-current="false" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-height: 48px; font-size: 11px; font-weight: 500; color: var(--pk-muted)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg>Search</a><a href="MyTrips.html" aria-current="false" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-height: 48px; font-size: 11px; font-weight: 500; color: var(--pk-muted)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M3 10h18M8 3v4M16 3v4"></path></svg>Trips</a><a href="Conversations.html" aria-current="false" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-height: 48px; font-size: 11px; font-weight: 500; color: var(--pk-muted)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"></path></svg>Inbox</a><a href="Profile.html" aria-current="page" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-height: 48px; font-size: 11px; font-weight: 600; color: var(--pk-accent-text)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 21a8 8 0 0 1 16 0"></path></svg>Profile</a></nav>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"theme":{"editor":"enum","options":["Dark","Light"],"default":"Dark"},"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+
+  pkTheme(mode) {
+    const T = mode === 'Light' ? {
+      bg: '#F5F6F8', bar: '#FFFFFF', card: '#FFFFFF', card2: '#EEF0F3', fill: '#E3E6EA', line: '#DDE1E6', divider: '#ECEEF1',
+      text: '#0A0B0D', muted: '#5A616C', accent: '#268EF1', 'on-accent': '#000000', 'accent-text': '#1A6FC4',
+      'accent-soft': '#E3F0FD', success: '#1F8A55', 'success-soft': '#E2F5EA', warning: '#A65F00', 'warning-soft': '#FFF1DD',
+      danger: '#C0392B', 'danger-soft': '#FDE7E4', knob: '#FFFFFF', 'star-off': '#D5D9DF', overlay: 'rgba(255,255,255,0.92)'
+    } : {
+      bg: '#0A0B0D', bar: '#101215', card: '#16181C', card2: '#1E2126', fill: '#2A2E35', line: '#2A2E35', divider: '#22252B',
+      text: '#F5F7FA', muted: '#A1A8B3', accent: '#268EF1', 'on-accent': '#000000', 'accent-text': '#5AAAF5',
+      'accent-soft': '#10233A', success: '#5FD3A0', 'success-soft': '#12301F', warning: '#F5A54A', 'warning-soft': '#3A2810',
+      danger: '#FF8A80', 'danger-soft': '#3A1616', knob: '#0A0B0D', 'star-off': '#3A3F48', overlay: 'rgba(10,11,13,0.82)'
+    };
+    return Object.keys(T).map((k) => '--pk-' + k + ': ' + T[k]).join('; ') + ';';
+  }
+  pkLogo(mode) {
+    return mode === 'Light' ? 'logo-light.png' : 'logo-dark.png';
+  }
+  renderVals() {
+    const mode = this.props.theme ?? 'Dark';
+    const v = this.pkVals() || {};
+    v.vars = this.pkTheme(mode);
+    v.logo = this.pkLogo(mode);
+    return v;
+  }
+
+  pkVals() {
+    const s = this.state || {};
+    const v = {};
+    const C = [];
+    const on = (b) => b;
+    for (const [kind, k, n, def] of C) {
+      const cur = s[k] ?? def;
+      const max = kind === 'cal' ? n + 1 : n;
+      for (let i = 0; i < max; i++) {
+        const sel = cur === i;
+        v[k + '_' + i] = on(sel);
+        v['set_' + k + '_' + i] = () => this.setState({ [k]: i });
+        v[k + '_' + i + '_bg'] = sel ? 'var(--pk-accent)' : (kind === 'cal' ? 'transparent' : (kind === 'chip' ? 'var(--pk-card)' : 'transparent'));
+        v[k + '_' + i + '_fg'] = sel ? 'var(--pk-on-accent)' : 'var(--pk-text)';
+        v[k + '_' + i + '_bd'] = sel ? 'var(--pk-accent)' : 'var(--pk-line)';
+      }
+    }
+    const extra = (() => { return {}; })() || {};
+    return Object.assign(v, extra);
+  }
+}
+</script>
+</body>
+</html>

@@ -3,13 +3,14 @@
 <head>
 <meta charset="utf-8">
 <title>Payment schedule</title>
+<script>window.PK_WIRE = {"Previous month": {"toast": "The prototype shows one sample month. The app pages through months here."}, "Next month": {"toast": "The prototype shows one sample month. The app pages through months here."}, "Add photos": {"toast": "Photo added. Uploads are simulated in the prototype."}, "Add photo": {"toast": "Photo added. Uploads are simulated in the prototype."}, "Download PDF": {"toast": "PDF download is simulated in the prototype."}};</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="stylesheet" href="frame.css">
 <script src="runtime.js"></script>
 <script src="frame.js" defer></script>
 </head>
 <body>
-<div class="pk-bar"><a href="index.html">All screens</a><span>14 Payment schedule</span><button type="button" class="pk-toggle" onclick="pkSetTheme(pkTheme() === 'Light' ? 'Dark' : 'Light')">Switch to <script>document.write(pkTheme() === "Light" ? "dark" : "light")</script> mode</button></div>
+<div class="pk-bar"><a href="index.html">All screens</a><span>Payment schedule</span><button type="button" class="pk-toggle" onclick="pkSetTheme(pkTheme() === 'Light' ? 'Dark' : 'Light')">Switch theme</button></div>
 <x-dc>
 <helmet>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
@@ -33,14 +34,14 @@
 </div>
 <div style="display: flex; align-items: center; gap: 12px; padding: 14px; border-radius: 14px; background: var(--pk-card)">
 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--pk-accent-text)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"></path></svg>
-<div style="flex: 1; display: flex; flex-direction: column; gap: 2px"><div style="font-size: 14px; font-weight: 600">$500 deposit held</div><div style="font-size: 12px; color: var(--pk-muted)">Returned within [X] days after move-out</div></div>
+<div style="flex: 1; display: flex; flex-direction: column; gap: 2px"><div style="font-size: 14px; font-weight: 600">$500 deposit held</div><div style="font-size: 12px; color: var(--pk-muted)">Return timing <span style="display: inline-flex; align-self: flex-start; align-items: center; height: 26px; padding: 0 10px; border-radius: 999px; background: var(--pk-warning-soft); color: var(--pk-warning); font-size: 12px; font-weight: 600">Decision pending</span></div></div>
 </div>
 <div style="display: flex; align-items: center; gap: 12px; padding: 14px; border-radius: 14px; background: var(--pk-card)">
 <div style="width: 38px; height: 26px; border-radius: 5px; background: var(--pk-fill); font-size: 10px; font-weight: 700; display: flex; align-items: center; justify-content: center">VISA</div>
 <div style="flex: 1; font-size: 14px">Autopay with Visa ending 4242</div>
 <a href="AddCard.html" style="font-size: 13px; font-weight: 600">Change</a>
 </div>
-<a href="Payments.html" style="margin-top: auto; display: flex; align-items: center; justify-content: center; height: 52px; border-radius: 14px; border: 1px solid var(--pk-line); color: var(--pk-text); font-weight: 600; font-size: 15px">Download receipts</a>
+<a href="FinOverview.html" style="margin-top: auto; display: flex; align-items: center; justify-content: center; height: 52px; border-radius: 14px; border: 1px solid var(--pk-line); color: var(--pk-text); font-weight: 600; font-size: 15px">Open payment center</a>
 </div>
 </x-dc>
 <script type="text/x-dc" data-dc-script data-props='{"theme":{"editor":"enum","options":["Dark","Light"],"default":"Dark"},"$preview":{"width":390,"height":844}}'>

@@ -11,6 +11,11 @@ html.pk-light .pk-bar a { color: #1A6FC4; }
 .pk-bar span { flex: 1; }
 .pk-toggle { height: 32px; padding: 0 12px; border-radius: 999px; border: 1px solid currentColor; background: transparent; color: inherit; font: 600 12px Inter, system-ui, sans-serif; cursor: pointer; }
 
+x-dc > div { position: relative; }
+.pk-toast { position: absolute; left: 20px; right: 20px; bottom: 28px; z-index: 50; padding: 14px 16px; border-radius: 14px; background: var(--pk-text); color: var(--pk-bg); font: 600 14px/1.35 Inter, system-ui, sans-serif; box-shadow: 0 10px 30px rgba(0,0,0,0.35); transition: opacity .35s, transform .35s; }
+.pk-toast-out { opacity: 0; transform: translateY(8px); }
+html.thumb .pk-toast { display: none; }
+
 html.thumb, html.thumb body { background: transparent; }
 html.thumb body { padding: 0; display: block; min-height: 0; }
 html.thumb .pk-bar { display: none; }
@@ -21,3 +26,6 @@ html.thumb x-dc > div { border-radius: 0; box-shadow: none; }
   .pk-bar { display: none; }
   x-dc > div { border-radius: 0; box-shadow: none; }
 }
+
+.pk-carousel::-webkit-scrollbar { display: none; }
+.pk-carousel > * { scroll-snap-align: start; scroll-margin-left: 20px; }

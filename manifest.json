@@ -1,0 +1,8069 @@
+{
+ "modules": {
+  "auth": "Public and sign in",
+  "onboard": "Registration and verification",
+  "discover": "Property discovery",
+  "booking": "Booking management",
+  "finance": "Athlete financial center",
+  "lease": "Leases and documents",
+  "stay": "Living there",
+  "maint": "Maintenance",
+  "reloc": "Relocation",
+  "host": "Host property management",
+  "team": "Team housing portal",
+  "admin": "Administration",
+  "comms": "Notifications and support",
+  "trust": "Privacy, trust and account",
+  "protect": "Protection (proposed)",
+  "states": "App states",
+  "settings": "Account and settings",
+  "demo": "Prototype tools"
+ },
+ "journeys": [
+  [
+   "j1",
+   "Athlete: registration to booking",
+   "Athlete",
+   [
+    "Main",
+    "SignUp",
+    "Agreements",
+    "VerifyPhone",
+    "VerifyID",
+    "AthleteProfile",
+    "UnderReview",
+    "Home",
+    "Search",
+    "Listing",
+    "Dates",
+    "BeforeRequest",
+    "Checkout",
+    "Requested",
+    "BookingAccepted",
+    "PaymentRequired",
+    "BookingConfirmed"
+   ]
+  ],
+  [
+   "j2",
+   "Athlete: booking to move-in and move-out",
+   "Athlete",
+   [
+    "BookingConfirmed",
+    "LeaseOverview",
+    "LeaseReview",
+    "LeaseSign",
+    "LeaseSigned",
+    "CheckInDetails",
+    "MoveIn",
+    "ActiveStay",
+    "UpcomingPayments",
+    "MoveOut",
+    "CompletedStay",
+    "DepositReturn",
+    "Review"
+   ]
+  ],
+  [
+   "j3",
+   "Athlete: trade or release to relocation",
+   "Athlete, Team housing coordinator",
+   [
+    "ActiveStay",
+    "RelocEmergency",
+    "RelocReason",
+    "RelocCity",
+    "RelocDate",
+    "RelocRecommended",
+    "RelocLeaseReview",
+    "RelocationApproval",
+    "TeamEmergencyReloc",
+    "RelocationStatus",
+    "RelocMoveOut",
+    "RelocMoveIn",
+    "RelocCompleted"
+   ]
+  ],
+  [
+   "j4",
+   "Host: registration to listing approval",
+   "Host, Administrator",
+   [
+    "Main",
+    "SignUp",
+    "Agreements",
+    "VerifyID",
+    "OwnershipProof",
+    "HostAgreements",
+    "ConnectPayouts",
+    "ListingEditor",
+    "PhotoManager",
+    "ListingPreview",
+    "ListingApprovalStatus",
+    "AdminListing",
+    "ListingCorrection",
+    "ListingStatus"
+   ]
+  ],
+  [
+   "j5",
+   "Host: booking acceptance to payout",
+   "Host",
+   [
+    "HostHome",
+    "HostRequest",
+    "HostBookingFinance",
+    "HostReservations",
+    "CurrentTenants",
+    "HostEarnings",
+    "PayoutDetail",
+    "EarningsHistory"
+   ]
+  ],
+  [
+   "j6",
+   "Maintenance: request to resolution",
+   "Athlete, Host",
+   [
+    "ActiveStay",
+    "MaintDashboard",
+    "MaintCategory",
+    "MaintDescribe",
+    "MaintPhotos",
+    "MaintUrgency",
+    "MaintSubmitted",
+    "HostMaintInbox",
+    "AssignProvider",
+    "MaintAppointment",
+    "MaintTimeline",
+    "MarkResolved",
+    "ResolutionConfirm"
+   ]
+  ],
+  [
+   "j7",
+   "Team: housing assignment to approval",
+   "Team housing coordinator, Athlete",
+   [
+    "TeamDashboard",
+    "TeamHousing",
+    "TeamAthlete",
+    "TeamSearch",
+    "TeamRecommend",
+    "TeamAssign",
+    "TeamBookOnBehalf",
+    "TeamAthleteApproval",
+    "TeamApproval",
+    "TeamPaymentApproval",
+    "TeamAssignmentDetail",
+    "TeamMoveIn",
+    "TeamBudget"
+   ]
+  ],
+  [
+   "j8",
+   "Admin: verification to approval",
+   "Administrator",
+   [
+    "AdminDashboard",
+    "AdminQueues",
+    "AdminAthleteQueue",
+    "AdminVerify",
+    "AdminRequestDocs",
+    "MoreInfoNeeded",
+    "AdminAthleteQueue",
+    "AdminVerify",
+    "AdminAudit"
+   ]
+  ],
+  [
+   "j9",
+   "Admin: dispute to resolution",
+   "Administrator, Host, Athlete",
+   [
+    "DamageClaim",
+    "DisputedBooking",
+    "AdminQueues",
+    "AdminDisputes",
+    "AdminDisputeDetail",
+    "AdminClaim",
+    "AdminRefundApproval",
+    "AdminTransactionDetail",
+    "AdminAudit"
+   ]
+  ]
+ ],
+ "screens": [
+  {
+   "title": "Terms and agreements",
+   "module": "auth",
+   "role": "All roles",
+   "purpose": "Accept terms, privacy and house rules during sign up.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Agreement versions accepted",
+   "states": "Unchecked",
+   "perm": "Public",
+   "name": "Agreements",
+   "new": false,
+   "v1_ref": "02b",
+   "improved": [],
+   "destinations": [
+    "SignUp",
+    "VerifyPhone"
+   ],
+   "entry_points": [
+    "LegalDoc",
+    "Security",
+    "SignUp"
+   ],
+   "broken": []
+  },
+  {
+   "title": "Already registered",
+   "module": "auth",
+   "role": "All roles",
+   "purpose": "Email or phone already registered.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "",
+   "states": "Error",
+   "perm": "Public",
+   "name": "DuplicateAccount",
+   "new": false,
+   "v1_ref": "39",
+   "improved": [],
+   "destinations": [
+    "Contact",
+    "SignIn",
+    "SignUp"
+   ],
+   "entry_points": [
+    "DemoEvents"
+   ],
+   "broken": []
+  },
+  {
+   "title": "Email confirmed",
+   "module": "auth",
+   "role": "All roles",
+   "purpose": "Email link confirmed.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "",
+   "states": "Success",
+   "perm": "Public",
+   "name": "EmailVerified",
+   "new": false,
+   "v1_ref": "37",
+   "improved": [],
+   "destinations": [
+    "VerifyID"
+   ],
+   "entry_points": [
+    "VerifyPhone"
+   ],
+   "broken": []
+  },
+  {
+   "title": "Reset password",
+   "module": "auth",
+   "role": "All roles",
+   "purpose": "Reset a password by email.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Email",
+   "states": "Sent",
+   "perm": "Public",
+   "name": "ForgotPassword",
+   "new": false,
+   "v1_ref": "30b",
+   "improved": [],
+   "destinations": [
+    "SignIn"
+   ],
+   "entry_points": [
+    "Devices",
+    "SecureAccount",
+    "Security",
+    "SignIn",
+    "SignInLocked"
+   ],
+   "broken": []
+  },
+  {
+   "title": "Welcome",
+   "module": "auth",
+   "role": "All roles",
+   "purpose": "Welcome and entry to sign up or sign in.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "",
+   "states": "First launch",
+   "perm": "Public",
+   "name": "Main",
+   "new": false,
+   "v1_ref": "01",
+   "improved": [
+    "Illustration replaces hero photo placeholder"
+   ],
+   "destinations": [
+    "SignIn",
+    "SignUp"
+   ],
+   "entry_points": [
+    "DeletionConfirmed",
+    "ExpiredState",
+    "ResumeSignup",
+    "Security",
+    "SignIn",
+    "SignUp",
+    "TeamInvite"
+   ],
+   "broken": []
+  },
+  {
+   "title": "Sign in",
+   "module": "auth",
+   "role": "All roles",
+   "purpose": "Sign in with password or Face ID.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Credentials",
+   "states": "Errors",
+   "perm": "Public",
+   "name": "SignIn",
+   "new": false,
+   "v1_ref": "30",
+   "improved": [],
+   "destinations": [
+    "ForgotPassword",
+    "Home",
+    "Main",
+    "SignUp",
+    "TwoStep"
+   ],
+   "entry_points": [
+    "AccountRecovery",
+    "DuplicateAccount",
+    "ExpiredState",
+    "ForgotPassword",
+    "Main",
+    "SessionExpired",
+    "SignInLocked",
+    "TwoStep"
+   ],
+   "broken": []
+  },
+  {
+   "title": "Too many attempts",
+   "module": "auth",
+   "role": "All roles",
+   "purpose": "Too many attempts lockout.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "",
+   "states": "Locked",
+   "perm": "Public",
+   "name": "SignInLocked",
+   "new": false,
+   "v1_ref": "31",
+   "improved": [],
+   "destinations": [
+    "Contact",
+    "ForgotPassword",
+    "SignIn"
+   ],
+   "entry_points": [
+    "DemoEvents"
+   ],
+   "broken": []
+  },
+  {
+   "title": "Create account",
+   "module": "auth",
+   "role": "All roles",
+   "purpose": "Create an account and pick a role.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Name, email, phone, role",
+   "states": "Validation errors, duplicate",
+   "perm": "Public",
+   "name": "SignUp",
+   "new": false,
+   "v1_ref": "02",
+   "improved": [],
+   "destinations": [
+    "Agreements",
+    "Main"
+   ],
+   "entry_points": [
+    "Agreements",
+    "DuplicateAccount",
+    "HostAgreements",
+    "Main",
+    "SignIn",
+    "TeamInvite",
+    "VerifyPhone"
+   ],
+   "broken": []
+  },
+  {
+   "title": "Two step code",
+   "module": "auth",
+   "role": "All roles",
+   "purpose": "Two step code at sign in.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Code",
+   "states": "Wrong code",
+   "perm": "Signing in user",
+   "name": "TwoStep",
+   "new": false,
+   "v1_ref": "32",
+   "improved": [],
+   "destinations": [
+    "Home",
+    "SignIn"
+   ],
+   "entry_points": [
+    "SignIn"
+   ],
+   "broken": []
+  },
+  {
+   "title": "Verify phone and email",
+   "module": "auth",
+   "role": "All roles",
+   "purpose": "Confirm phone and email with codes.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Codes",
+   "states": "Wrong code, resend",
+   "perm": "Signing up user",
+   "name": "VerifyPhone",
+   "new": false,
+   "v1_ref": "03",
+   "improved": [],
+   "destinations": [
+    "EmailVerified",
+    "SignUp",
+    "VerifyID"
+   ],
+   "entry_points": [
+    "Agreements",
+    "VerifyID"
+   ],
+   "broken": []
+  },
+  {
+   "title": "Playing status",
+   "module": "onboard",
+   "role": "Athlete",
+   "purpose": "Playing status, league and team.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "League, team, status proof",
+   "states": "",
+   "perm": "Athlete",
+   "name": "AthleteProfile",
+   "new": false,
+   "v1_ref": "05",
+   "improved": [
+    "Fictional league and team instead of placeholders"
+   ],
+   "destinations": [
+    "UnderReview",
+    "VerifyID"
+   ],
+   "entry_points": [
+    "VerifyID"
+   ],
+   "broken": []
+  },
+  {
+   "title": "More info needed",
+   "module": "onboard",
+   "role": "Athlete, Host",
+   "purpose": "Reviewer asked for another document.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Request reason",
+   "states": "",
+   "perm": "Applicant",
+   "name": "MoreInfoNeeded",
+   "new": false,
+   "v1_ref": "42",
+   "improved": [
+    "No invented review time"
+   ],
+   "destinations": [
+    "Home"
+   ],
+   "entry_points": [
+    "DemoEvents"
+   ],
+   "broken": []
+  },
+  {
+   "title": "Proof of ownership",
+   "module": "onboard",
+   "role": "Host",
+   "purpose": "Upload proof of ownership.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Documents",
+   "states": "",
+   "perm": "Host",
+   "name": "OwnershipProof",
+   "new": false,
+   "v1_ref": "61",
+   "improved": [],
+   "destinations": [
+    "ListingEditor"
+   ],
+   "entry_points": [
+    "DemoEvents"
+   ],
+   "broken": []
+  },
+  {
+   "title": "Pick up where you left off",
+   "module": "onboard",
+   "role": "All roles",
+   "purpose": "Continue an unfinished sign up.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Sign up progress",
+   "states": "",
+   "perm": "Applicant",
+   "name": "ResumeSignup",
+   "new": false,
+   "v1_ref": "38",
+   "improved": [],
+   "destinations": [
+    "Main",
+    "VerifyID"
+   ],
+   "entry_points": [
+    "DemoEvents"
+   ],
+   "broken": []
+  },
+  {
+   "title": "Under review",
+   "module": "onboard",
+   "role": "Athlete, Host",
+   "purpose": "Account waiting on manual review.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Review status",
+   "states": "Pending",
+   "perm": "Applicant",
+   "name": "UnderReview",
+   "new": false,
+   "v1_ref": "06",
+   "improved": [
+    "No invented review time"
+   ],
+   "destinations": [
+    "Home"
+   ],
+   "entry_points": [
+    "AthleteProfile",
+    "Notifications",
+    "PhotosLocked"
+   ],
+   "broken": []
+  },
+  {
+   "title": "ID and selfie",
+   "module": "onboard",
+   "role": "Athlete, Host",
+   "purpose": "ID photo and selfie for identity checks.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "ID and selfie (simulated)",
+   "states": "Retake, failed",
+   "perm": "Signing up user",
+   "name": "VerifyID",
+   "new": false,
+   "v1_ref": "04",
+   "improved": [
+    "Camera frame instead of placeholder text"
+   ],
+   "destinations": [
+    "AthleteProfile",
+    "VerifyPhone"
+   ],
+   "entry_points": [
+    "AthleteProfile",
+    "EmailVerified",
+    "ResumeSignup",
+    "VerificationRejected",
+    "VerifyPhone"
+   ],
+   "broken": []
+  },
+  {
+   "title": "Filters",
+   "module": "discover",
+   "role": "Athlete",
+   "purpose": "Filter by price, rooms, amenities, commute.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Filters",
+   "states": "",
+   "perm": "Athlete",
+   "name": "Filters",
+   "new": false,
+   "v1_ref": "43",
+   "improved": [],
+   "destinations": [
+    "Search"
+   ],
+   "entry_points": [
+    "NoResults",
+    "Search"
+   ],
+   "broken": []
+  },
+  {
+   "title": "Home",
+   "module": "discover",
+   "role": "Athlete",
+   "purpose": "Athlete home: season, homes near facility.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Season, listings",
+   "states": "Loading, empty",
+   "perm": "Athlete",
+   "name": "Home",
+   "new": false,
+   "v1_ref": "07",
+   "improved": [
+    "Illustrations replace photo placeholders",
+    "Tab bar now opens My trips and Inbox"
+   ],
+   "destinations": [
+    "Conversations",
+    "Listing",
+    "MyTrips",
+    "Notifications",
+    "Profile",
+    "Search"
+   ],
+   "entry_points": [
+    "ActiveStay",
+    "Conversations",
+    "DemoHub",
+    "DocumentCenter",
+    "EmptyState",
+    "ErrorScreen",
+    "FinOverview",
+    "Invoices",
+    "LoadingState",
+    "MaintDashboard",
+    "MaintDetail",
+    "MaintHistory",
+    "MoreInfoNeeded",
+    "MyTrips",
+    "NewSignInAlert",
+    "NoAccess",
+    "NotificationCenter",
+    "Offline",
+    "PaymentMethods",
+    "PolicyUpdate",
+    "PrivacyPrefs",
+    "Profile",
+    "RecentlyViewed",
+    "RefundStatus",
+    "RelocationDashboard",
+    "RequestDeclined",
+    "RequestExpired",
+    "SavedSearches",
+    "Search",
+    "SecureAccount",
+    "SessionExpired",
+    "SignIn",
+    "SignedAgreements",
+    "TeamAthleteApproval",
+    "Transactions",
+    "Trip",
+    "TwoStep",
+    "UnderReview",
+    "UpcomingPayments"
+   ],
+   "broken": []
+  },
+  {
+   "title": "Listing detail",
+   "module": "discover",
+   "role": "Athlete",
+   "purpose": "Listing detail with commute, host and price.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Listing",
+   "states": "Photos locked",
+   "perm": "Athlete",
+   "name": "Listing",
+   "new": false,
+   "v1_ref": "09",
+   "improved": [
+    "Illustration replaces photo placeholder; opens the photo gallery",
+    "Host, commute and detail links open the new discovery screens"
+   ],
+   "destinations": [
+    "Amenities",
+    "CommuteDetails",
+    "Dates",
+    "HostProfile",
+    "ListingGallery",
+    "ListingRules",
+    "Neighborhood",
+    "PropertyAvailability",
+    "ReportListing",
+    "Search",
+    "ShareListing"
+   ],
+   "entry_points": [
+    "Amenities",
+    "CommuteDetails",
+    "CompletedStay",
+    "Dates",
+    "ExtensionRejected",
+    "Home",
+    "HostProfile",
+    "ListingGallery",
+    "ListingRules",
+    "Neighborhood",
+    "PropertyAvailability",
+    "RecentlyViewed",
+    "RelocRecommended",
+    "ReportListing",
+    "RequestDeclined",
+    "Saved",
+    "SavedSearchAlert",
+    "Search",
+    "ShareListing"
+   ],
+   "broken": []
+  },
+  {
+   "title": "Photos locked until approved",
+   "module": "discover",
+   "role": "Athlete",
+   "purpose": "Photos hidden until verified.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "",
+   "states": "Locked",
+   "perm": "Unverified athlete",
+   "name": "PhotosLocked",
+   "new": false,
+   "v1_ref": "45",
+   "improved": [],
+   "destinations": [
+    "Search",
+    "UnderReview"
+   ],
+   "entry_points": [
+    "DemoEvents"
+   ],
+   "broken": []
+  },
+  {
+   "title": "Saved homes",
+   "module": "discover",
+   "role": "Athlete",
+   "purpose": "Saved homes.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Saved listings",
+   "states": "Empty",
+   "perm": "Athlete",
+   "name": "Saved",
+   "new": false,
+   "v1_ref": "10b",
+   "improved": [
+    "Illustrated thumbnails replace empty photo boxes"
+   ],
+   "destinations": [
+    "Listing",
+    "Profile"
+   ],
+   "entry_points": [
+    "CompareListings",
+    "Notifications",
+    "Profile",
+    "SavedSearches"
+   ],
+   "broken": []
+  },
+  {
+   "title": "Search and map",
+   "module": "discover",
+   "role": "Athlete",
+   "purpose": "Search with map and list.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Listings",
+   "states": "No results",
+   "perm": "Athlete",
+   "name": "Search",
+   "new": false,
+   "v1_ref": "08",
+   "improved": [
+    "Illustrations replace photo and map placeholders",
+    "Tab bar now opens My trips and Inbox"
+   ],
+   "destinations": [
+    "Conversations",
+    "Dates",
+    "Filters",
+    "Home",
+    "Listing",
+    "MyTrips",
+    "Profile"
+   ],
+   "entry_points": [
+    "ActiveStay",
+    "CancelConfirmed",
+    "Conversations",
+    "DocumentCenter",
+    "EarlyExitConfirm",
+    "EmptyState",
+    "ExtensionRejected",
+    "Filters",
+    "FinOverview",
+    "Home",
+    "Invoices",
+    "Listing",
+    "LoadingState",
+    "MaintDashboard",
+    "MaintDetail",
+    "MaintHistory",
+    "MyTrips",
+    "NoResults",
+    "NotificationCenter",
+    "PaymentMethods",
+    "PhotosLocked",
+    "PrivacyPrefs",
+    "Profile",
+    "RecentlyViewed",
+    "RefundStatus",
+    "RelocationDashboard",
+    "RequestDeclined",
+    "RequestExpired",
+    "SavedSearches",
+    "SignedAgreements",
+    "TeamAthleteApproval",
+    "Transactions",
+    "Trip",
+    "UpcomingPayments"
+   ],
+   "broken": []
+  },
+  {
+   "name": "ListingRules",
+   "title": "Listing rules",
+   "module": "discover",
+   "role": "Athlete",
+   "purpose": "Host rules for this home before requesting.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Listing rules",
+   "states": "",
+   "perm": "Public listing data",
+   "new": true,
+   "destinations": [
+    "HouseRules",
+    "Listing"
+   ],
+   "entry_points": [
+    "BeforeRequest",
+    "Listing"
+   ],
+   "broken": []
+  },
+  {
+   "name": "Amenities",
+   "title": "Amenities",
+   "module": "discover",
+   "role": "Athlete",
+   "purpose": "Full amenity list grouped by what athletes care about.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Amenities",
+   "states": "",
+   "perm": "Public",
+   "new": true,
+   "destinations": [
+    "Listing"
+   ],
+   "entry_points": [
+    "BeforeRequest",
+    "Listing"
+   ],
+   "broken": []
+  },
+  {
+   "name": "CompareListings",
+   "title": "Property comparison",
+   "module": "discover",
+   "role": "Athlete",
+   "purpose": "Side by side comparison of saved homes.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "2 to 3 listings",
+   "states": "Fewer than 2 saved",
+   "perm": "Athlete",
+   "new": true,
+   "destinations": [
+    "BeforeRequest",
+    "Saved"
+   ],
+   "entry_points": [
+    "RelocRecommended"
+   ],
+   "broken": []
+  },
+  {
+   "name": "CommuteDetails",
+   "title": "Commute details",
+   "module": "discover",
+   "role": "Athlete",
+   "purpose": "Drive times to facility, arena and airport.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Facility locations, route times",
+   "states": "Location approximate",
+   "perm": "Public; exact address after booking",
+   "new": true,
+   "destinations": [
+    "Listing"
+   ],
+   "entry_points": [
+    "Listing"
+   ],
+   "broken": []
+  },
+  {
+   "name": "Neighborhood",
+   "title": "Neighborhood information",
+   "module": "discover",
+   "role": "Athlete",
+   "purpose": "What the area is like.",
+   "priority": "P2",
+   "scope": "Core",
+   "data": "Neighborhood content",
+   "states": "",
+   "perm": "Public",
+   "new": true,
+   "destinations": [
+    "Listing"
+   ],
+   "entry_points": [
+    "Listing"
+   ],
+   "broken": []
+  },
+  {
+   "name": "PropertyAvailability",
+   "title": "Property availability",
+   "module": "discover",
+   "role": "Athlete",
+   "purpose": "Open and booked dates before picking a stay.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Availability",
+   "states": "",
+   "perm": "Public",
+   "new": true,
+   "destinations": [
+    "Dates",
+    "Listing"
+   ],
+   "entry_points": [
+    "Listing"
+   ],
+   "broken": []
+  },
+  {
+   "name": "HostProfile",
+   "title": "Host profile",
+   "module": "discover",
+   "role": "Athlete",
+   "purpose": "Who the host is, with verification and track record.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Host public profile",
+   "states": "",
+   "perm": "Public profile fields only",
+   "new": true,
+   "destinations": [
+    "Listing"
+   ],
+   "entry_points": [
+    "Listing"
+   ],
+   "broken": []
+  },
+  {
+   "name": "ShareListing",
+   "title": "Secure listing share",
+   "module": "discover",
+   "role": "Athlete",
+   "purpose": "Share a listing privately with an expiring link.",
+   "priority": "P2",
+   "scope": "Core",
+   "data": "Share link settings",
+   "states": "Expired link",
+   "perm": "Signed in users",
+   "new": true,
+   "destinations": [
+    "Listing"
+   ],
+   "entry_points": [
+    "Listing"
+   ],
+   "broken": []
+  },
+  {
+   "name": "ReportListing",
+   "title": "Report listing",
+   "module": "discover",
+   "role": "Athlete",
+   "purpose": "Flag a listing that seems wrong or unsafe.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Report",
+   "states": "",
+   "perm": "Signed in",
+   "new": true,
+   "destinations": [
+    "Listing"
+   ],
+   "entry_points": [
+    "Listing"
+   ],
+   "broken": []
+  },
+  {
+   "name": "RecentlyViewed",
+   "title": "Recently viewed",
+   "module": "discover",
+   "role": "Athlete",
+   "purpose": "Homes looked at recently.",
+   "priority": "P2",
+   "scope": "Core",
+   "data": "View history (on device)",
+   "states": "Empty",
+   "perm": "Own account",
+   "new": true,
+   "destinations": [
+    "Conversations",
+    "Home",
+    "Listing",
+    "MyTrips",
+    "Profile",
+    "Search"
+   ],
+   "entry_points": [
+    "DemoEvents"
+   ],
+   "broken": []
+  },
+  {
+   "name": "SavedSearches",
+   "title": "Saved searches",
+   "module": "discover",
+   "role": "Athlete",
+   "purpose": "Searches saved with alerts on or off.",
+   "priority": "P2",
+   "scope": "Core",
+   "data": "Saved searches",
+   "states": "Empty",
+   "perm": "Own account",
+   "new": true,
+   "destinations": [
+    "Conversations",
+    "Home",
+    "MyTrips",
+    "Profile",
+    "Saved",
+    "SavedSearchAlert",
+    "Search"
+   ],
+   "entry_points": [
+    "SavedSearchAlert"
+   ],
+   "broken": []
+  },
+  {
+   "name": "SavedSearchAlert",
+   "title": "Saved search alert",
+   "module": "discover",
+   "role": "Athlete",
+   "purpose": "Homes that newly match a saved search.",
+   "priority": "P2",
+   "scope": "Core",
+   "data": "Matches",
+   "states": "",
+   "perm": "Own account",
+   "new": true,
+   "destinations": [
+    "Listing",
+    "SavedSearches"
+   ],
+   "entry_points": [
+    "SavedSearches"
+   ],
+   "broken": []
+  },
+  {
+   "name": "ListingGallery",
+   "title": "Listing photos (unlocked)",
+   "module": "discover",
+   "role": "Athlete",
+   "purpose": "Full photo set once verified; locked state is Photos locked.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Listing photos",
+   "states": "Locked (PhotosLocked), loading",
+   "perm": "Verified athletes",
+   "new": true,
+   "destinations": [
+    "Listing"
+   ],
+   "entry_points": [
+    "Listing"
+   ],
+   "broken": []
+  },
+  {
+   "title": "Review and pay",
+   "module": "booking",
+   "role": "Athlete",
+   "purpose": "Review costs and request to book.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Booking finance (central model)",
+   "states": "Card error",
+   "perm": "Verified athlete",
+   "name": "Checkout",
+   "new": false,
+   "v1_ref": "11",
+   "improved": [
+    "Pending pill for cancellation policy; taxes line added to match the central finance model",
+    "Illustrated thumbnails replace empty photo boxes"
+   ],
+   "destinations": [
+    "AddCard",
+    "Dates",
+    "Requested"
+   ],
+   "entry_points": [
+    "AddCard",
+    "BeforeRequest",
+    "Dates",
+    "RequestExpired"
+   ],
+   "broken": []
+  },
+  {
+   "title": "Choose your stay",
+   "module": "booking",
+   "role": "Athlete",
+   "purpose": "Choose a 31+ night stay.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Dates",
+   "states": "Under 31 nights",
+   "perm": "Athlete",
+   "name": "Dates",
+   "new": false,
+   "v1_ref": "10",
+   "improved": [],
+   "destinations": [
+    "Checkout",
+    "Listing"
+   ],
+   "entry_points": [
+    "BeforeRequest",
+    "Checkout",
+    "Listing",
+    "PropertyAvailability",
+    "Search"
+   ],
+   "broken": []
+  },
+  {
+   "title": "Request declined",
+   "module": "booking",
+   "role": "Athlete",
+   "purpose": "Host declined the request.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "",
+   "states": "Declined",
+   "perm": "Athlete",
+   "name": "RequestDeclined",
+   "new": false,
+   "v1_ref": "48",
+   "improved": [],
+   "destinations": [
+    "Home",
+    "Listing",
+    "Search"
+   ],
+   "entry_points": [
+    "DemoEvents"
+   ],
+   "broken": []
+  },
+  {
+   "title": "Request expired",
+   "module": "booking",
+   "role": "Athlete",
+   "purpose": "Host didn't respond in time.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "",
+   "states": "Expired",
+   "perm": "Athlete",
+   "name": "RequestExpired",
+   "new": false,
+   "v1_ref": "49",
+   "improved": [],
+   "destinations": [
+    "Checkout",
+    "Home",
+    "Search"
+   ],
+   "entry_points": [
+    "DemoEvents"
+   ],
+   "broken": []
+  },
+  {
+   "title": "Request sent",
+   "module": "booking",
+   "role": "Athlete",
+   "purpose": "Request sent, waiting on host.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Request",
+   "states": "Pending",
+   "perm": "Athlete",
+   "name": "Requested",
+   "new": false,
+   "v1_ref": "12",
+   "improved": [],
+   "destinations": [
+    "Inbox",
+    "Trip"
+   ],
+   "entry_points": [
+    "Checkout",
+    "MyTrips",
+    "Notifications",
+    "PushPermission"
+   ],
+   "broken": []
+  },
+  {
+   "name": "MyTrips",
+   "title": "My trips",
+   "module": "booking",
+   "role": "Athlete",
+   "purpose": "All requests and stays grouped as upcoming, active and past.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Bookings with status and dates",
+   "states": "Empty per tab, loading, error",
+   "perm": "Own bookings",
+   "new": true,
+   "destinations": [
+    "ActiveStay",
+    "CancelConfirmed",
+    "CompletedStay",
+    "Conversations",
+    "Home",
+    "PaymentRequired",
+    "Profile",
+    "Requested",
+    "Search",
+    "Trip"
+   ],
+   "entry_points": [
+    "ActiveStay",
+    "BookingAccepted",
+    "CancelConfirmed",
+    "CompletedStay",
+    "Conversations",
+    "DemoHub",
+    "DisputedBooking",
+    "DocumentCenter",
+    "EmptyState",
+    "FinOverview",
+    "Home",
+    "Invoices",
+    "LoadingState",
+    "MaintDashboard",
+    "MaintDetail",
+    "MaintHistory",
+    "NotificationCenter",
+    "PaymentMethods",
+    "PaymentRequired",
+    "PrivacyPrefs",
+    "Profile",
+    "RecentlyViewed",
+    "RefundStatus",
+    "RelocUpcoming",
+    "RelocationDashboard",
+    "RequestDetails",
+    "SavedSearches",
+    "Search",
+    "SignedAgreements",
+    "Transactions",
+    "Trip",
+    "UpcomingPayments"
+   ],
+   "broken": []
+  },
+  {
+   "name": "BeforeRequest",
+   "title": "Before you request (policies)",
+   "module": "booking",
+   "role": "Athlete",
+   "purpose": "Shows capacity, pets, rules, amenities, cancellation terms and every fee before committing.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Listing policies, price quote",
+   "states": "Quote loading, quote error",
+   "perm": "Verified athlete to continue",
+   "new": true,
+   "destinations": [
+    "Amenities",
+    "Checkout",
+    "Dates",
+    "ListingRules"
+   ],
+   "entry_points": [
+    "CompareListings"
+   ],
+   "broken": []
+  },
+  {
+   "name": "RequestDetails",
+   "title": "Booking request details",
+   "module": "booking",
+   "role": "Athlete",
+   "purpose": "Full detail of a sent request with timeline and the next step.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Booking request, hold amount, countdown",
+   "states": "Pending, expired, declined",
+   "perm": "Requesting athlete",
+   "new": true,
+   "destinations": [
+    "CancelBooking",
+    "Inbox",
+    "MyTrips"
+   ],
+   "entry_points": [
+    "DemoEvents"
+   ],
+   "broken": []
+  },
+  {
+   "name": "BookingAccepted",
+   "title": "Accepted booking",
+   "module": "booking",
+   "role": "Athlete",
+   "purpose": "Moment the host accepts, with the signature as the next action.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Booking, charge result",
+   "states": "Success; payment failed variant goes to Payment required",
+   "perm": "Requesting athlete",
+   "new": true,
+   "destinations": [
+    "LeaseReview",
+    "MyTrips",
+    "Trip"
+   ],
+   "entry_points": [
+    "DemoEvents"
+   ],
+   "broken": []
+  },
+  {
+   "name": "PaymentRequired",
+   "title": "Payment required",
+   "module": "booking",
+   "role": "Athlete",
+   "purpose": "Accepted booking waiting on payment, with deadline and amounts.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Booking, amount due today, deadline",
+   "states": "Overdue, paid",
+   "perm": "Requesting athlete",
+   "new": true,
+   "destinations": [
+    "MyTrips",
+    "PaymentConfirmation",
+    "PaymentMethods"
+   ],
+   "entry_points": [
+    "MyTrips",
+    "NotificationCenter"
+   ],
+   "broken": []
+  },
+  {
+   "name": "BookingConfirmed",
+   "title": "Booking confirmed",
+   "module": "booking",
+   "role": "Athlete",
+   "purpose": "Success screen after payment with key dates.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Booking summary",
+   "states": "Success",
+   "perm": "Booking athlete",
+   "new": true,
+   "destinations": [
+    "LeaseReview",
+    "Trip"
+   ],
+   "entry_points": [
+    "TeamAthleteApproval",
+    "TransactionDetail"
+   ],
+   "broken": []
+  },
+  {
+   "name": "ActiveStay",
+   "title": "Active stay",
+   "module": "booking",
+   "role": "Athlete",
+   "purpose": "Hub during the stay: rent, rules standing, maintenance and changes.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Active booking, next charge, strikes, open requests",
+   "states": "Loading",
+   "perm": "Booking athlete",
+   "new": true,
+   "destinations": [
+    "CheckInDetails",
+    "Conversations",
+    "ExtendStay",
+    "Home",
+    "HouseRules",
+    "LeaseOverview",
+    "MaintDashboard",
+    "MyTrips",
+    "Profile",
+    "RelocationDashboard",
+    "Search",
+    "UpcomingPayments"
+   ],
+   "entry_points": [
+    "ExtendStay",
+    "ExtensionRejected",
+    "InvoiceDetail",
+    "LeaseOverview",
+    "MaintDashboard",
+    "MaintSubmitted",
+    "MyTrips",
+    "RelocCompleted"
+   ],
+   "broken": []
+  },
+  {
+   "name": "CompletedStay",
+   "title": "Completed stay",
+   "module": "booking",
+   "role": "Athlete",
+   "purpose": "Wrap-up of a finished stay: money, deposit, review.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Completed booking, totals",
+   "states": "",
+   "perm": "Booking athlete",
+   "new": true,
+   "destinations": [
+    "Invoices",
+    "Listing",
+    "MyTrips",
+    "Review"
+   ],
+   "entry_points": [
+    "MyTrips"
+   ],
+   "broken": []
+  },
+  {
+   "name": "CancelBooking",
+   "title": "Cancel booking",
+   "module": "booking",
+   "role": "Athlete",
+   "purpose": "Start a cancellation and route trades or releases to relocation.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Booking, policy reference",
+   "states": "Not cancellable (active stay) variant",
+   "perm": "Booking athlete",
+   "new": true,
+   "destinations": [
+    "CancelReason",
+    "RefundEstimate",
+    "RelocationDashboard",
+    "Trip"
+   ],
+   "entry_points": [
+    "CancelReason",
+    "RequestDetails"
+   ],
+   "broken": []
+  },
+  {
+   "name": "CancelReason",
+   "title": "Cancellation reason",
+   "module": "booking",
+   "role": "Athlete",
+   "purpose": "Capture why the stay is being cancelled.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Reason codes",
+   "states": "Validation",
+   "perm": "Booking athlete",
+   "new": true,
+   "destinations": [
+    "CancelBooking",
+    "RefundEstimate"
+   ],
+   "entry_points": [
+    "CancelBooking",
+    "RefundEstimate"
+   ],
+   "broken": []
+  },
+  {
+   "name": "RefundEstimate",
+   "title": "Refund estimate",
+   "module": "booking",
+   "role": "Athlete",
+   "purpose": "Show what money comes back before confirming.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Payments to date, policy outcome",
+   "states": "Confirmation required",
+   "perm": "Booking athlete",
+   "new": true,
+   "destinations": [
+    "CancelConfirmed",
+    "CancelReason",
+    "Trip"
+   ],
+   "entry_points": [
+    "CancelBooking",
+    "CancelReason"
+   ],
+   "broken": []
+  },
+  {
+   "name": "CancelConfirmed",
+   "title": "Cancellation confirmation",
+   "module": "booking",
+   "role": "Athlete",
+   "purpose": "Clear end state after cancelling.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Cancellation record",
+   "states": "Success",
+   "perm": "Booking athlete",
+   "new": true,
+   "destinations": [
+    "MyTrips",
+    "Search"
+   ],
+   "entry_points": [
+    "MyTrips",
+    "RefundEstimate"
+   ],
+   "broken": []
+  },
+  {
+   "name": "ChangeDates",
+   "title": "Change booking dates",
+   "module": "booking",
+   "role": "Athlete",
+   "purpose": "Request different dates on a confirmed booking.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Availability, current dates",
+   "states": "Unavailable dates, pending approval",
+   "perm": "Booking athlete",
+   "new": true,
+   "destinations": [
+    "ExtensionApproved",
+    "Trip"
+   ],
+   "entry_points": [
+    "DemoEvents"
+   ],
+   "broken": []
+  },
+  {
+   "name": "ExtendStay",
+   "title": "Extend stay",
+   "module": "booking",
+   "role": "Athlete",
+   "purpose": "Request a longer stay, also used for playoff runs; creates a lease extension request.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Availability after move-out, price for added nights",
+   "states": "Not available, pending, approved, declined",
+   "perm": "Booking athlete",
+   "new": true,
+   "destinations": [
+    "ActiveStay",
+    "ExtensionApproved"
+   ],
+   "entry_points": [
+    "ActiveStay",
+    "RelocUpcoming"
+   ],
+   "broken": []
+  },
+  {
+   "name": "DisputedBooking",
+   "title": "Disputed booking",
+   "module": "booking",
+   "role": "Athlete",
+   "purpose": "Follow a disputed booking to a decision.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Dispute record, evidence",
+   "states": "Open, decided",
+   "perm": "Parties to the booking",
+   "new": true,
+   "destinations": [
+    "DocumentUpload",
+    "MoveOut",
+    "MyTrips",
+    "SupportNew"
+   ],
+   "entry_points": [
+    "DemoEvents"
+   ],
+   "broken": []
+  },
+  {
+   "title": "Add a card",
+   "module": "finance",
+   "role": "Athlete",
+   "purpose": "Add a card through Stripe (simulated).",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Card (Stripe element)",
+   "states": "Declined",
+   "perm": "Athlete",
+   "name": "AddCard",
+   "new": false,
+   "v1_ref": "47",
+   "improved": [],
+   "destinations": [
+    "Checkout"
+   ],
+   "entry_points": [
+    "Checkout",
+    "PaymentFailed",
+    "PaymentMethods",
+    "Payments",
+    "RentReminder"
+   ],
+   "broken": []
+  },
+  {
+   "title": "Set up payouts",
+   "module": "finance",
+   "role": "Host",
+   "purpose": "Set up payouts with Stripe Connect.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Payout account (simulated)",
+   "states": "",
+   "perm": "Host",
+   "name": "ConnectPayouts",
+   "new": false,
+   "v1_ref": "60",
+   "improved": [],
+   "destinations": [
+    "HostHome",
+    "Payouts"
+   ],
+   "entry_points": [
+    "HostEarnings",
+    "PayoutFailure",
+    "Payouts"
+   ],
+   "broken": []
+  },
+  {
+   "title": "Deposit return",
+   "module": "finance",
+   "role": "Athlete",
+   "purpose": "Deposit returned after move-out.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Deposit",
+   "states": "",
+   "perm": "Booking athlete",
+   "name": "DepositReturn",
+   "new": false,
+   "v1_ref": "52",
+   "improved": [
+    "Removed unknown business-day count"
+   ],
+   "destinations": [
+    "Payments",
+    "Trip"
+   ],
+   "entry_points": [
+    "FinOverview"
+   ],
+   "broken": []
+  },
+  {
+   "title": "Payment didn't go through",
+   "module": "finance",
+   "role": "Athlete",
+   "purpose": "A payment didn't go through.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Failed charge",
+   "states": "",
+   "perm": "Booking athlete",
+   "name": "PaymentFailed",
+   "new": false,
+   "v1_ref": "51",
+   "improved": [],
+   "destinations": [
+    "AddCard",
+    "Support",
+    "Trip"
+   ],
+   "entry_points": [
+    "DemoEvents"
+   ],
+   "broken": []
+  },
+  {
+   "title": "Payment schedule",
+   "module": "finance",
+   "role": "Athlete",
+   "purpose": "Payment schedule for a stay.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Payment periods",
+   "states": "",
+   "perm": "Booking athlete",
+   "name": "Payments",
+   "new": false,
+   "v1_ref": "14",
+   "improved": [
+    "Pending pill for deposit timing; links to the new payment center",
+    "Payment center link"
+   ],
+   "destinations": [
+    "AddCard",
+    "FinOverview",
+    "Trip"
+   ],
+   "entry_points": [
+    "DepositReturn",
+    "FinOverview",
+    "Profile",
+    "RentReminder",
+    "Support",
+    "Trip"
+   ],
+   "broken": []
+  },
+  {
+   "title": "Payouts",
+   "module": "finance",
+   "role": "Host",
+   "purpose": "Payout list.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Payouts",
+   "states": "",
+   "perm": "Host",
+   "name": "Payouts",
+   "new": false,
+   "v1_ref": "21",
+   "improved": [
+    "Host tab bar matches V2 (Properties, Inbox, Earnings, Profile)"
+   ],
+   "destinations": [
+    "ConnectPayouts",
+    "Conversations",
+    "HostEarnings",
+    "HostHome",
+    "Portfolio",
+    "Profile"
+   ],
+   "entry_points": [
+    "ConnectPayouts",
+    "DamageClaim",
+    "HostEarnings"
+   ],
+   "broken": []
+  },
+  {
+   "title": "Rent reminder",
+   "module": "finance",
+   "role": "Athlete",
+   "purpose": "Upcoming rent reminder.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "",
+   "states": "",
+   "perm": "Booking athlete",
+   "name": "RentReminder",
+   "new": false,
+   "v1_ref": "50",
+   "improved": [],
+   "destinations": [
+    "AddCard",
+    "Payments"
+   ],
+   "entry_points": [
+    "UpcomingPayments"
+   ],
+   "broken": []
+  },
+  {
+   "name": "FinOverview",
+   "title": "Financial overview",
+   "module": "finance",
+   "role": "Athlete",
+   "purpose": "One place to see what has been paid, what is next and what is held.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Booking balances, next charge, deposit, autopay, recent transactions",
+   "states": "Loading skeleton, empty (no bookings), error with retry",
+   "perm": "Signed in athlete; own bookings only",
+   "new": true,
+   "destinations": [
+    "Autopay",
+    "Conversations",
+    "DepositReturn",
+    "Home",
+    "Invoices",
+    "MyTrips",
+    "PaymentMethods",
+    "Payments",
+    "Profile",
+    "RefundStatus",
+    "Search",
+    "TransactionDetail",
+    "Transactions",
+    "UpcomingPayments"
+   ],
+   "entry_points": [
+    "Autopay",
+    "ConfirmState",
+    "DemoHub",
+    "Invoices",
+    "PaymentConfirmation",
+    "PaymentMethods",
+    "Payments",
+    "RefundStatus",
+    "RetryState",
+    "Transactions",
+    "UpcomingPayments"
+   ],
+   "broken": []
+  },
+  {
+   "name": "Transactions",
+   "title": "Transaction history",
+   "module": "finance",
+   "role": "Athlete",
+   "purpose": "Every charge, hold, refund and scheduled payment, searchable and filterable.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Transactions with date, amount, status, method",
+   "states": "Empty search result, loading, error",
+   "perm": "Own transactions only",
+   "new": true,
+   "destinations": [
+    "Conversations",
+    "FinOverview",
+    "Home",
+    "MyTrips",
+    "Profile",
+    "Search",
+    "TransactionDetail"
+   ],
+   "entry_points": [
+    "FinOverview",
+    "TransactionDetail"
+   ],
+   "broken": []
+  },
+  {
+   "name": "TransactionDetail",
+   "title": "Transaction details",
+   "module": "finance",
+   "role": "Athlete",
+   "purpose": "Line-by-line breakdown of one charge with links to its receipt and booking.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Transaction lines, method, reference, booking id",
+   "states": "Loading, not found",
+   "perm": "Own transactions only",
+   "new": true,
+   "destinations": [
+    "BookingConfirmed",
+    "ReceiptDetail",
+    "SupportNew",
+    "Transactions"
+   ],
+   "entry_points": [
+    "FinOverview",
+    "ReceiptDetail",
+    "RefundRequest",
+    "Transactions"
+   ],
+   "broken": []
+  },
+  {
+   "name": "UpcomingPayments",
+   "title": "Upcoming payments",
+   "module": "finance",
+   "role": "Athlete",
+   "purpose": "What will be charged next and when, across all stays.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Scheduled charges by date",
+   "states": "Empty (nothing scheduled), loading",
+   "perm": "Own bookings",
+   "new": true,
+   "destinations": [
+    "Autopay",
+    "Conversations",
+    "FinOverview",
+    "Home",
+    "MyTrips",
+    "Profile",
+    "RentReminder",
+    "Search"
+   ],
+   "entry_points": [
+    "ActiveStay",
+    "FinOverview",
+    "NotificationCenter"
+   ],
+   "broken": []
+  },
+  {
+   "name": "PaymentMethods",
+   "title": "Payment methods",
+   "module": "finance",
+   "role": "Athlete",
+   "purpose": "Manage saved cards and wallets used for rent and deposits.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Tokenized payment methods (brand, last4, expiry, default)",
+   "states": "Empty (no methods), error",
+   "perm": "Own methods",
+   "new": true,
+   "destinations": [
+    "AddCard",
+    "Conversations",
+    "EditPaymentMethod",
+    "FinOverview",
+    "Home",
+    "MyTrips",
+    "Profile",
+    "Search"
+   ],
+   "entry_points": [
+    "EditPaymentMethod",
+    "FinOverview",
+    "PaymentRequired"
+   ],
+   "broken": []
+  },
+  {
+   "name": "EditPaymentMethod",
+   "title": "Edit or remove payment method",
+   "module": "finance",
+   "role": "Athlete",
+   "purpose": "Update expiry or billing ZIP, set default, or remove a card with a confirmation.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Payment method",
+   "states": "Confirmation required (remove), error",
+   "perm": "Own methods",
+   "new": true,
+   "destinations": [
+    "PaymentMethods"
+   ],
+   "entry_points": [
+    "PaymentMethods"
+   ],
+   "broken": []
+  },
+  {
+   "name": "Autopay",
+   "title": "Autopay settings",
+   "module": "finance",
+   "role": "Athlete",
+   "purpose": "Choose automatic or manual payment and see what happens if a charge fails.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Autopay flag, default method",
+   "states": "Saved success, error",
+   "perm": "Own account",
+   "new": true,
+   "destinations": [
+    "FinOverview"
+   ],
+   "entry_points": [
+    "ConfirmState",
+    "FinOverview",
+    "UpcomingPayments"
+   ],
+   "broken": []
+  },
+  {
+   "name": "Invoices",
+   "title": "Invoice history",
+   "module": "finance",
+   "role": "Athlete",
+   "purpose": "One invoice per payment period, matching the schedule.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Invoices (number, date, amount, status)",
+   "states": "Empty, loading",
+   "perm": "Own invoices",
+   "new": true,
+   "destinations": [
+    "Conversations",
+    "FinOverview",
+    "Home",
+    "InvoiceDetail",
+    "MyTrips",
+    "Profile",
+    "Search"
+   ],
+   "entry_points": [
+    "CompletedStay",
+    "FinOverview",
+    "InvoiceDetail"
+   ],
+   "broken": []
+  },
+  {
+   "name": "InvoiceDetail",
+   "title": "Invoice details",
+   "module": "finance",
+   "role": "Athlete",
+   "purpose": "Line items for one period with pay-now option.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Invoice lines and parties",
+   "states": "Paid, due, overdue variants",
+   "perm": "Own invoices",
+   "new": true,
+   "destinations": [
+    "ActiveStay",
+    "Invoices",
+    "PaymentConfirmation"
+   ],
+   "entry_points": [
+    "Invoices"
+   ],
+   "broken": []
+  },
+  {
+   "name": "ReceiptDetail",
+   "title": "Receipt details and share",
+   "module": "finance",
+   "role": "Athlete",
+   "purpose": "A printable receipt with download, email and share options.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Receipt",
+   "states": "Generating PDF, error",
+   "perm": "Own receipts",
+   "new": true,
+   "destinations": [
+    "TransactionDetail"
+   ],
+   "entry_points": [
+    "NotificationCenter",
+    "PaymentConfirmation",
+    "TransactionDetail"
+   ],
+   "broken": []
+  },
+  {
+   "name": "RefundRequest",
+   "title": "Refund request",
+   "module": "finance",
+   "role": "Athlete",
+   "purpose": "Ask for money back on a specific charge with a reason.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Refundable charges, reason, amount",
+   "states": "Submitted success, validation errors",
+   "perm": "Own charges",
+   "new": true,
+   "destinations": [
+    "RefundStatus",
+    "TransactionDetail"
+   ],
+   "entry_points": [
+    "DemoEvents"
+   ],
+   "broken": []
+  },
+  {
+   "name": "RefundStatus",
+   "title": "Refund status",
+   "module": "finance",
+   "role": "Athlete",
+   "purpose": "Track a refund from request to bank.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Refund record and timeline",
+   "states": "Pending, approved, rejected, completed",
+   "perm": "Own refunds",
+   "new": true,
+   "destinations": [
+    "Conversations",
+    "FinOverview",
+    "Home",
+    "MyTrips",
+    "Profile",
+    "Search",
+    "SupportNew"
+   ],
+   "entry_points": [
+    "FinOverview",
+    "RefundRequest"
+   ],
+   "broken": []
+  },
+  {
+   "name": "PaymentConfirmation",
+   "title": "Payment confirmation",
+   "module": "finance",
+   "role": "Athlete",
+   "purpose": "Clear success state after a manual payment.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Payment result",
+   "states": "Success, failure (goes to failed payment)",
+   "perm": "Own payment",
+   "new": true,
+   "destinations": [
+    "FinOverview",
+    "ReceiptDetail"
+   ],
+   "entry_points": [
+    "InvoiceDetail",
+    "PaymentRequired",
+    "StatesGallery"
+   ],
+   "broken": []
+  },
+  {
+   "name": "LeaseOverview",
+   "title": "Lease agreement overview",
+   "module": "lease",
+   "role": "Athlete",
+   "purpose": "Status of the stay agreement and who still needs to sign.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Agreement metadata, signers, status",
+   "states": "Draft, pending, signed, expired, rejected",
+   "perm": "Parties to the booking",
+   "new": true,
+   "destinations": [
+    "ActiveStay",
+    "DocumentCenter",
+    "LeaseReview"
+   ],
+   "entry_points": [
+    "ActiveStay",
+    "DocumentCenter",
+    "LeaseAmendment",
+    "LeaseReview",
+    "NotificationCenter"
+   ],
+   "broken": []
+  },
+  {
+   "name": "LeaseReview",
+   "title": "Lease review",
+   "module": "lease",
+   "role": "Athlete",
+   "purpose": "Readable summary of agreement sections before signing.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Agreement sections",
+   "states": "Loading document, error",
+   "perm": "Parties to the booking",
+   "new": true,
+   "destinations": [
+    "LeaseOverview",
+    "LeaseSign"
+   ],
+   "entry_points": [
+    "BookingAccepted",
+    "BookingConfirmed",
+    "LeaseOverview",
+    "LeaseSign"
+   ],
+   "broken": []
+  },
+  {
+   "name": "LeaseSign",
+   "title": "Electronic signature (simulated)",
+   "module": "lease",
+   "role": "Athlete",
+   "purpose": "Simulated electronic signature.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Signer identity, signature capture",
+   "states": "Unsigned, signed",
+   "perm": "Named signer only",
+   "new": true,
+   "destinations": [
+    "LeaseReview",
+    "LeaseSigned"
+   ],
+   "entry_points": [
+    "LeaseAmendment",
+    "LeaseReview"
+   ],
+   "broken": []
+  },
+  {
+   "name": "LeaseSigned",
+   "title": "Signature confirmation",
+   "module": "lease",
+   "role": "Athlete",
+   "purpose": "Confirmation that the agreement is fully signed.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Signature record",
+   "states": "Success",
+   "perm": "Signer",
+   "new": true,
+   "destinations": [
+    "DocumentDetail",
+    "Trip"
+   ],
+   "entry_points": [
+    "LeaseSign"
+   ],
+   "broken": []
+  },
+  {
+   "name": "LeasePending",
+   "title": "Pending signature",
+   "module": "lease",
+   "role": "Athlete",
+   "purpose": "Agreement waiting on the other party.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Agreement signers and status",
+   "states": "Pending, expired",
+   "perm": "Parties",
+   "new": true,
+   "destinations": [
+    "DocumentCenter"
+   ],
+   "entry_points": [
+    "DemoEvents"
+   ],
+   "broken": []
+  },
+  {
+   "name": "SignedAgreements",
+   "title": "Signed agreements",
+   "module": "lease",
+   "role": "Athlete",
+   "purpose": "Archive of everything the athlete has signed.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Signed documents",
+   "states": "Empty",
+   "perm": "Own documents",
+   "new": true,
+   "destinations": [
+    "Conversations",
+    "DocumentCenter",
+    "DocumentDetail",
+    "Home",
+    "LeaseAmendment",
+    "LegalDoc",
+    "MyTrips",
+    "Profile",
+    "Search"
+   ],
+   "entry_points": [
+    "DocumentCenter"
+   ],
+   "broken": []
+  },
+  {
+   "name": "LeaseAmendment",
+   "title": "Lease amendment",
+   "module": "lease",
+   "role": "Athlete",
+   "purpose": "A change to a signed agreement, shown as a clear before and after.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Amendment diff",
+   "states": "Draft, pending, signed, rejected",
+   "perm": "Parties",
+   "new": true,
+   "destinations": [
+    "ExtensionRejected",
+    "LeaseOverview",
+    "LeaseSign"
+   ],
+   "entry_points": [
+    "DocumentCenter",
+    "ExtensionApproved",
+    "SignedAgreements",
+    "UpcomingDepartures"
+   ],
+   "broken": []
+  },
+  {
+   "name": "ExtensionApproved",
+   "title": "Extension approval",
+   "module": "lease",
+   "role": "Athlete",
+   "purpose": "Host approved an extension; next step is signing.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Extension decision",
+   "states": "Approved",
+   "perm": "Booking athlete",
+   "new": true,
+   "destinations": [
+    "LeaseAmendment"
+   ],
+   "entry_points": [
+    "ChangeDates",
+    "ExtendStay"
+   ],
+   "broken": []
+  },
+  {
+   "name": "ExtensionRejected",
+   "title": "Extension rejection",
+   "module": "lease",
+   "role": "Athlete",
+   "purpose": "Host declined; offers alternatives.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Decision, alternatives",
+   "states": "Rejected",
+   "perm": "Booking athlete",
+   "new": true,
+   "destinations": [
+    "ActiveStay",
+    "Listing",
+    "Search"
+   ],
+   "entry_points": [
+    "LeaseAmendment"
+   ],
+   "broken": []
+  },
+  {
+   "name": "DocumentCenter",
+   "title": "Document center",
+   "module": "lease",
+   "role": "Athlete",
+   "purpose": "Every agreement and uploaded document with draft, pending, signed, expired and rejected states.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Documents with status",
+   "states": "Empty per tab",
+   "perm": "Own documents",
+   "new": true,
+   "destinations": [
+    "Conversations",
+    "DocExpiring",
+    "DocumentDetail",
+    "DocumentUpload",
+    "Home",
+    "LeaseAmendment",
+    "LeaseOverview",
+    "MyTrips",
+    "Profile",
+    "Search",
+    "SignedAgreements"
+   ],
+   "entry_points": [
+    "DemoHub",
+    "DocExpiring",
+    "DocumentDetail",
+    "DocumentUpload",
+    "LeaseOverview",
+    "LeasePending",
+    "SignedAgreements"
+   ],
+   "broken": []
+  },
+  {
+   "name": "DocumentDetail",
+   "title": "Document details",
+   "module": "lease",
+   "role": "Athlete",
+   "purpose": "Preview a document with status and retention.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Document file and metadata",
+   "states": "Loading preview, unavailable",
+   "perm": "Owner or signer",
+   "new": true,
+   "destinations": [
+    "DocumentCenter"
+   ],
+   "entry_points": [
+    "DocumentCenter",
+    "LeaseSigned",
+    "SignedAgreements"
+   ],
+   "broken": []
+  },
+  {
+   "name": "DocumentUpload",
+   "title": "Document upload",
+   "module": "lease",
+   "role": "Athlete",
+   "purpose": "Add insurance, ID or other documents with an expiry date.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "File, type, expiry",
+   "states": "Uploading, failed, too large",
+   "perm": "Own account",
+   "new": true,
+   "destinations": [
+    "DocumentCenter"
+   ],
+   "entry_points": [
+    "AccountRestricted",
+    "DisputedBooking",
+    "DocExpiring",
+    "DocumentCenter"
+   ],
+   "broken": []
+  },
+  {
+   "name": "DocExpiring",
+   "title": "Expiring document notice",
+   "module": "lease",
+   "role": "Athlete",
+   "purpose": "Prompt to replace a document before it lapses.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Document expiry",
+   "states": "Expiring, expired",
+   "perm": "Owner",
+   "new": true,
+   "destinations": [
+    "DocumentCenter",
+    "DocumentUpload"
+   ],
+   "entry_points": [
+    "DocumentCenter",
+    "IDDocuments"
+   ],
+   "broken": []
+  },
+  {
+   "title": "Check-in details unlocked",
+   "module": "stay",
+   "role": "Athlete",
+   "purpose": "Address and door code unlocked.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Check-in details",
+   "states": "Locked",
+   "perm": "Booking athlete",
+   "name": "CheckInDetails",
+   "new": false,
+   "v1_ref": "46",
+   "improved": [],
+   "destinations": [
+    "MoveIn",
+    "Trip"
+   ],
+   "entry_points": [
+    "ActiveStay",
+    "NotificationCenter",
+    "Offline",
+    "RelocMoveIn"
+   ],
+   "broken": []
+  },
+  {
+   "title": "Move-in checklist",
+   "module": "stay",
+   "role": "Athlete",
+   "purpose": "Move-in checklist with photos.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Photos",
+   "states": "",
+   "perm": "Booking athlete",
+   "name": "MoveIn",
+   "new": false,
+   "v1_ref": "16b",
+   "improved": [],
+   "destinations": [
+    "Support",
+    "Trip"
+   ],
+   "entry_points": [
+    "CheckInDetails",
+    "Trip"
+   ],
+   "broken": []
+  },
+  {
+   "title": "Move-out checklist",
+   "module": "stay",
+   "role": "Athlete",
+   "purpose": "Move-out checklist with photos.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Photos",
+   "states": "",
+   "perm": "Booking athlete",
+   "name": "MoveOut",
+   "new": false,
+   "v1_ref": "58",
+   "improved": [],
+   "destinations": [
+    "Trip"
+   ],
+   "entry_points": [
+    "DisputedBooking",
+    "RelocMoveOut"
+   ],
+   "broken": []
+  },
+  {
+   "title": "Review your stay",
+   "module": "stay",
+   "role": "Athlete",
+   "purpose": "Review the stay.",
+   "priority": "P2",
+   "scope": "Core",
+   "data": "Rating",
+   "states": "",
+   "perm": "Booking athlete",
+   "name": "Review",
+   "new": false,
+   "v1_ref": "16c",
+   "improved": [],
+   "destinations": [
+    "Trip"
+   ],
+   "entry_points": [
+    "CompletedStay",
+    "RelocCompleted",
+    "Trip"
+   ],
+   "broken": []
+  },
+  {
+   "title": "Trip",
+   "module": "stay",
+   "role": "Athlete",
+   "purpose": "Upcoming or active trip hub.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Booking",
+   "states": "",
+   "perm": "Booking athlete",
+   "name": "Trip",
+   "new": false,
+   "v1_ref": "13",
+   "improved": [
+    "Removed invented 24/7 claim",
+    "Tab bar now opens My trips and Inbox",
+    "Inbox link"
+   ],
+   "destinations": [
+    "Conversations",
+    "Home",
+    "MoveIn",
+    "MyTrips",
+    "Payments",
+    "Profile",
+    "Review",
+    "Search",
+    "Support"
+   ],
+   "entry_points": [
+    "BookingAccepted",
+    "BookingConfirmed",
+    "CancelBooking",
+    "ChangeDates",
+    "CheckInDetails",
+    "DepositReturn",
+    "EarlyExitConfirm",
+    "HouseRules",
+    "Inbox",
+    "LeaseSigned",
+    "MoveIn",
+    "MoveOut",
+    "MyTrips",
+    "PaymentFailed",
+    "Payments",
+    "RefundEstimate",
+    "RelocEmergency",
+    "RelocationDashboard",
+    "Requested",
+    "Review",
+    "StrikeNotice",
+    "Support"
+   ],
+   "broken": []
+  },
+  {
+   "title": "File a damage claim",
+   "module": "maint",
+   "role": "Host",
+   "purpose": "File a damage claim.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Claim",
+   "states": "",
+   "perm": "Host",
+   "name": "DamageClaim",
+   "new": false,
+   "v1_ref": "63",
+   "improved": [],
+   "destinations": [
+    "Payouts"
+   ],
+   "entry_points": [
+    "ProtectClaim"
+   ],
+   "broken": []
+  },
+  {
+   "title": "Report an urgent issue",
+   "module": "maint",
+   "role": "Athlete",
+   "purpose": "Report an urgent home issue.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Issue",
+   "states": "",
+   "perm": "Booking athlete",
+   "name": "UrgentIssue",
+   "new": false,
+   "v1_ref": "55",
+   "improved": [
+    "Removed invented response time guarantee"
+   ],
+   "destinations": [
+    "Inbox",
+    "Support"
+   ],
+   "entry_points": [
+    "MaintDashboard",
+    "MaintenanceMode",
+    "Support"
+   ],
+   "broken": []
+  },
+  {
+   "name": "MaintDashboard",
+   "title": "Maintenance dashboard",
+   "module": "maint",
+   "role": "Athlete",
+   "purpose": "All maintenance requests for the current stay, open and closed.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Maintenance requests",
+   "states": "Empty (no requests), loading",
+   "perm": "Booking athlete",
+   "new": true,
+   "destinations": [
+    "ActiveStay",
+    "Conversations",
+    "Home",
+    "MaintCategory",
+    "MaintDetail",
+    "MaintHistory",
+    "MyTrips",
+    "Profile",
+    "Search",
+    "UrgentIssue"
+   ],
+   "entry_points": [
+    "ActiveStay",
+    "MaintCategory",
+    "MaintDetail",
+    "MaintHistory",
+    "ResolutionConfirm"
+   ],
+   "broken": []
+  },
+  {
+   "name": "MaintCategory",
+   "title": "Create request: issue category",
+   "module": "maint",
+   "role": "Athlete",
+   "purpose": "Pick the kind of problem to route it correctly.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Category list",
+   "states": "",
+   "perm": "Booking athlete",
+   "new": true,
+   "destinations": [
+    "MaintDashboard",
+    "MaintDescribe"
+   ],
+   "entry_points": [
+    "MaintDashboard",
+    "MaintDescribe"
+   ],
+   "broken": []
+  },
+  {
+   "name": "MaintDescribe",
+   "title": "Create request: describe issue",
+   "module": "maint",
+   "role": "Athlete",
+   "purpose": "Title, description and location of the issue.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Request draft",
+   "states": "Validation",
+   "perm": "Booking athlete",
+   "new": true,
+   "destinations": [
+    "MaintCategory",
+    "MaintPhotos"
+   ],
+   "entry_points": [
+    "MaintCategory",
+    "MaintPhotos"
+   ],
+   "broken": []
+  },
+  {
+   "name": "MaintPhotos",
+   "title": "Create request: attach photos",
+   "module": "maint",
+   "role": "Athlete",
+   "purpose": "Attach photos to a request.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Photo uploads",
+   "states": "Uploading, failed",
+   "perm": "Booking athlete",
+   "new": true,
+   "destinations": [
+    "MaintDescribe",
+    "MaintUrgency"
+   ],
+   "entry_points": [
+    "MaintDescribe",
+    "MaintUrgency"
+   ],
+   "broken": []
+  },
+  {
+   "name": "MaintUrgency",
+   "title": "Create request: urgency",
+   "module": "maint",
+   "role": "Athlete",
+   "purpose": "Separate routine maintenance from urgent safety issues.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Urgency, entry permission",
+   "states": "Validation",
+   "perm": "Booking athlete",
+   "new": true,
+   "destinations": [
+    "MaintPhotos",
+    "MaintSubmitted"
+   ],
+   "entry_points": [
+    "MaintPhotos"
+   ],
+   "broken": []
+  },
+  {
+   "name": "MaintSubmitted",
+   "title": "Request submitted",
+   "module": "maint",
+   "role": "Athlete",
+   "purpose": "Confirms the request was sent and what happens next.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Request id",
+   "states": "Success",
+   "perm": "Booking athlete",
+   "new": true,
+   "destinations": [
+    "ActiveStay",
+    "MaintDetail"
+   ],
+   "entry_points": [
+    "MaintUrgency"
+   ],
+   "broken": []
+  },
+  {
+   "name": "MaintDetail",
+   "title": "Maintenance request details",
+   "module": "maint",
+   "role": "Athlete",
+   "purpose": "Everything about one request.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Request, provider, appointment",
+   "states": "Loading, closed",
+   "perm": "Booking athlete and host",
+   "new": true,
+   "destinations": [
+    "Conversations",
+    "Home",
+    "Inbox",
+    "MaintAppointment",
+    "MaintDashboard",
+    "MaintTimeline",
+    "MyTrips",
+    "Profile",
+    "Search"
+   ],
+   "entry_points": [
+    "MaintAppointment",
+    "MaintDashboard",
+    "MaintSubmitted",
+    "MaintTimeline",
+    "ReopenIssue"
+   ],
+   "broken": []
+  },
+  {
+   "name": "MaintTimeline",
+   "title": "Maintenance status timeline",
+   "module": "maint",
+   "role": "Athlete",
+   "purpose": "Step-by-step history and what's next.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Request events",
+   "states": "",
+   "perm": "Booking athlete and host",
+   "new": true,
+   "destinations": [
+    "MaintDetail"
+   ],
+   "entry_points": [
+    "MaintDetail"
+   ],
+   "broken": []
+  },
+  {
+   "name": "MaintAppointment",
+   "title": "Appointment scheduling",
+   "module": "maint",
+   "role": "Athlete",
+   "purpose": "Choose from offered appointment times.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Offered slots",
+   "states": "No slots, confirmed",
+   "perm": "Booking athlete",
+   "new": true,
+   "destinations": [
+    "Inbox",
+    "MaintDetail"
+   ],
+   "entry_points": [
+    "MaintDetail"
+   ],
+   "broken": []
+  },
+  {
+   "name": "HostMaintInbox",
+   "title": "Host maintenance inbox",
+   "module": "maint",
+   "role": "Host",
+   "purpose": "Host's queue of tenant requests by state, urgent first.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Requests across properties",
+   "states": "Empty",
+   "perm": "Property owner",
+   "new": true,
+   "destinations": [
+    "AssignProvider",
+    "Conversations",
+    "HostEarnings",
+    "HostHome",
+    "MarkResolved",
+    "Portfolio",
+    "Profile"
+   ],
+   "entry_points": [
+    "AssignProvider",
+    "DemoHub",
+    "MarkResolved"
+   ],
+   "broken": []
+  },
+  {
+   "name": "AssignProvider",
+   "title": "Assign maintenance provider",
+   "module": "maint",
+   "role": "Host",
+   "purpose": "Assign a provider and offer visit times.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Host providers, request",
+   "states": "",
+   "perm": "Property owner",
+   "new": true,
+   "destinations": [
+    "HostMaintInbox"
+   ],
+   "entry_points": [
+    "HostMaintInbox"
+   ],
+   "broken": []
+  },
+  {
+   "name": "MarkResolved",
+   "title": "Mark issue resolved",
+   "module": "maint",
+   "role": "Host",
+   "purpose": "Close a request with notes and after photos.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Resolution note, photos",
+   "states": "",
+   "perm": "Property owner",
+   "new": true,
+   "destinations": [
+    "HostMaintInbox"
+   ],
+   "entry_points": [
+    "HostMaintInbox"
+   ],
+   "broken": []
+  },
+  {
+   "name": "ResolutionConfirm",
+   "title": "Athlete resolution confirmation",
+   "module": "maint",
+   "role": "Athlete",
+   "purpose": "Tenant confirms the fix or reopens.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Resolution",
+   "states": "Confirmed, reopened",
+   "perm": "Booking athlete",
+   "new": true,
+   "destinations": [
+    "MaintDashboard",
+    "MaintHistory",
+    "ReopenIssue"
+   ],
+   "entry_points": [
+    "ReopenIssue"
+   ],
+   "broken": []
+  },
+  {
+   "name": "ReopenIssue",
+   "title": "Reopen unresolved issue",
+   "module": "maint",
+   "role": "Athlete",
+   "purpose": "Send a request back when the fix didn't work.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Reopen note, photos",
+   "states": "",
+   "perm": "Booking athlete",
+   "new": true,
+   "destinations": [
+    "MaintDetail",
+    "ResolutionConfirm"
+   ],
+   "entry_points": [
+    "ResolutionConfirm"
+   ],
+   "broken": []
+  },
+  {
+   "name": "MaintHistory",
+   "title": "Maintenance history",
+   "module": "maint",
+   "role": "Athlete",
+   "purpose": "Closed requests for the stay.",
+   "priority": "P2",
+   "scope": "Core",
+   "data": "Closed requests",
+   "states": "Empty",
+   "perm": "Booking athlete and host",
+   "new": true,
+   "destinations": [
+    "Conversations",
+    "Home",
+    "MaintDashboard",
+    "MyTrips",
+    "Profile",
+    "Search"
+   ],
+   "entry_points": [
+    "MaintDashboard",
+    "ResolutionConfirm"
+   ],
+   "broken": []
+  },
+  {
+   "title": "Traded or released",
+   "module": "reloc",
+   "role": "Athlete",
+   "purpose": "Traded or released: end the stay early.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "",
+   "states": "Terms pending",
+   "perm": "Booking athlete",
+   "name": "EarlyExit",
+   "new": false,
+   "v1_ref": "53",
+   "improved": [
+    "Pending pill for early exit terms"
+   ],
+   "destinations": [
+    "EarlyExitConfirm",
+    "Support"
+   ],
+   "entry_points": [
+    "Support",
+    "TeamTradeReloc"
+   ],
+   "broken": []
+  },
+  {
+   "title": "Early move-out confirmed",
+   "module": "reloc",
+   "role": "Athlete",
+   "purpose": "Early move-out confirmed.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "",
+   "states": "",
+   "perm": "Booking athlete",
+   "name": "EarlyExitConfirm",
+   "new": false,
+   "v1_ref": "54",
+   "improved": [],
+   "destinations": [
+    "Search",
+    "Trip"
+   ],
+   "entry_points": [
+    "EarlyExit"
+   ],
+   "broken": []
+  },
+  {
+   "name": "RelocationDashboard",
+   "title": "Relocation dashboard",
+   "module": "reloc",
+   "role": "Athlete",
+   "purpose": "One place to follow a trade or release move end to end.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Relocation case, both bookings",
+   "states": "No active relocation, pending approval, completed",
+   "perm": "Athlete; authorized team staff",
+   "new": true,
+   "destinations": [
+    "Conversations",
+    "Home",
+    "MyTrips",
+    "Profile",
+    "RelocMoveIn",
+    "RelocMoveOut",
+    "RelocRecommended",
+    "RelocServices",
+    "Search",
+    "Trip"
+   ],
+   "entry_points": [
+    "ActiveStay",
+    "CancelBooking",
+    "DemoHub",
+    "RelocMoveIn",
+    "RelocMoveOut",
+    "RelocServices",
+    "RelocationStatus"
+   ],
+   "broken": []
+  },
+  {
+   "name": "RelocUpcoming",
+   "title": "Upcoming relocation",
+   "module": "reloc",
+   "role": "Athlete",
+   "purpose": "Planned end-of-season move with a head start on the next home.",
+   "priority": "P2",
+   "scope": "Core",
+   "data": "Booking end date",
+   "states": "",
+   "perm": "Athlete",
+   "new": true,
+   "destinations": [
+    "ExtendStay",
+    "MyTrips",
+    "RelocCity"
+   ],
+   "entry_points": [
+    "DemoEvents"
+   ],
+   "broken": []
+  },
+  {
+   "name": "RelocEmergency",
+   "title": "Emergency relocation request",
+   "module": "reloc",
+   "role": "Athlete",
+   "purpose": "Entry for an urgent trade or release move.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "",
+   "states": "",
+   "perm": "Athlete with active booking",
+   "new": true,
+   "destinations": [
+    "RelocReason",
+    "SupportNew",
+    "Trip"
+   ],
+   "entry_points": [
+    "RelocReason"
+   ],
+   "broken": []
+  },
+  {
+   "name": "RelocReason",
+   "title": "Relocation reason",
+   "module": "reloc",
+   "role": "Athlete",
+   "purpose": "Capture why the athlete is moving.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Reason, new team",
+   "states": "",
+   "perm": "Athlete",
+   "new": true,
+   "destinations": [
+    "RelocCity",
+    "RelocEmergency"
+   ],
+   "entry_points": [
+    "RelocCity",
+    "RelocEmergency"
+   ],
+   "broken": []
+  },
+  {
+   "name": "RelocCity",
+   "title": "Destination city",
+   "module": "reloc",
+   "role": "Athlete",
+   "purpose": "Pick the new city or facility.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Cities with inventory",
+   "states": "No homes in city",
+   "perm": "Athlete",
+   "new": true,
+   "destinations": [
+    "RelocDate",
+    "RelocReason"
+   ],
+   "entry_points": [
+    "RelocDate",
+    "RelocReason",
+    "RelocUpcoming"
+   ],
+   "broken": []
+  },
+  {
+   "name": "RelocDate",
+   "title": "Move date",
+   "module": "reloc",
+   "role": "Athlete",
+   "purpose": "Choose move-out and move-in dates.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Dates",
+   "states": "",
+   "perm": "Athlete",
+   "new": true,
+   "destinations": [
+    "RelocCity",
+    "RelocRecommended"
+   ],
+   "entry_points": [
+    "RelocCity",
+    "RelocRecommended"
+   ],
+   "broken": []
+  },
+  {
+   "name": "RelocRecommended",
+   "title": "Recommended housing",
+   "module": "reloc",
+   "role": "Athlete",
+   "purpose": "Homes ready for the move date, nearest first.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Matching listings",
+   "states": "None available",
+   "perm": "Athlete",
+   "new": true,
+   "destinations": [
+    "CompareListings",
+    "Listing",
+    "RelocDate",
+    "RelocLeaseReview"
+   ],
+   "entry_points": [
+    "RelocDate",
+    "RelocLeaseReview",
+    "RelocationDashboard"
+   ],
+   "broken": []
+  },
+  {
+   "name": "RelocLeaseReview",
+   "title": "Current lease review",
+   "module": "reloc",
+   "role": "Athlete",
+   "purpose": "What happens to the current agreement, with unset terms marked.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Agreement, payments",
+   "states": "",
+   "perm": "Athlete",
+   "new": true,
+   "destinations": [
+    "RelocRecommended",
+    "RelocationApproval"
+   ],
+   "entry_points": [
+    "RelocRecommended",
+    "RelocationApproval"
+   ],
+   "broken": []
+  },
+  {
+   "name": "RelocationApproval",
+   "title": "Relocation approval",
+   "module": "reloc",
+   "role": "Athlete",
+   "purpose": "Final review before the team and hosts are asked.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Relocation request",
+   "states": "Sending, failed",
+   "perm": "Athlete",
+   "new": true,
+   "destinations": [
+    "RelocLeaseReview",
+    "RelocationStatus"
+   ],
+   "entry_points": [
+    "RelocLeaseReview"
+   ],
+   "broken": []
+  },
+  {
+   "name": "RelocationStatus",
+   "title": "Relocation status",
+   "module": "reloc",
+   "role": "Athlete",
+   "purpose": "Where the relocation request stands.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Case status",
+   "states": "Pending, approved, declined",
+   "perm": "Athlete; team staff",
+   "new": true,
+   "destinations": [
+    "RelocationDashboard",
+    "SupportNew"
+   ],
+   "entry_points": [
+    "RelocationApproval",
+    "TeamEmergencyReloc"
+   ],
+   "broken": []
+  },
+  {
+   "name": "RelocMoveOut",
+   "title": "Move-out coordination",
+   "module": "reloc",
+   "role": "Athlete",
+   "purpose": "Steps to leave the current home cleanly.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Move-out plan",
+   "states": "",
+   "perm": "Athlete; host",
+   "new": true,
+   "destinations": [
+    "MoveOut",
+    "RelocationDashboard"
+   ],
+   "entry_points": [
+    "RelocationDashboard"
+   ],
+   "broken": []
+  },
+  {
+   "name": "RelocMoveIn",
+   "title": "New move-in coordination",
+   "module": "reloc",
+   "role": "Athlete",
+   "purpose": "Arrival plan for the new home.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Check-in details",
+   "states": "Locked until confirmed",
+   "perm": "Athlete",
+   "new": true,
+   "destinations": [
+    "CheckInDetails",
+    "RelocationDashboard"
+   ],
+   "entry_points": [
+    "RelocationDashboard"
+   ],
+   "broken": []
+  },
+  {
+   "name": "RelocCompleted",
+   "title": "Relocation completed",
+   "module": "reloc",
+   "role": "Athlete",
+   "purpose": "Wrap-up after both moves finish.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Case summary",
+   "states": "",
+   "perm": "Athlete",
+   "new": true,
+   "destinations": [
+    "ActiveStay",
+    "Review"
+   ],
+   "entry_points": [
+    "DemoEvents"
+   ],
+   "broken": []
+  },
+  {
+   "name": "RelocServices",
+   "title": "Relocation services",
+   "module": "reloc",
+   "role": "Athlete",
+   "purpose": "Hub for possible future move services.",
+   "priority": "P3",
+   "scope": "Future",
+   "data": "",
+   "states": "",
+   "perm": "Athlete",
+   "new": true,
+   "destinations": [
+    "RelocConcierge",
+    "RelocFurnishing",
+    "RelocInternet",
+    "RelocLocal",
+    "RelocMoving",
+    "RelocUtilities",
+    "RelocationDashboard"
+   ],
+   "entry_points": [
+    "RelocConcierge",
+    "RelocFurnishing",
+    "RelocInternet",
+    "RelocLocal",
+    "RelocMoving",
+    "RelocUtilities",
+    "RelocationDashboard"
+   ],
+   "broken": []
+  },
+  {
+   "name": "RelocFurnishing",
+   "title": "Furnishing",
+   "module": "reloc",
+   "role": "Athlete",
+   "purpose": "Future service concept: rent furniture for unfurnished homes.",
+   "priority": "P3",
+   "scope": "Future",
+   "data": "",
+   "states": "",
+   "perm": "Athlete",
+   "new": true,
+   "destinations": [
+    "RelocServices"
+   ],
+   "entry_points": [
+    "RelocServices"
+   ],
+   "broken": []
+  },
+  {
+   "name": "RelocMoving",
+   "title": "Moving help",
+   "module": "reloc",
+   "role": "Athlete",
+   "purpose": "Future service concept: packers and movers between cities.",
+   "priority": "P3",
+   "scope": "Future",
+   "data": "",
+   "states": "",
+   "perm": "Athlete",
+   "new": true,
+   "destinations": [
+    "RelocServices"
+   ],
+   "entry_points": [
+    "RelocServices"
+   ],
+   "broken": []
+  },
+  {
+   "name": "RelocUtilities",
+   "title": "Utilities setup",
+   "module": "reloc",
+   "role": "Athlete",
+   "purpose": "Future service concept: power, water and trash in your name.",
+   "priority": "P3",
+   "scope": "Future",
+   "data": "",
+   "states": "",
+   "perm": "Athlete",
+   "new": true,
+   "destinations": [
+    "RelocServices"
+   ],
+   "entry_points": [
+    "RelocServices"
+   ],
+   "broken": []
+  },
+  {
+   "name": "RelocInternet",
+   "title": "Internet setup",
+   "module": "reloc",
+   "role": "Athlete",
+   "purpose": "Future service concept: fast internet before you arrive.",
+   "priority": "P3",
+   "scope": "Future",
+   "data": "",
+   "states": "",
+   "perm": "Athlete",
+   "new": true,
+   "destinations": [
+    "RelocServices"
+   ],
+   "entry_points": [
+    "RelocServices"
+   ],
+   "broken": []
+  },
+  {
+   "name": "RelocLocal",
+   "title": "Local services",
+   "module": "reloc",
+   "role": "Athlete",
+   "purpose": "Future service concept: cleaners, trainers, chefs nearby.",
+   "priority": "P3",
+   "scope": "Future",
+   "data": "",
+   "states": "",
+   "perm": "Athlete",
+   "new": true,
+   "destinations": [
+    "RelocServices"
+   ],
+   "entry_points": [
+    "RelocServices"
+   ],
+   "broken": []
+  },
+  {
+   "name": "RelocConcierge",
+   "title": "Relocation concierge",
+   "module": "reloc",
+   "role": "Athlete",
+   "purpose": "Future service concept: one person who handles the whole move.",
+   "priority": "P3",
+   "scope": "Future",
+   "data": "",
+   "states": "",
+   "perm": "Athlete",
+   "new": true,
+   "destinations": [
+    "RelocServices"
+   ],
+   "entry_points": [
+    "RelocServices"
+   ],
+   "broken": []
+  },
+  {
+   "title": "Decline with a reason",
+   "module": "host",
+   "role": "Host",
+   "purpose": "Decline a request with a reason.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "",
+   "states": "",
+   "perm": "Host",
+   "name": "DeclineReason",
+   "new": false,
+   "v1_ref": "62",
+   "improved": [],
+   "destinations": [
+    "HostHome",
+    "HostRequest"
+   ],
+   "entry_points": [
+    "HostRequest"
+   ],
+   "broken": []
+  },
+  {
+   "title": "Host agreements",
+   "module": "host",
+   "role": "Host",
+   "purpose": "Host agreements.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "",
+   "states": "",
+   "perm": "Host",
+   "name": "HostAgreements",
+   "new": false,
+   "v1_ref": "59",
+   "improved": [],
+   "destinations": [
+    "LegalDoc",
+    "SignUp"
+   ],
+   "entry_points": [
+    "DemoEvents"
+   ],
+   "broken": []
+  },
+  {
+   "title": "Host today",
+   "module": "host",
+   "role": "Host",
+   "purpose": "Host today: requests and listings.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Requests, listings",
+   "states": "",
+   "perm": "Host",
+   "name": "HostHome",
+   "new": false,
+   "v1_ref": "18",
+   "improved": [
+    "Host tab bar matches V2 (Properties, Inbox, Earnings, Profile)",
+    "Illustrated thumbnails replace empty photo boxes"
+   ],
+   "destinations": [
+    "Conversations",
+    "HostEarnings",
+    "HostRequest",
+    "ListingEditor",
+    "Portfolio",
+    "Profile"
+   ],
+   "entry_points": [
+    "ConnectPayouts",
+    "CurrentTenants",
+    "DeclineReason",
+    "DemoHub",
+    "EarningsHistory",
+    "HostEarnings",
+    "HostMaintInbox",
+    "HostPerformance",
+    "HostRequest",
+    "HostReservations",
+    "HostReviews",
+    "ListingApprovalStatus",
+    "ListingEditor",
+    "PayoutDetail",
+    "Payouts",
+    "Portfolio",
+    "Profile",
+    "PropertyDashboard",
+    "UpcomingDepartures"
+   ],
+   "broken": []
+  },
+  {
+   "title": "Booking request",
+   "module": "host",
+   "role": "Host",
+   "purpose": "Review a booking request.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Request",
+   "states": "",
+   "perm": "Host",
+   "name": "HostRequest",
+   "new": false,
+   "v1_ref": "19",
+   "improved": [
+    "Fictional team name instead of placeholder"
+   ],
+   "destinations": [
+    "DeclineReason",
+    "HostHome"
+   ],
+   "entry_points": [
+    "DeclineReason",
+    "HostHome",
+    "HostReservations"
+   ],
+   "broken": []
+  },
+  {
+   "title": "Listing editor",
+   "module": "host",
+   "role": "Host",
+   "purpose": "Create or edit a listing.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Listing",
+   "states": "",
+   "perm": "Host",
+   "name": "ListingEditor",
+   "new": false,
+   "v1_ref": "20",
+   "improved": [],
+   "destinations": [
+    "HostHome"
+   ],
+   "entry_points": [
+    "HostHome",
+    "ListingPreview",
+    "OwnershipProof",
+    "Portfolio"
+   ],
+   "broken": []
+  },
+  {
+   "name": "Portfolio",
+   "title": "Property portfolio",
+   "module": "host",
+   "role": "Host",
+   "purpose": "All of a host's properties with status at a glance.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Host properties and status",
+   "states": "Empty (first property CTA), loading",
+   "perm": "Property owner",
+   "new": true,
+   "destinations": [
+    "Conversations",
+    "HostEarnings",
+    "HostHome",
+    "HostPerformance",
+    "ListingApprovalStatus",
+    "ListingEditor",
+    "Profile",
+    "PropertyDashboard"
+   ],
+   "entry_points": [
+    "CurrentTenants",
+    "DemoHub",
+    "EarningsHistory",
+    "HostEarnings",
+    "HostHome",
+    "HostMaintInbox",
+    "HostPerformance",
+    "HostReservations",
+    "HostReviews",
+    "ListingApprovalStatus",
+    "ListingCorrection",
+    "PayoutDetail",
+    "Payouts",
+    "PropertyDashboard",
+    "UpcomingDepartures"
+   ],
+   "broken": []
+  },
+  {
+   "name": "HostPerformance",
+   "title": "Property performance overview",
+   "module": "host",
+   "role": "Host",
+   "purpose": "Earnings by month and key performance numbers across properties.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Payout schedule, occupancy, response time, ratings",
+   "states": "Empty (no bookings yet)",
+   "perm": "Property owner",
+   "new": true,
+   "destinations": [
+    "Conversations",
+    "HostEarnings",
+    "HostHome",
+    "HostReviews",
+    "Portfolio",
+    "Profile"
+   ],
+   "entry_points": [
+    "HostReviews",
+    "Portfolio"
+   ],
+   "broken": []
+  },
+  {
+   "name": "PropertyDashboard",
+   "title": "Individual property dashboard",
+   "module": "host",
+   "role": "Host",
+   "purpose": "Everything about one property: status, money, tenant, availability.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Property, bookings, payouts, availability",
+   "states": "Loading",
+   "perm": "Property owner",
+   "new": true,
+   "destinations": [
+    "AvailabilityCal",
+    "Conversations",
+    "CurrentTenants",
+    "HostEarnings",
+    "HostHome",
+    "ListingStatus",
+    "PayoutDetail",
+    "PhotoManager",
+    "Portfolio",
+    "PricingManagement",
+    "Profile",
+    "UpcomingDepartures"
+   ],
+   "entry_points": [
+    "AvailabilityCal",
+    "ListingStatus",
+    "PhotoManager",
+    "Portfolio",
+    "PricingManagement"
+   ],
+   "broken": []
+  },
+  {
+   "name": "ListingStatus",
+   "title": "Listing status management",
+   "module": "host",
+   "role": "Host",
+   "purpose": "Switch a listing between live, paused and unlisted with confirmation.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Listing status",
+   "states": "Confirmation required, error",
+   "perm": "Property owner",
+   "new": true,
+   "destinations": [
+    "PropertyDashboard"
+   ],
+   "entry_points": [
+    "PropertyDashboard"
+   ],
+   "broken": []
+  },
+  {
+   "name": "AvailabilityCal",
+   "title": "Property availability calendar",
+   "module": "host",
+   "role": "Host",
+   "purpose": "Month view of booked, blocked and open nights.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Availability by night",
+   "states": "Loading month",
+   "perm": "Property owner",
+   "new": true,
+   "destinations": [
+    "BlockDates",
+    "EditAvailability",
+    "PropertyDashboard"
+   ],
+   "entry_points": [
+    "BlockDates",
+    "EditAvailability",
+    "PropertyDashboard"
+   ],
+   "broken": []
+  },
+  {
+   "name": "BlockDates",
+   "title": "Block unavailable dates",
+   "module": "host",
+   "role": "Host",
+   "purpose": "Block specific nights for personal use or repairs.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Date range, reason",
+   "states": "Conflict with a booking (error)",
+   "perm": "Property owner",
+   "new": true,
+   "destinations": [
+    "AvailabilityCal"
+   ],
+   "entry_points": [
+    "AvailabilityCal"
+   ],
+   "broken": []
+  },
+  {
+   "name": "EditAvailability",
+   "title": "Edit availability",
+   "module": "host",
+   "role": "Host",
+   "purpose": "Set stay length, notice and availability window.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Availability rules",
+   "states": "Saved, validation",
+   "perm": "Property owner",
+   "new": true,
+   "destinations": [
+    "AvailabilityCal"
+   ],
+   "entry_points": [
+    "AvailabilityCal"
+   ],
+   "broken": []
+  },
+  {
+   "name": "HostReservations",
+   "title": "Upcoming reservations",
+   "module": "host",
+   "role": "Host",
+   "purpose": "Upcoming confirmed and requested stays.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Bookings for host's properties",
+   "states": "Empty",
+   "perm": "Property owner",
+   "new": true,
+   "destinations": [
+    "Conversations",
+    "HostBookingFinance",
+    "HostEarnings",
+    "HostHome",
+    "HostRequest",
+    "Portfolio",
+    "Profile"
+   ],
+   "entry_points": [
+    "HostBookingFinance"
+   ],
+   "broken": []
+  },
+  {
+   "name": "HostBookingFinance",
+   "title": "Booking financials (host)",
+   "module": "host",
+   "role": "Host",
+   "purpose": "Total booking value, first payment, host fees and expected payout for one booking.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Booking finance from central model",
+   "states": "Loading",
+   "perm": "Property owner",
+   "new": true,
+   "destinations": [
+    "HostReservations"
+   ],
+   "entry_points": [
+    "HostReservations"
+   ],
+   "broken": []
+  },
+  {
+   "name": "CurrentTenants",
+   "title": "Current tenants",
+   "module": "host",
+   "role": "Host",
+   "purpose": "Who is living in each property right now.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Active bookings",
+   "states": "Empty",
+   "perm": "Property owner",
+   "new": true,
+   "destinations": [
+    "Conversations",
+    "HostEarnings",
+    "HostHome",
+    "HostTenant",
+    "Portfolio",
+    "Profile"
+   ],
+   "entry_points": [
+    "HostTenant",
+    "PropertyDashboard"
+   ],
+   "broken": []
+  },
+  {
+   "name": "HostTenant",
+   "title": "Tenant details (host)",
+   "module": "host",
+   "role": "Host",
+   "purpose": "A confirmed tenant's verification and stay status.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Tenant profile (limited)",
+   "states": "",
+   "perm": "Host of an active booking",
+   "new": true,
+   "destinations": [
+    "Conversations",
+    "CurrentTenants",
+    "ReportUser"
+   ],
+   "entry_points": [
+    "CurrentTenants",
+    "UpcomingDepartures"
+   ],
+   "broken": []
+  },
+  {
+   "name": "UpcomingDepartures",
+   "title": "Upcoming departures",
+   "module": "host",
+   "role": "Host",
+   "purpose": "Who is leaving soon and what the host needs to do.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Upcoming move-outs",
+   "states": "Empty",
+   "perm": "Property owner",
+   "new": true,
+   "destinations": [
+    "Conversations",
+    "HostEarnings",
+    "HostHome",
+    "HostTenant",
+    "LeaseAmendment",
+    "Portfolio",
+    "Profile"
+   ],
+   "entry_points": [
+    "PropertyDashboard"
+   ],
+   "broken": []
+  },
+  {
+   "name": "PricingManagement",
+   "title": "Property pricing management",
+   "module": "host",
+   "role": "Host",
+   "purpose": "Set monthly price and see fees and take-home before saving.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Price, fee rates",
+   "states": "Validation, saved",
+   "perm": "Property owner",
+   "new": true,
+   "destinations": [
+    "PropertyDashboard"
+   ],
+   "entry_points": [
+    "PropertyDashboard"
+   ],
+   "broken": []
+  },
+  {
+   "name": "ListingPreview",
+   "title": "Listing preview",
+   "module": "host",
+   "role": "Host",
+   "purpose": "See the listing exactly as a player will.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Draft listing",
+   "states": "Missing required fields",
+   "perm": "Property owner",
+   "new": true,
+   "destinations": [
+    "ListingApprovalStatus",
+    "ListingEditor"
+   ],
+   "entry_points": [
+    "DemoEvents"
+   ],
+   "broken": []
+  },
+  {
+   "name": "ListingApprovalStatus",
+   "title": "Listing approval status",
+   "module": "host",
+   "role": "Host",
+   "purpose": "Where a submitted listing is in ProKribs review.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Listing review status",
+   "states": "Under review, approved, needs changes",
+   "perm": "Property owner",
+   "new": true,
+   "destinations": [
+    "Conversations",
+    "HostEarnings",
+    "HostHome",
+    "Portfolio",
+    "Profile"
+   ],
+   "entry_points": [
+    "ListingPreview",
+    "Portfolio"
+   ],
+   "broken": []
+  },
+  {
+   "name": "ListingCorrection",
+   "title": "Listing rejection and correction",
+   "module": "host",
+   "role": "Host",
+   "purpose": "Exactly what to fix after a listing is sent back.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Review notes per section",
+   "states": "Rejected, resubmitted",
+   "perm": "Property owner",
+   "new": true,
+   "destinations": [
+    "PhotoManager",
+    "Portfolio"
+   ],
+   "entry_points": [
+    "DemoEvents"
+   ],
+   "broken": []
+  },
+  {
+   "name": "PhotoManager",
+   "title": "Property photo management",
+   "module": "host",
+   "role": "Host",
+   "purpose": "Add, order and remove listing photos.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Photo set",
+   "states": "Uploading, below minimum",
+   "perm": "Property owner",
+   "new": true,
+   "destinations": [
+    "PropertyDashboard"
+   ],
+   "entry_points": [
+    "ListingCorrection",
+    "PropertyDashboard"
+   ],
+   "broken": []
+  },
+  {
+   "name": "HostEarnings",
+   "title": "Host earnings overview",
+   "module": "host",
+   "role": "Host",
+   "purpose": "Total, paid and scheduled earnings by year.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Payouts and fees",
+   "states": "Empty",
+   "perm": "Host",
+   "new": true,
+   "destinations": [
+    "ConnectPayouts",
+    "Conversations",
+    "EarningsHistory",
+    "HostHome",
+    "Payouts",
+    "Portfolio",
+    "Profile"
+   ],
+   "entry_points": [
+    "CurrentTenants",
+    "DemoHub",
+    "EarningsHistory",
+    "HostHome",
+    "HostMaintInbox",
+    "HostPerformance",
+    "HostReservations",
+    "HostReviews",
+    "ListingApprovalStatus",
+    "PayoutDetail",
+    "PayoutFailure",
+    "Payouts",
+    "Portfolio",
+    "PropertyDashboard",
+    "UpcomingDepartures"
+   ],
+   "broken": []
+  },
+  {
+   "name": "EarningsHistory",
+   "title": "Earnings transaction history",
+   "module": "host",
+   "role": "Host",
+   "purpose": "Every payout and fee line.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Payout ledger",
+   "states": "Empty, loading",
+   "perm": "Host",
+   "new": true,
+   "destinations": [
+    "Conversations",
+    "HostEarnings",
+    "HostHome",
+    "PayoutDetail",
+    "Portfolio",
+    "Profile"
+   ],
+   "entry_points": [
+    "HostEarnings",
+    "PayoutDetail"
+   ],
+   "broken": []
+  },
+  {
+   "name": "PayoutDetail",
+   "title": "Payout details",
+   "module": "host",
+   "role": "Host",
+   "purpose": "How a single payout was calculated.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Payout record",
+   "states": "",
+   "perm": "Host",
+   "new": true,
+   "destinations": [
+    "Conversations",
+    "EarningsHistory",
+    "HostEarnings",
+    "HostHome",
+    "Portfolio",
+    "Profile"
+   ],
+   "entry_points": [
+    "EarningsHistory",
+    "PropertyDashboard"
+   ],
+   "broken": []
+  },
+  {
+   "name": "PayoutFailure",
+   "title": "Payout failure",
+   "module": "host",
+   "role": "Host",
+   "purpose": "Payout failed, why, and how to fix it.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Payout failure reason",
+   "states": "Failed, retried",
+   "perm": "Host",
+   "new": true,
+   "destinations": [
+    "ConnectPayouts",
+    "HostEarnings",
+    "SupportNew"
+   ],
+   "entry_points": [
+    "DemoEvents"
+   ],
+   "broken": []
+  },
+  {
+   "name": "HostReviews",
+   "title": "Host review management",
+   "module": "host",
+   "role": "Host",
+   "purpose": "All reviews and which ones still need a reply.",
+   "priority": "P2",
+   "scope": "Core",
+   "data": "Reviews",
+   "states": "Empty",
+   "perm": "Host",
+   "new": true,
+   "destinations": [
+    "Conversations",
+    "HostEarnings",
+    "HostHome",
+    "HostPerformance",
+    "Portfolio",
+    "Profile",
+    "RespondReview"
+   ],
+   "entry_points": [
+    "HostPerformance",
+    "RespondReview"
+   ],
+   "broken": []
+  },
+  {
+   "name": "RespondReview",
+   "title": "Respond to a review",
+   "module": "host",
+   "role": "Host",
+   "purpose": "Write a public reply to a review.",
+   "priority": "P2",
+   "scope": "Core",
+   "data": "Review",
+   "states": "Posted",
+   "perm": "Host of the reviewed stay",
+   "new": true,
+   "destinations": [
+    "HostReviews"
+   ],
+   "entry_points": [
+    "HostReviews"
+   ],
+   "broken": []
+  },
+  {
+   "title": "Team housing",
+   "module": "team",
+   "role": "Team housing coordinator",
+   "purpose": "Roster housing status.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Roster status",
+   "states": "",
+   "perm": "Team housing coordinator",
+   "name": "TeamHousing",
+   "new": false,
+   "v1_ref": "22",
+   "improved": [
+    "Fictional team name instead of placeholder",
+    "Invite button opens the invite flow"
+   ],
+   "destinations": [
+    "TeamInviteAthlete"
+   ],
+   "entry_points": [
+    "TeamActivity",
+    "TeamAllocation",
+    "TeamArrivals",
+    "TeamAssignmentDetail",
+    "TeamAssignments",
+    "TeamAthlete",
+    "TeamAthleteHistory",
+    "TeamBudget",
+    "TeamDashboard",
+    "TeamDepartures",
+    "TeamExpenses",
+    "TeamInviteAthlete",
+    "TeamInvoices",
+    "TeamMoveIn",
+    "TeamPending",
+    "TeamPendingInvite",
+    "TeamRelocAlerts",
+    "TeamRemoveAthlete",
+    "TeamSearch",
+    "TeamSettings",
+    "TeamStaff"
+   ],
+   "broken": []
+  },
+  {
+   "title": "Team staff invite",
+   "module": "team",
+   "role": "Athlete",
+   "purpose": "Accept a team staff invite.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "",
+   "states": "",
+   "perm": "Invitee",
+   "name": "TeamInvite",
+   "new": false,
+   "v1_ref": "40",
+   "improved": [
+    "Fictional team name instead of placeholder"
+   ],
+   "destinations": [
+    "Main",
+    "SignUp"
+   ],
+   "entry_points": [
+    "DemoEvents"
+   ],
+   "broken": []
+  },
+  {
+   "name": "TeamDashboard",
+   "title": "Team dashboard",
+   "module": "team",
+   "role": "Team housing coordinator",
+   "purpose": "Season snapshot: who is housed, what needs approval, budget and alerts.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Roster housing counts, approvals, budget, alerts",
+   "states": "Loading, empty roster",
+   "perm": "Team coordinator; own team only",
+   "new": true,
+   "destinations": [
+    "TeamActivity",
+    "TeamApproval",
+    "TeamArrivals",
+    "TeamAssignmentDetail",
+    "TeamAssignments",
+    "TeamBudget",
+    "TeamHousing",
+    "TeamPending",
+    "TeamRelocAlerts",
+    "TeamSettings"
+   ],
+   "entry_points": [
+    "DemoHub",
+    "RejectedState",
+    "TeamActivity",
+    "TeamAllocation",
+    "TeamApproval",
+    "TeamArrivals",
+    "TeamAssignmentDetail",
+    "TeamAssignments",
+    "TeamAthlete",
+    "TeamAthleteHistory",
+    "TeamBudget",
+    "TeamDepartures",
+    "TeamExpenses",
+    "TeamInvoices",
+    "TeamMoveIn",
+    "TeamPending",
+    "TeamRelocAlerts",
+    "TeamSearch",
+    "TeamSettings",
+    "TeamStaff"
+   ],
+   "broken": []
+  },
+  {
+   "name": "TeamActivity",
+   "title": "Housing activity overview",
+   "module": "team",
+   "role": "Team housing coordinator",
+   "purpose": "Timeline of housing events across the roster.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Housing events",
+   "states": "Empty",
+   "perm": "Own team",
+   "new": true,
+   "destinations": [
+    "TeamApproval",
+    "TeamAssignments",
+    "TeamAthlete",
+    "TeamBudget",
+    "TeamDashboard",
+    "TeamHousing",
+    "TeamSettings"
+   ],
+   "entry_points": [
+    "TeamDashboard"
+   ],
+   "broken": []
+  },
+  {
+   "name": "TeamArrivals",
+   "title": "Upcoming arrivals",
+   "module": "team",
+   "role": "Team housing coordinator",
+   "purpose": "Athletes moving in soon and anything blocking them.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Upcoming move-ins",
+   "states": "Empty",
+   "perm": "Own team",
+   "new": true,
+   "destinations": [
+    "TeamApproval",
+    "TeamAssignmentDetail",
+    "TeamAssignments",
+    "TeamBudget",
+    "TeamDashboard",
+    "TeamHousing",
+    "TeamMoveIn",
+    "TeamSettings"
+   ],
+   "entry_points": [
+    "TeamDashboard",
+    "TeamMoveIn"
+   ],
+   "broken": []
+  },
+  {
+   "name": "TeamDepartures",
+   "title": "Upcoming departures",
+   "module": "team",
+   "role": "Team housing coordinator",
+   "purpose": "Athletes leaving soon and possible extensions.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Upcoming move-outs",
+   "states": "Empty",
+   "perm": "Own team",
+   "new": true,
+   "destinations": [
+    "TeamAssignments",
+    "TeamAthlete",
+    "TeamBudget",
+    "TeamDashboard",
+    "TeamHousing",
+    "TeamSettings"
+   ],
+   "entry_points": [
+    "DemoEvents"
+   ],
+   "broken": []
+  },
+  {
+   "name": "TeamAssignments",
+   "title": "Active housing assignments",
+   "module": "team",
+   "role": "Team housing coordinator",
+   "purpose": "Every athlete with a home and their dates.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Assignments",
+   "states": "Empty",
+   "perm": "Own team",
+   "new": true,
+   "destinations": [
+    "TeamAssign",
+    "TeamAssignmentDetail",
+    "TeamBudget",
+    "TeamDashboard",
+    "TeamHousing",
+    "TeamSearch",
+    "TeamSettings"
+   ],
+   "entry_points": [
+    "DemoHub",
+    "TeamActivity",
+    "TeamAllocation",
+    "TeamArrivals",
+    "TeamAssignmentDetail",
+    "TeamAthlete",
+    "TeamAthleteHistory",
+    "TeamBudget",
+    "TeamDashboard",
+    "TeamDepartures",
+    "TeamExpenses",
+    "TeamInvoices",
+    "TeamMoveIn",
+    "TeamPending",
+    "TeamReassign",
+    "TeamRelocAlerts",
+    "TeamSearch",
+    "TeamSettings",
+    "TeamStaff"
+   ],
+   "broken": []
+  },
+  {
+   "name": "TeamPending",
+   "title": "Pending approvals",
+   "module": "team",
+   "role": "Team housing coordinator",
+   "purpose": "Everything waiting on the team.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Approval requests",
+   "states": "Empty (all clear)",
+   "perm": "Coordinator with approve permission",
+   "new": true,
+   "destinations": [
+    "TeamApproval",
+    "TeamAssignments",
+    "TeamBudget",
+    "TeamDashboard",
+    "TeamHousing",
+    "TeamPaymentApproval",
+    "TeamSettings"
+   ],
+   "entry_points": [
+    "TeamApproval",
+    "TeamDashboard",
+    "TeamPaymentApproval"
+   ],
+   "broken": []
+  },
+  {
+   "name": "TeamRelocAlerts",
+   "title": "Relocation alerts",
+   "module": "team",
+   "role": "Team housing coordinator",
+   "purpose": "Trades, releases and emergencies that need housing action.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Relocation events",
+   "states": "Empty",
+   "perm": "Own team",
+   "new": true,
+   "destinations": [
+    "TeamAssignments",
+    "TeamBudget",
+    "TeamDashboard",
+    "TeamHousing",
+    "TeamSettings",
+    "TeamTradeReloc"
+   ],
+   "entry_points": [
+    "TeamDashboard",
+    "TeamEmergencyReloc",
+    "TeamTradeReloc"
+   ],
+   "broken": []
+  },
+  {
+   "name": "TeamAthlete",
+   "title": "Athlete profile and housing status",
+   "module": "team",
+   "role": "Team housing coordinator",
+   "purpose": "One athlete's profile, verification and current housing.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Athlete (limited fields), assignment",
+   "states": "",
+   "perm": "Own team; no payments or messages",
+   "new": true,
+   "destinations": [
+    "TeamAssignmentDetail",
+    "TeamAssignments",
+    "TeamAthleteHistory",
+    "TeamBudget",
+    "TeamDashboard",
+    "TeamHousing",
+    "TeamRemoveAthlete",
+    "TeamSettings"
+   ],
+   "entry_points": [
+    "TeamActivity",
+    "TeamAthleteHistory",
+    "TeamDepartures",
+    "TeamRemoveAthlete"
+   ],
+   "broken": []
+  },
+  {
+   "name": "TeamInviteAthlete",
+   "title": "Add or invite athlete",
+   "module": "team",
+   "role": "Team housing coordinator",
+   "purpose": "Add an athlete to the team's managed roster.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Invite fields",
+   "states": "Validation, duplicate",
+   "perm": "Coordinator with invite permission",
+   "new": true,
+   "destinations": [
+    "TeamAllocation",
+    "TeamHousing",
+    "TeamPendingInvite"
+   ],
+   "entry_points": [
+    "TeamHousing"
+   ],
+   "broken": []
+  },
+  {
+   "name": "TeamPendingInvite",
+   "title": "Pending athlete invitation",
+   "module": "team",
+   "role": "Team housing coordinator",
+   "purpose": "Track an invite until the athlete is verified.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Invite status",
+   "states": "Expired",
+   "perm": "Own team",
+   "new": true,
+   "destinations": [
+    "TeamHousing"
+   ],
+   "entry_points": [
+    "TeamInviteAthlete"
+   ],
+   "broken": []
+  },
+  {
+   "name": "TeamRemoveAthlete",
+   "title": "Remove athlete from roster",
+   "module": "team",
+   "role": "Team housing coordinator",
+   "purpose": "Remove an athlete with a confirmation; bookings stay with the athlete.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Roster membership",
+   "states": "Confirmation required",
+   "perm": "Coordinator with roster permission",
+   "new": true,
+   "destinations": [
+    "TeamAthlete",
+    "TeamHousing"
+   ],
+   "entry_points": [
+    "TeamAthlete"
+   ],
+   "broken": []
+  },
+  {
+   "name": "TeamAthleteHistory",
+   "title": "Athlete housing history",
+   "module": "team",
+   "role": "Team housing coordinator",
+   "purpose": "Past and current stays for one athlete.",
+   "priority": "P2",
+   "scope": "Core",
+   "data": "Past assignments",
+   "states": "Empty",
+   "perm": "Own team",
+   "new": true,
+   "destinations": [
+    "TeamAssignments",
+    "TeamAthlete",
+    "TeamBudget",
+    "TeamDashboard",
+    "TeamHousing",
+    "TeamSettings"
+   ],
+   "entry_points": [
+    "TeamAthlete"
+   ],
+   "broken": []
+  },
+  {
+   "name": "TeamSearch",
+   "title": "Search properties for athletes",
+   "module": "team",
+   "role": "Team housing coordinator",
+   "purpose": "Search homes with an athlete's needs in mind.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Listings, athlete needs",
+   "states": "No results",
+   "perm": "Coordinator",
+   "new": true,
+   "destinations": [
+    "TeamAssignments",
+    "TeamBudget",
+    "TeamDashboard",
+    "TeamHousing",
+    "TeamRecommend",
+    "TeamSettings"
+   ],
+   "entry_points": [
+    "RejectedState",
+    "TeamAssignments",
+    "TeamRecommend"
+   ],
+   "broken": []
+  },
+  {
+   "name": "TeamRecommend",
+   "title": "Recommend property to athlete",
+   "module": "team",
+   "role": "Team housing coordinator",
+   "purpose": "Recommend, assign or book a home for an athlete.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Listing, athlete",
+   "states": "",
+   "perm": "Coordinator with housing permission",
+   "new": true,
+   "destinations": [
+    "TeamAssign",
+    "TeamSearch"
+   ],
+   "entry_points": [
+    "TeamAssign",
+    "TeamSearch"
+   ],
+   "broken": []
+  },
+  {
+   "name": "TeamAssign",
+   "title": "Assign property to athlete",
+   "module": "team",
+   "role": "Team housing coordinator",
+   "purpose": "Propose an assignment that needs athlete and team approval.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Assignment draft",
+   "states": "",
+   "perm": "Coordinator",
+   "new": true,
+   "destinations": [
+    "TeamBookOnBehalf",
+    "TeamRecommend"
+   ],
+   "entry_points": [
+    "TeamAssignments",
+    "TeamBookOnBehalf",
+    "TeamReassign",
+    "TeamRecommend"
+   ],
+   "broken": []
+  },
+  {
+   "name": "TeamBookOnBehalf",
+   "title": "Request booking on behalf of athlete",
+   "module": "team",
+   "role": "Team housing coordinator",
+   "purpose": "Send a booking request for an athlete with dual approval.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Booking request",
+   "states": "Pending approvals",
+   "perm": "Coordinator with booking permission",
+   "new": true,
+   "destinations": [
+    "TeamApproval",
+    "TeamAssign"
+   ],
+   "entry_points": [
+    "TeamAssign"
+   ],
+   "broken": []
+  },
+  {
+   "name": "TeamAthleteApproval",
+   "title": "Athlete approval (athlete view)",
+   "module": "team",
+   "role": "Athlete",
+   "purpose": "The athlete approves a home the team picked.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Assignment",
+   "states": "Approved, declined",
+   "perm": "The assigned athlete",
+   "new": true,
+   "destinations": [
+    "BookingConfirmed",
+    "Home",
+    "Search"
+   ],
+   "entry_points": [
+    "DemoEvents"
+   ],
+   "broken": []
+  },
+  {
+   "name": "TeamApproval",
+   "title": "Team approval",
+   "module": "team",
+   "role": "Team housing coordinator",
+   "purpose": "Team approver signs off on budget before the host gets the request.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Assignment, budget",
+   "states": "Confirmation required",
+   "perm": "Team approver role",
+   "new": true,
+   "destinations": [
+    "TeamDashboard",
+    "TeamPending"
+   ],
+   "entry_points": [
+    "TeamActivity",
+    "TeamArrivals",
+    "TeamBookOnBehalf",
+    "TeamDashboard",
+    "TeamPending"
+   ],
+   "broken": []
+  },
+  {
+   "name": "TeamAssignmentDetail",
+   "title": "Housing assignment details",
+   "module": "team",
+   "role": "Team housing coordinator",
+   "purpose": "One assignment with the same numbers the athlete and host see.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Booking finance (central model)",
+   "states": "",
+   "perm": "Own team; team-paid bookings show amounts",
+   "new": true,
+   "destinations": [
+    "TeamAssignments",
+    "TeamBudget",
+    "TeamDashboard",
+    "TeamHousing",
+    "TeamSettings"
+   ],
+   "entry_points": [
+    "TeamArrivals",
+    "TeamAssignments",
+    "TeamAthlete",
+    "TeamDashboard"
+   ],
+   "broken": []
+  },
+  {
+   "name": "TeamMoveIn",
+   "title": "Upcoming move-in",
+   "module": "team",
+   "role": "Team housing coordinator",
+   "purpose": "What's left before an athlete moves in.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Move-in readiness",
+   "states": "",
+   "perm": "Own team",
+   "new": true,
+   "destinations": [
+    "TeamArrivals",
+    "TeamAssignments",
+    "TeamBudget",
+    "TeamDashboard",
+    "TeamHousing",
+    "TeamSettings"
+   ],
+   "entry_points": [
+    "TeamArrivals"
+   ],
+   "broken": []
+  },
+  {
+   "name": "TeamReassign",
+   "title": "Housing reassignment",
+   "module": "team",
+   "role": "Team housing coordinator",
+   "purpose": "Move an athlete to a different home.",
+   "priority": "P2",
+   "scope": "Core",
+   "data": "Current and candidate homes",
+   "states": "",
+   "perm": "Coordinator",
+   "new": true,
+   "destinations": [
+    "TeamAssign",
+    "TeamAssignments"
+   ],
+   "entry_points": [
+    "DemoEvents"
+   ],
+   "broken": []
+  },
+  {
+   "name": "TeamEmergencyReloc",
+   "title": "Emergency relocation (team)",
+   "module": "team",
+   "role": "Team housing coordinator",
+   "purpose": "Start an urgent move for an athlete.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Athlete, reason, deadline",
+   "states": "",
+   "perm": "Coordinator",
+   "new": true,
+   "destinations": [
+    "RelocationStatus",
+    "TeamRelocAlerts"
+   ],
+   "entry_points": [
+    "DemoEvents"
+   ],
+   "broken": []
+  },
+  {
+   "name": "TeamTradeReloc",
+   "title": "Trade or release relocation (team)",
+   "module": "team",
+   "role": "Team housing coordinator",
+   "purpose": "Close out housing for a traded or released athlete.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Relocation, booking",
+   "states": "",
+   "perm": "Coordinator",
+   "new": true,
+   "destinations": [
+    "EarlyExit",
+    "TeamRelocAlerts"
+   ],
+   "entry_points": [
+    "TeamRelocAlerts"
+   ],
+   "broken": []
+  },
+  {
+   "name": "TeamBudget",
+   "title": "Team housing budget",
+   "module": "team",
+   "role": "Team housing coordinator",
+   "purpose": "Season budget, committed spend and where to drill in.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Budget, commitments",
+   "states": "",
+   "perm": "Coordinator with finance permission",
+   "new": true,
+   "destinations": [
+    "TeamAllocation",
+    "TeamAssignments",
+    "TeamBilling",
+    "TeamDashboard",
+    "TeamExpenses",
+    "TeamHousing",
+    "TeamReports",
+    "TeamSettings"
+   ],
+   "entry_points": [
+    "DemoHub",
+    "TeamActivity",
+    "TeamAllocation",
+    "TeamArrivals",
+    "TeamAssignmentDetail",
+    "TeamAssignments",
+    "TeamAthlete",
+    "TeamAthleteHistory",
+    "TeamBilling",
+    "TeamDashboard",
+    "TeamDepartures",
+    "TeamExpenses",
+    "TeamInvoices",
+    "TeamMoveIn",
+    "TeamPaymentApproval",
+    "TeamPending",
+    "TeamRelocAlerts",
+    "TeamReports",
+    "TeamSearch",
+    "TeamSettings",
+    "TeamStaff"
+   ],
+   "broken": []
+  },
+  {
+   "name": "TeamAllocation",
+   "title": "Budget allocation per athlete",
+   "module": "team",
+   "role": "Team housing coordinator",
+   "purpose": "How much each athlete may spend and is spending.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Allocations",
+   "states": "",
+   "perm": "Finance permission",
+   "new": true,
+   "destinations": [
+    "TeamAssignments",
+    "TeamBudget",
+    "TeamDashboard",
+    "TeamHousing",
+    "TeamSettings"
+   ],
+   "entry_points": [
+    "TeamBudget",
+    "TeamInviteAthlete"
+   ],
+   "broken": []
+  },
+  {
+   "name": "TeamExpenses",
+   "title": "Monthly housing expenses",
+   "module": "team",
+   "role": "Team housing coordinator",
+   "purpose": "Team-paid housing cost by month.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Team charges by month",
+   "states": "",
+   "perm": "Finance permission",
+   "new": true,
+   "destinations": [
+    "TeamAssignments",
+    "TeamBudget",
+    "TeamDashboard",
+    "TeamExpenseDetail",
+    "TeamHousing",
+    "TeamSettings"
+   ],
+   "entry_points": [
+    "TeamBudget",
+    "TeamExpenseDetail"
+   ],
+   "broken": []
+  },
+  {
+   "name": "TeamBilling",
+   "title": "Consolidated billing",
+   "module": "team",
+   "role": "Team housing coordinator",
+   "purpose": "One bill for all team-paid housing in a month.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Team charges",
+   "states": "Paid, overdue",
+   "perm": "Finance permission",
+   "new": true,
+   "destinations": [
+    "TeamBudget",
+    "TeamInvoices",
+    "TeamPaymentApproval"
+   ],
+   "entry_points": [
+    "TeamBudget",
+    "TeamInvoices",
+    "TeamSettings"
+   ],
+   "broken": []
+  },
+  {
+   "name": "TeamInvoices",
+   "title": "Team invoice history",
+   "module": "team",
+   "role": "Team housing coordinator",
+   "purpose": "Past consolidated bills.",
+   "priority": "P2",
+   "scope": "Core",
+   "data": "Team invoices",
+   "states": "Empty",
+   "perm": "Finance permission",
+   "new": true,
+   "destinations": [
+    "TeamAssignments",
+    "TeamBilling",
+    "TeamBudget",
+    "TeamDashboard",
+    "TeamExpenseDetail",
+    "TeamHousing",
+    "TeamSettings"
+   ],
+   "entry_points": [
+    "TeamBilling"
+   ],
+   "broken": []
+  },
+  {
+   "name": "TeamExpenseDetail",
+   "title": "Expense details",
+   "module": "team",
+   "role": "Team housing coordinator",
+   "purpose": "Breakdown of one team-paid booking.",
+   "priority": "P2",
+   "scope": "Core",
+   "data": "Booking finance",
+   "states": "",
+   "perm": "Finance permission",
+   "new": true,
+   "destinations": [
+    "TeamExpenses"
+   ],
+   "entry_points": [
+    "TeamExpenses",
+    "TeamInvoices"
+   ],
+   "broken": []
+  },
+  {
+   "name": "TeamPaymentApproval",
+   "title": "Payment approval",
+   "module": "team",
+   "role": "Team housing coordinator",
+   "purpose": "Finance approves a consolidated bill.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Bill",
+   "states": "Confirmation required",
+   "perm": "Team approver with finance permission",
+   "new": true,
+   "destinations": [
+    "TeamBudget",
+    "TeamPending"
+   ],
+   "entry_points": [
+    "TeamBilling",
+    "TeamPending"
+   ],
+   "broken": []
+  },
+  {
+   "name": "TeamReports",
+   "title": "Expense reports",
+   "module": "team",
+   "role": "Team housing coordinator",
+   "purpose": "Spending reports for team finance.",
+   "priority": "P2",
+   "scope": "Core",
+   "data": "Aggregated charges",
+   "states": "",
+   "perm": "Finance permission",
+   "new": true,
+   "destinations": [
+    "TeamBudget",
+    "TeamReportExport"
+   ],
+   "entry_points": [
+    "TeamBudget",
+    "TeamReportExport"
+   ],
+   "broken": []
+  },
+  {
+   "name": "TeamReportExport",
+   "title": "Report export",
+   "module": "team",
+   "role": "Team housing coordinator",
+   "purpose": "Download a report in a chosen format.",
+   "priority": "P2",
+   "scope": "Core",
+   "data": "Report parameters",
+   "states": "Generating, ready, failed",
+   "perm": "Finance permission",
+   "new": true,
+   "destinations": [
+    "TeamReports"
+   ],
+   "entry_points": [
+    "TeamReports"
+   ],
+   "broken": []
+  },
+  {
+   "name": "TeamStaff",
+   "title": "Team staff directory",
+   "module": "team",
+   "role": "Team housing coordinator",
+   "purpose": "Who on the team can use the portal.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Staff members and roles",
+   "states": "",
+   "perm": "Team owner",
+   "new": true,
+   "destinations": [
+    "TeamAssignments",
+    "TeamBudget",
+    "TeamDashboard",
+    "TeamHousing",
+    "TeamInviteStaff",
+    "TeamPermissions",
+    "TeamSettings"
+   ],
+   "entry_points": [
+    "TeamInviteStaff",
+    "TeamPermissions",
+    "TeamSettings"
+   ],
+   "broken": []
+  },
+  {
+   "name": "TeamInviteStaff",
+   "title": "Invite team staff",
+   "module": "team",
+   "role": "Team housing coordinator",
+   "purpose": "Invite a staff member with a role.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Invite fields",
+   "states": "Validation",
+   "perm": "Team owner",
+   "new": true,
+   "destinations": [
+    "TeamStaff"
+   ],
+   "entry_points": [
+    "TeamStaff"
+   ],
+   "broken": []
+  },
+  {
+   "name": "TeamRoles",
+   "title": "Staff roles",
+   "module": "team",
+   "role": "Team housing coordinator",
+   "purpose": "What each team role can do.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Role definitions",
+   "states": "",
+   "perm": "Team owner",
+   "new": true,
+   "destinations": [
+    "TeamPermissions",
+    "TeamSettings"
+   ],
+   "entry_points": [
+    "TeamSettings"
+   ],
+   "broken": []
+  },
+  {
+   "name": "TeamPermissions",
+   "title": "Staff permissions",
+   "module": "team",
+   "role": "Team housing coordinator",
+   "purpose": "Fine-tune what one staff member can do.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Permissions",
+   "states": "Saved",
+   "perm": "Team owner",
+   "new": true,
+   "destinations": [
+    "TeamStaff"
+   ],
+   "entry_points": [
+    "TeamRoles",
+    "TeamStaff"
+   ],
+   "broken": []
+  },
+  {
+   "name": "TeamSettings",
+   "title": "Team settings",
+   "module": "team",
+   "role": "Team housing coordinator",
+   "purpose": "Team profile, season and portal settings.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Team settings",
+   "states": "",
+   "perm": "Team owner",
+   "new": true,
+   "destinations": [
+    "TeamActivityLog",
+    "TeamAssignments",
+    "TeamBilling",
+    "TeamBudget",
+    "TeamDashboard",
+    "TeamHousing",
+    "TeamRoles",
+    "TeamStaff"
+   ],
+   "entry_points": [
+    "TeamActivity",
+    "TeamActivityLog",
+    "TeamAllocation",
+    "TeamArrivals",
+    "TeamAssignmentDetail",
+    "TeamAssignments",
+    "TeamAthlete",
+    "TeamAthleteHistory",
+    "TeamBudget",
+    "TeamDashboard",
+    "TeamDepartures",
+    "TeamExpenses",
+    "TeamInvoices",
+    "TeamMoveIn",
+    "TeamPending",
+    "TeamRelocAlerts",
+    "TeamRoles",
+    "TeamSearch",
+    "TeamStaff"
+   ],
+   "broken": []
+  },
+  {
+   "name": "TeamActivityLog",
+   "title": "Team activity history",
+   "module": "team",
+   "role": "Team housing coordinator",
+   "purpose": "Who on staff did what, and when.",
+   "priority": "P2",
+   "scope": "Core",
+   "data": "Team audit events",
+   "states": "",
+   "perm": "Team owner",
+   "new": true,
+   "destinations": [
+    "TeamSettings"
+   ],
+   "entry_points": [
+    "TeamSettings"
+   ],
+   "broken": []
+  },
+  {
+   "title": "Admin activity log",
+   "module": "admin",
+   "role": "Administrator",
+   "purpose": "Activity log.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Audit events",
+   "states": "",
+   "perm": "Admin",
+   "name": "AdminAudit",
+   "new": false,
+   "v1_ref": "65",
+   "improved": [],
+   "destinations": [
+    "AdminDashboard"
+   ],
+   "entry_points": [
+    "AdminDashboard",
+    "AdminMore"
+   ],
+   "broken": []
+  },
+  {
+   "title": "Admin: review damage claim",
+   "module": "admin",
+   "role": "Administrator",
+   "purpose": "Review a damage claim.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Claim",
+   "states": "",
+   "perm": "Admin",
+   "name": "AdminClaim",
+   "new": false,
+   "v1_ref": "67",
+   "improved": [],
+   "destinations": [
+    "AdminDashboard"
+   ],
+   "entry_points": [
+    "AdminClaims",
+    "AdminDashboard"
+   ],
+   "broken": []
+  },
+  {
+   "title": "Admin dashboard",
+   "module": "admin",
+   "role": "Administrator",
+   "purpose": "Admin overview.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Counts",
+   "states": "",
+   "perm": "Admin",
+   "name": "AdminDashboard",
+   "new": false,
+   "v1_ref": "64",
+   "improved": [
+    "Admin tab bar added (Users, Queues, Money, More)"
+   ],
+   "destinations": [
+    "AdminAudit",
+    "AdminClaim",
+    "AdminDecline",
+    "AdminListing",
+    "AdminMore",
+    "AdminQueues",
+    "AdminTransactions",
+    "AdminUsers",
+    "AdminVerify"
+   ],
+   "entry_points": [
+    "AdminAthleteQueue",
+    "AdminAthletes",
+    "AdminAudit",
+    "AdminBookings",
+    "AdminClaim",
+    "AdminClaims",
+    "AdminDecline",
+    "AdminDisputes",
+    "AdminHostQueue",
+    "AdminHosts",
+    "AdminMore",
+    "AdminPropertyQueue",
+    "AdminQueues",
+    "AdminTeams",
+    "AdminTickets",
+    "AdminTransactions",
+    "AdminUsers",
+    "DemoHub"
+   ],
+   "broken": []
+  },
+  {
+   "title": "Admin: decline with reason",
+   "module": "admin",
+   "role": "Administrator",
+   "purpose": "Decline with reason.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "",
+   "states": "",
+   "perm": "Admin",
+   "name": "AdminDecline",
+   "new": false,
+   "v1_ref": "66",
+   "improved": [],
+   "destinations": [
+    "AdminDashboard",
+    "AdminVerify"
+   ],
+   "entry_points": [
+    "AdminDashboard",
+    "AdminVerify"
+   ],
+   "broken": []
+  },
+  {
+   "title": "Admin: review listing",
+   "module": "admin",
+   "role": "Administrator",
+   "purpose": "Review a listing.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Listing",
+   "states": "",
+   "perm": "Admin",
+   "name": "AdminListing",
+   "new": false,
+   "v1_ref": "24",
+   "improved": [],
+   "destinations": [
+    "AdminVerify"
+   ],
+   "entry_points": [
+    "AdminDashboard",
+    "AdminPropertyQueue",
+    "AdminPropertyReject",
+    "AdminVerify"
+   ],
+   "broken": []
+  },
+  {
+   "title": "Admin: verify member",
+   "module": "admin",
+   "role": "Administrator",
+   "purpose": "Verify a member.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Verification",
+   "states": "",
+   "perm": "Admin",
+   "name": "AdminVerify",
+   "new": false,
+   "v1_ref": "23",
+   "improved": [],
+   "destinations": [
+    "AdminDecline",
+    "AdminListing"
+   ],
+   "entry_points": [
+    "AdminAthleteQueue",
+    "AdminAthletes",
+    "AdminDashboard",
+    "AdminDecline",
+    "AdminHostQueue",
+    "AdminListing",
+    "AdminUsers"
+   ],
+   "broken": []
+  },
+  {
+   "name": "AdminUsers",
+   "title": "User directory",
+   "module": "admin",
+   "role": "Administrator",
+   "purpose": "Find any user by name, email or ID and filter by type.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Users (paged, searchable)",
+   "states": "Empty search, loading, error",
+   "perm": "Admin; restricted admins see masked contact info",
+   "new": true,
+   "destinations": [
+    "AdminAthletes",
+    "AdminDashboard",
+    "AdminHosts",
+    "AdminMore",
+    "AdminQueues",
+    "AdminReinstate",
+    "AdminTeams",
+    "AdminTransactions",
+    "AdminUserDetail",
+    "AdminVerify"
+   ],
+   "entry_points": [
+    "AdminAthleteQueue",
+    "AdminAthletes",
+    "AdminBookings",
+    "AdminClaims",
+    "AdminDashboard",
+    "AdminDisputes",
+    "AdminHostQueue",
+    "AdminHosts",
+    "AdminMore",
+    "AdminPropertyQueue",
+    "AdminQueues",
+    "AdminReinstate",
+    "AdminRestricted",
+    "AdminTeams",
+    "AdminTickets",
+    "AdminTransactions",
+    "AdminUserDetail"
+   ],
+   "broken": []
+  },
+  {
+   "name": "AdminAthletes",
+   "title": "Athlete management",
+   "module": "admin",
+   "role": "Administrator",
+   "purpose": "Athlete accounts with verification and standing.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Athletes",
+   "states": "",
+   "perm": "Admin",
+   "new": true,
+   "destinations": [
+    "AdminAthleteQueue",
+    "AdminDashboard",
+    "AdminMore",
+    "AdminQueues",
+    "AdminReinstate",
+    "AdminTransactions",
+    "AdminUserDetail",
+    "AdminUsers",
+    "AdminVerify"
+   ],
+   "entry_points": [
+    "AdminUsers"
+   ],
+   "broken": []
+  },
+  {
+   "name": "AdminHosts",
+   "title": "Host management",
+   "module": "admin",
+   "role": "Administrator",
+   "purpose": "Host accounts, properties and payout health.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Hosts",
+   "states": "",
+   "perm": "Admin",
+   "new": true,
+   "destinations": [
+    "AdminDashboard",
+    "AdminHostQueue",
+    "AdminMore",
+    "AdminQueues",
+    "AdminTransactions",
+    "AdminUserDetail",
+    "AdminUsers"
+   ],
+   "entry_points": [
+    "AdminUsers"
+   ],
+   "broken": []
+  },
+  {
+   "name": "AdminTeams",
+   "title": "Team organization management",
+   "module": "admin",
+   "role": "Administrator",
+   "purpose": "Team organizations, staff and pilot status.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Teams",
+   "states": "",
+   "perm": "Admin",
+   "new": true,
+   "destinations": [
+    "AdminDashboard",
+    "AdminMore",
+    "AdminQueues",
+    "AdminTransactions",
+    "AdminUsers"
+   ],
+   "entry_points": [
+    "AdminUsers"
+   ],
+   "broken": []
+  },
+  {
+   "name": "AdminUserDetail",
+   "title": "User details",
+   "module": "admin",
+   "role": "Administrator",
+   "purpose": "One user's account, standing and actions.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "User record (masked by default)",
+   "states": "",
+   "perm": "Admin; reveal requires reason and is logged",
+   "new": true,
+   "destinations": [
+    "AdminBookingDetail",
+    "AdminRequestDocs",
+    "AdminSuspend",
+    "AdminUsers"
+   ],
+   "entry_points": [
+    "AdminAthletes",
+    "AdminHosts",
+    "AdminSecurityAlerts",
+    "AdminSuspend",
+    "AdminUsers"
+   ],
+   "broken": []
+  },
+  {
+   "name": "AdminSuspend",
+   "title": "Account suspension",
+   "module": "admin",
+   "role": "Administrator",
+   "purpose": "Suspend a user with reason, message and confirmation.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Suspension reason",
+   "states": "Confirmation required",
+   "perm": "Full admin only",
+   "new": true,
+   "destinations": [
+    "AdminUserDetail"
+   ],
+   "entry_points": [
+    "AdminUserDetail"
+   ],
+   "broken": []
+  },
+  {
+   "name": "AdminReinstate",
+   "title": "Account reinstatement",
+   "module": "admin",
+   "role": "Administrator",
+   "purpose": "Lift a suspension with a note and confirmation.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Suspension, appeal",
+   "states": "Confirmation required",
+   "perm": "Full admin only",
+   "new": true,
+   "destinations": [
+    "AdminAppeal",
+    "AdminUsers"
+   ],
+   "entry_points": [
+    "AdminAthletes",
+    "AdminUsers"
+   ],
+   "broken": []
+  },
+  {
+   "name": "AdminQueues",
+   "title": "Review queues",
+   "module": "admin",
+   "role": "Administrator",
+   "purpose": "Every queue with counts, oldest first.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Queue counts",
+   "states": "",
+   "perm": "Admin; restricted admins see assigned queues",
+   "new": true,
+   "destinations": [
+    "AdminAppeal",
+    "AdminAthleteQueue",
+    "AdminClaims",
+    "AdminDashboard",
+    "AdminDisputes",
+    "AdminHostQueue",
+    "AdminMore",
+    "AdminPropertyQueue",
+    "AdminTickets",
+    "AdminTransactions",
+    "AdminUsers"
+   ],
+   "entry_points": [
+    "AdminAppeal",
+    "AdminAthleteQueue",
+    "AdminAthletes",
+    "AdminBookings",
+    "AdminClaims",
+    "AdminDashboard",
+    "AdminDisputes",
+    "AdminHostQueue",
+    "AdminHosts",
+    "AdminMore",
+    "AdminPropertyQueue",
+    "AdminTeams",
+    "AdminTickets",
+    "AdminTransactions",
+    "AdminUsers",
+    "DemoHub"
+   ],
+   "broken": []
+  },
+  {
+   "name": "AdminAthleteQueue",
+   "title": "Athlete verification queue",
+   "module": "admin",
+   "role": "Administrator",
+   "purpose": "Athletes waiting for verification, oldest first.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Verification requests",
+   "states": "Empty",
+   "perm": "Admin with verification permission",
+   "new": true,
+   "destinations": [
+    "AdminDashboard",
+    "AdminMore",
+    "AdminQueues",
+    "AdminRequestDocs",
+    "AdminTransactions",
+    "AdminUsers",
+    "AdminVerify"
+   ],
+   "entry_points": [
+    "AdminAthletes",
+    "AdminQueues",
+    "AdminRequestDocs"
+   ],
+   "broken": []
+  },
+  {
+   "name": "AdminHostQueue",
+   "title": "Host verification queue",
+   "module": "admin",
+   "role": "Administrator",
+   "purpose": "Hosts waiting for identity and ownership checks.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Host verification requests",
+   "states": "Empty",
+   "perm": "Admin with verification permission",
+   "new": true,
+   "destinations": [
+    "AdminDashboard",
+    "AdminMore",
+    "AdminQueues",
+    "AdminTransactions",
+    "AdminUsers",
+    "AdminVerify"
+   ],
+   "entry_points": [
+    "AdminHosts",
+    "AdminQueues"
+   ],
+   "broken": []
+  },
+  {
+   "name": "AdminRequestDocs",
+   "title": "Request additional documentation",
+   "module": "admin",
+   "role": "Administrator",
+   "purpose": "Ask a member for a specific document with a deadline.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Request reason",
+   "states": "",
+   "perm": "Admin with verification permission",
+   "new": true,
+   "destinations": [
+    "AdminAthleteQueue"
+   ],
+   "entry_points": [
+    "AdminAthleteQueue",
+    "AdminUserDetail"
+   ],
+   "broken": []
+  },
+  {
+   "name": "AdminAppeal",
+   "title": "Verification appeal (admin)",
+   "module": "admin",
+   "role": "Administrator",
+   "purpose": "Decide a member's appeal with a required note.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Appeal, original decision",
+   "states": "",
+   "perm": "Admin not involved in the original decision",
+   "new": true,
+   "destinations": [
+    "AdminQueues"
+   ],
+   "entry_points": [
+    "AdminQueues",
+    "AdminReinstate"
+   ],
+   "broken": []
+  },
+  {
+   "name": "AdminPropertyQueue",
+   "title": "Property approval queue",
+   "module": "admin",
+   "role": "Administrator",
+   "purpose": "Listings waiting for approval.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Listing reviews",
+   "states": "Empty",
+   "perm": "Admin with listing permission",
+   "new": true,
+   "destinations": [
+    "AdminDashboard",
+    "AdminListing",
+    "AdminMore",
+    "AdminQueues",
+    "AdminTransactions",
+    "AdminUsers"
+   ],
+   "entry_points": [
+    "AdminPropertyReject",
+    "AdminQueues"
+   ],
+   "broken": []
+  },
+  {
+   "name": "AdminPropertyReject",
+   "title": "Property rejection",
+   "module": "admin",
+   "role": "Administrator",
+   "purpose": "Reject a listing with reason and confirmation.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Rejection reason",
+   "states": "Confirmation required",
+   "perm": "Full admin",
+   "new": true,
+   "destinations": [
+    "AdminListing",
+    "AdminPropertyQueue"
+   ],
+   "entry_points": [
+    "DemoEvents"
+   ],
+   "broken": []
+  },
+  {
+   "name": "AdminBookings",
+   "title": "Booking management",
+   "module": "admin",
+   "role": "Administrator",
+   "purpose": "All bookings, searchable.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Bookings",
+   "states": "",
+   "perm": "Admin",
+   "new": true,
+   "destinations": [
+    "AdminBookingDetail",
+    "AdminDashboard",
+    "AdminMore",
+    "AdminQueues",
+    "AdminTransactions",
+    "AdminUsers"
+   ],
+   "entry_points": [
+    "AdminBookingDetail",
+    "AdminMore"
+   ],
+   "broken": []
+  },
+  {
+   "name": "AdminBookingDetail",
+   "title": "Booking details (admin)",
+   "module": "admin",
+   "role": "Administrator",
+   "purpose": "Admin view of a booking with the same numbers as athlete and host.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Booking finance (central model)",
+   "states": "",
+   "perm": "Admin",
+   "new": true,
+   "destinations": [
+    "AdminBookings"
+   ],
+   "entry_points": [
+    "AdminBookings",
+    "AdminUserDetail"
+   ],
+   "broken": []
+  },
+  {
+   "name": "AdminTransactions",
+   "title": "Transaction management",
+   "module": "admin",
+   "role": "Administrator",
+   "purpose": "Charges, payouts and refunds across the platform.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Ledger",
+   "states": "",
+   "perm": "Admin with finance permission",
+   "new": true,
+   "destinations": [
+    "AdminDashboard",
+    "AdminMore",
+    "AdminQueues",
+    "AdminRefundApproval",
+    "AdminTransactionDetail",
+    "AdminUsers"
+   ],
+   "entry_points": [
+    "AdminAthleteQueue",
+    "AdminAthletes",
+    "AdminBookings",
+    "AdminClaims",
+    "AdminDashboard",
+    "AdminDisputes",
+    "AdminHostQueue",
+    "AdminHosts",
+    "AdminMore",
+    "AdminPropertyQueue",
+    "AdminQueues",
+    "AdminRefundApproval",
+    "AdminTeams",
+    "AdminTickets",
+    "AdminTransactionDetail",
+    "AdminUsers"
+   ],
+   "broken": []
+  },
+  {
+   "name": "AdminTransactionDetail",
+   "title": "Transaction details (admin)",
+   "module": "admin",
+   "role": "Administrator",
+   "purpose": "One charge split into rent, fees, deposit and payout.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Transaction",
+   "states": "",
+   "perm": "Finance permission",
+   "new": true,
+   "destinations": [
+    "AdminTransactions"
+   ],
+   "entry_points": [
+    "AdminTransactions"
+   ],
+   "broken": []
+  },
+  {
+   "name": "AdminRefundApproval",
+   "title": "Refund approval",
+   "module": "admin",
+   "role": "Administrator",
+   "purpose": "Approve or decline a refund with confirmation.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Refund request",
+   "states": "Confirmation required",
+   "perm": "Finance permission; above limit needs second approver",
+   "new": true,
+   "destinations": [
+    "AdminTransactions"
+   ],
+   "entry_points": [
+    "AdminTransactions"
+   ],
+   "broken": []
+  },
+  {
+   "name": "AdminDisputes",
+   "title": "Dispute management",
+   "module": "admin",
+   "role": "Administrator",
+   "purpose": "Open disputes between members.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Disputes",
+   "states": "Empty",
+   "perm": "Admin",
+   "new": true,
+   "destinations": [
+    "AdminDashboard",
+    "AdminDisputeDetail",
+    "AdminMore",
+    "AdminQueues",
+    "AdminTransactions",
+    "AdminUsers"
+   ],
+   "entry_points": [
+    "AdminDisputeDetail",
+    "AdminQueues"
+   ],
+   "broken": []
+  },
+  {
+   "name": "AdminDisputeDetail",
+   "title": "Dispute details",
+   "module": "admin",
+   "role": "Administrator",
+   "purpose": "Compare evidence and decide a dispute.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Dispute evidence",
+   "states": "",
+   "perm": "Admin",
+   "new": true,
+   "destinations": [
+    "AdminDisputes"
+   ],
+   "entry_points": [
+    "AdminDisputes"
+   ],
+   "broken": []
+  },
+  {
+   "name": "AdminClaims",
+   "title": "Damage claim management",
+   "module": "admin",
+   "role": "Administrator",
+   "purpose": "Damage claims against deposits.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Claims",
+   "states": "Empty",
+   "perm": "Admin",
+   "new": true,
+   "destinations": [
+    "AdminClaim",
+    "AdminDashboard",
+    "AdminMore",
+    "AdminQueues",
+    "AdminTransactions",
+    "AdminUsers"
+   ],
+   "entry_points": [
+    "AdminQueues"
+   ],
+   "broken": []
+  },
+  {
+   "name": "AdminTickets",
+   "title": "Support ticket management",
+   "module": "admin",
+   "role": "Administrator",
+   "purpose": "Support queue with urgent first.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Tickets",
+   "states": "Empty",
+   "perm": "Support role",
+   "new": true,
+   "destinations": [
+    "AdminDashboard",
+    "AdminMore",
+    "AdminQueues",
+    "AdminTicketAssign",
+    "AdminTransactions",
+    "AdminUsers"
+   ],
+   "entry_points": [
+    "AdminQueues",
+    "AdminRestricted",
+    "AdminTicketAssign"
+   ],
+   "broken": []
+  },
+  {
+   "name": "AdminTicketAssign",
+   "title": "Support ticket assignment",
+   "module": "admin",
+   "role": "Administrator",
+   "purpose": "Assign and prioritize a ticket.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Ticket, staff",
+   "states": "",
+   "perm": "Support lead",
+   "new": true,
+   "destinations": [
+    "AdminTickets"
+   ],
+   "entry_points": [
+    "AdminTickets"
+   ],
+   "broken": []
+  },
+  {
+   "name": "AdminDirectory",
+   "title": "Administrator directory",
+   "module": "admin",
+   "role": "Administrator",
+   "purpose": "Who has admin access and at what level.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Admin users",
+   "states": "",
+   "perm": "Owner",
+   "new": true,
+   "destinations": [
+    "AdminInvite",
+    "AdminMore",
+    "AdminRestricted",
+    "AdminRoles"
+   ],
+   "entry_points": [
+    "AdminInvite",
+    "AdminMore",
+    "AdminRestricted",
+    "AdminRoles"
+   ],
+   "broken": []
+  },
+  {
+   "name": "AdminInvite",
+   "title": "Invite administrator",
+   "module": "admin",
+   "role": "Administrator",
+   "purpose": "Invite a staff member to the admin app.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Invite",
+   "states": "",
+   "perm": "Owner",
+   "new": true,
+   "destinations": [
+    "AdminDirectory"
+   ],
+   "entry_points": [
+    "AdminDirectory"
+   ],
+   "broken": []
+  },
+  {
+   "name": "AdminRoles",
+   "title": "Administrator role management",
+   "module": "admin",
+   "role": "Administrator",
+   "purpose": "What each admin role can do.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Role matrix",
+   "states": "",
+   "perm": "Owner",
+   "new": true,
+   "destinations": [
+    "AdminDirectory"
+   ],
+   "entry_points": [
+    "AdminDirectory"
+   ],
+   "broken": []
+  },
+  {
+   "name": "AdminRestricted",
+   "title": "Restricted administrator view",
+   "module": "admin",
+   "role": "Restricted administrator",
+   "purpose": "Shows exactly what a restricted admin can and can't do.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Permissions",
+   "states": "Unauthorized when deep-linking into locked areas",
+   "perm": "Restricted admin",
+   "new": true,
+   "destinations": [
+    "AdminDirectory",
+    "AdminTickets",
+    "AdminUsers"
+   ],
+   "entry_points": [
+    "AdminDirectory",
+    "AdminMore",
+    "DemoHub"
+   ],
+   "broken": []
+  },
+  {
+   "name": "AdminSecurityAlerts",
+   "title": "Security alerts",
+   "module": "admin",
+   "role": "Administrator",
+   "purpose": "Suspicious sign ins and blocked access attempts.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Security events",
+   "states": "Empty",
+   "perm": "Full admin",
+   "new": true,
+   "destinations": [
+    "AdminMore",
+    "AdminUserDetail"
+   ],
+   "entry_points": [
+    "AdminMore"
+   ],
+   "broken": []
+  },
+  {
+   "name": "AdminMore",
+   "title": "Admin more menu",
+   "module": "admin",
+   "role": "Administrator",
+   "purpose": "Secondary admin areas.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "",
+   "states": "",
+   "perm": "Admin",
+   "new": true,
+   "destinations": [
+    "AdminAudit",
+    "AdminBookings",
+    "AdminDashboard",
+    "AdminDirectory",
+    "AdminQueues",
+    "AdminRestricted",
+    "AdminSecurityAlerts",
+    "AdminTransactions",
+    "AdminUsers"
+   ],
+   "entry_points": [
+    "AdminAthleteQueue",
+    "AdminAthletes",
+    "AdminBookings",
+    "AdminClaims",
+    "AdminDashboard",
+    "AdminDirectory",
+    "AdminDisputes",
+    "AdminHostQueue",
+    "AdminHosts",
+    "AdminPropertyQueue",
+    "AdminQueues",
+    "AdminSecurityAlerts",
+    "AdminTeams",
+    "AdminTickets",
+    "AdminTransactions",
+    "AdminUsers"
+   ],
+   "broken": []
+  },
+  {
+   "title": "Contact us",
+   "module": "comms",
+   "role": "All roles",
+   "purpose": "Contact ProKribs.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Message",
+   "states": "",
+   "perm": "Any",
+   "name": "Contact",
+   "new": false,
+   "v1_ref": "29",
+   "improved": [
+    "Removed invented 24/7 claim; contact details shown as pending"
+   ],
+   "destinations": [
+    "Inbox",
+    "Profile"
+   ],
+   "entry_points": [
+    "DuplicateAccount",
+    "ErrorScreen",
+    "FAQ",
+    "Profile",
+    "SignInLocked",
+    "StrikeNotice"
+   ],
+   "broken": []
+  },
+  {
+   "title": "FAQ",
+   "module": "comms",
+   "role": "All roles",
+   "purpose": "Frequently asked questions.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "",
+   "states": "",
+   "perm": "Any",
+   "name": "FAQ",
+   "new": false,
+   "v1_ref": "28",
+   "improved": [
+    "Removed bracket placeholders"
+   ],
+   "destinations": [
+    "Contact",
+    "Profile"
+   ],
+   "entry_points": [
+    "Profile"
+   ],
+   "broken": []
+  },
+  {
+   "title": "Messages",
+   "module": "comms",
+   "role": "All roles",
+   "purpose": "Message thread with contact info hidden.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Messages",
+   "states": "",
+   "perm": "Participants",
+   "name": "Inbox",
+   "new": false,
+   "v1_ref": "15",
+   "improved": [],
+   "destinations": [
+    "Trip"
+   ],
+   "entry_points": [
+    "Contact",
+    "Conversations",
+    "MaintAppointment",
+    "MaintDetail",
+    "RequestDetails",
+    "Requested",
+    "Support",
+    "UrgentIssue"
+   ],
+   "broken": []
+  },
+  {
+   "title": "Notifications",
+   "module": "comms",
+   "role": "All roles",
+   "purpose": "Recent alerts and quick settings.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "",
+   "states": "",
+   "perm": "Own account",
+   "name": "Notifications",
+   "new": false,
+   "v1_ref": "26",
+   "improved": [
+    "Links to the new notification center and preferences"
+   ],
+   "destinations": [
+    "NotificationCenter",
+    "NotificationPrefs",
+    "Profile",
+    "Requested",
+    "Saved",
+    "UnderReview"
+   ],
+   "entry_points": [
+    "Home",
+    "NoResults",
+    "Profile"
+   ],
+   "broken": []
+  },
+  {
+   "title": "Turn on notifications",
+   "module": "comms",
+   "role": "All roles",
+   "purpose": "Ask to turn on notifications.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "",
+   "states": "",
+   "perm": "Any",
+   "name": "PushPermission",
+   "new": false,
+   "v1_ref": "70",
+   "improved": [],
+   "destinations": [
+    "Requested"
+   ],
+   "entry_points": [
+    "DemoEvents"
+   ],
+   "broken": []
+  },
+  {
+   "title": "Help",
+   "module": "comms",
+   "role": "All roles",
+   "purpose": "Help hub.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "",
+   "states": "",
+   "perm": "Any",
+   "name": "Support",
+   "new": false,
+   "v1_ref": "16",
+   "improved": [
+    "Removed invented 24/7 availability"
+   ],
+   "destinations": [
+    "EarlyExit",
+    "HouseRules",
+    "Inbox",
+    "Payments",
+    "Trip",
+    "UrgentIssue"
+   ],
+   "entry_points": [
+    "EarlyExit",
+    "HouseRules",
+    "MoveIn",
+    "PaymentFailed",
+    "SecureAccount",
+    "SupportHistory",
+    "SupportNew",
+    "Trip",
+    "UrgentIssue"
+   ],
+   "broken": []
+  },
+  {
+   "name": "Conversations",
+   "title": "Conversations",
+   "module": "comms",
+   "role": "All roles",
+   "purpose": "Every conversation with hosts, support and team staff, searchable.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Threads with last message and unread state",
+   "states": "Empty, no results, loading, offline",
+   "perm": "Participants only",
+   "new": true,
+   "destinations": [
+    "AttachmentPreview",
+    "Home",
+    "Inbox",
+    "MyTrips",
+    "NotificationCenter",
+    "Profile",
+    "Search",
+    "SupportTicket"
+   ],
+   "entry_points": [
+    "ActiveStay",
+    "AttachmentPreview",
+    "BlockUser",
+    "CurrentTenants",
+    "DocumentCenter",
+    "EarningsHistory",
+    "EmptyState",
+    "FinOverview",
+    "Home",
+    "HostEarnings",
+    "HostHome",
+    "HostMaintInbox",
+    "HostPerformance",
+    "HostReservations",
+    "HostReviews",
+    "HostTenant",
+    "Invoices",
+    "ListingApprovalStatus",
+    "LoadingState",
+    "MaintDashboard",
+    "MaintDetail",
+    "MaintHistory",
+    "MessagingPolicy",
+    "MyTrips",
+    "NotificationCenter",
+    "PaymentMethods",
+    "PayoutDetail",
+    "Payouts",
+    "Portfolio",
+    "PrivacyPrefs",
+    "Profile",
+    "PropertyDashboard",
+    "RecentlyViewed",
+    "RefundStatus",
+    "RejectedState",
+    "RelocationDashboard",
+    "ReportSent",
+    "ReportUser",
+    "SavedSearches",
+    "Search",
+    "SignedAgreements",
+    "Transactions",
+    "Trip",
+    "UpcomingDepartures",
+    "UpcomingPayments"
+   ],
+   "broken": []
+  },
+  {
+   "name": "NotificationCenter",
+   "title": "Notification center",
+   "module": "comms",
+   "role": "All roles",
+   "purpose": "All alerts grouped into categories, each linking to the screen it is about.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Notifications with category and target",
+   "states": "Empty per tab",
+   "perm": "Own notifications",
+   "new": true,
+   "destinations": [
+    "CheckInDetails",
+    "Conversations",
+    "Home",
+    "LeaseOverview",
+    "MyTrips",
+    "NewSignInAlert",
+    "NotificationDetail",
+    "NotificationPrefs",
+    "PaymentRequired",
+    "Profile",
+    "ReceiptDetail",
+    "Search",
+    "UpcomingPayments"
+   ],
+   "entry_points": [
+    "Conversations",
+    "NotificationDetail",
+    "Notifications"
+   ],
+   "broken": []
+  },
+  {
+   "name": "NotificationDetail",
+   "title": "Notification detail",
+   "module": "comms",
+   "role": "All roles",
+   "purpose": "Full text of a notification that needs more than one line.",
+   "priority": "P2",
+   "scope": "Core",
+   "data": "Notification body",
+   "states": "",
+   "perm": "Recipient",
+   "new": true,
+   "destinations": [
+    "NotificationCenter",
+    "PolicyUpdate"
+   ],
+   "entry_points": [
+    "NotificationCenter"
+   ],
+   "broken": []
+  },
+  {
+   "name": "NotificationPrefs",
+   "title": "Notification preferences",
+   "module": "comms",
+   "role": "All roles",
+   "purpose": "Channel choices per alert type, with security and payments locked on.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Notification settings",
+   "states": "Push permission off",
+   "perm": "Own account",
+   "new": true,
+   "destinations": [
+    "Profile"
+   ],
+   "entry_points": [
+    "NotificationCenter",
+    "Notifications"
+   ],
+   "broken": []
+  },
+  {
+   "name": "AttachmentPreview",
+   "title": "Attachment preview",
+   "module": "comms",
+   "role": "All roles",
+   "purpose": "View a photo or file sent in a chat.",
+   "priority": "P2",
+   "scope": "Core",
+   "data": "Attachment file",
+   "states": "Loading, blocked file type, scan failed",
+   "perm": "Thread participants",
+   "new": true,
+   "destinations": [
+    "Conversations",
+    "ReportUser"
+   ],
+   "entry_points": [
+    "Conversations"
+   ],
+   "broken": []
+  },
+  {
+   "name": "SupportNew",
+   "title": "New support request",
+   "module": "comms",
+   "role": "All roles",
+   "purpose": "Open a support ticket tied to a booking.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Ticket topic, booking, message, photos",
+   "states": "Sending, failed",
+   "perm": "Signed in users",
+   "new": true,
+   "destinations": [
+    "Support",
+    "SupportTicket"
+   ],
+   "entry_points": [
+    "AccountSuspended",
+    "DisputedBooking",
+    "ExpiredState",
+    "PayoutFailure",
+    "RefundStatus",
+    "RelocEmergency",
+    "RelocationStatus",
+    "SupportHistory",
+    "TransactionDetail"
+   ],
+   "broken": []
+  },
+  {
+   "name": "SupportHistory",
+   "title": "Support history",
+   "module": "comms",
+   "role": "All roles",
+   "purpose": "Past and open support requests.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Tickets",
+   "states": "Empty",
+   "perm": "Own tickets",
+   "new": true,
+   "destinations": [
+    "Support",
+    "SupportNew",
+    "SupportTicket"
+   ],
+   "entry_points": [
+    "Escalation",
+    "SupportTicket"
+   ],
+   "broken": []
+  },
+  {
+   "name": "SupportTicket",
+   "title": "Support ticket",
+   "module": "comms",
+   "role": "All roles",
+   "purpose": "One ticket with its history and replies.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Ticket thread",
+   "states": "Open, waiting on you, resolved, reopened",
+   "perm": "Ticket owner and support staff",
+   "new": true,
+   "destinations": [
+    "Escalation",
+    "SupportHistory"
+   ],
+   "entry_points": [
+    "Conversations",
+    "Escalation",
+    "SupportHistory",
+    "SupportNew"
+   ],
+   "broken": []
+  },
+  {
+   "name": "Escalation",
+   "title": "Escalation",
+   "module": "comms",
+   "role": "All roles",
+   "purpose": "Raise a ticket to a senior reviewer.",
+   "priority": "P2",
+   "scope": "Core",
+   "data": "Escalation reason",
+   "states": "",
+   "perm": "Ticket owner",
+   "new": true,
+   "destinations": [
+    "SupportHistory",
+    "SupportTicket"
+   ],
+   "entry_points": [
+    "SupportTicket"
+   ],
+   "broken": []
+  },
+  {
+   "name": "MessagingPolicy",
+   "title": "Messaging mode (decision preview)",
+   "module": "comms",
+   "role": "Product team",
+   "purpose": "Shows both messaging policies so the team can choose.",
+   "priority": "P1",
+   "scope": "Decision",
+   "data": "",
+   "states": "",
+   "perm": "Internal preview",
+   "new": true,
+   "destinations": [
+    "Conversations"
+   ],
+   "entry_points": [
+    "DemoHub"
+   ],
+   "broken": []
+  },
+  {
+   "title": "Delete account",
+   "module": "trust",
+   "role": "All roles",
+   "purpose": "Delete the account.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "",
+   "states": "Confirmation",
+   "perm": "Own account",
+   "name": "DeleteAccount",
+   "new": false,
+   "v1_ref": "69",
+   "improved": [],
+   "destinations": [
+    "Security"
+   ],
+   "entry_points": [
+    "Security"
+   ],
+   "broken": []
+  },
+  {
+   "title": "Signed in devices",
+   "module": "trust",
+   "role": "All roles",
+   "purpose": "Signed in devices.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Devices",
+   "states": "",
+   "perm": "Own account",
+   "name": "Devices",
+   "new": false,
+   "v1_ref": "33",
+   "improved": [],
+   "destinations": [
+    "ForgotPassword",
+    "Security"
+   ],
+   "entry_points": [
+    "Security"
+   ],
+   "broken": []
+  },
+  {
+   "title": "House rules and strikes",
+   "module": "trust",
+   "role": "All roles",
+   "purpose": "House rules and the two strike policy.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "",
+   "states": "",
+   "perm": "Any",
+   "name": "HouseRules",
+   "new": false,
+   "v1_ref": "57",
+   "improved": [],
+   "destinations": [
+    "Support",
+    "Trip"
+   ],
+   "entry_points": [
+    "ActiveStay",
+    "ListingRules",
+    "StrikeNotice",
+    "Support"
+   ],
+   "broken": []
+  },
+  {
+   "title": "Terms of Service",
+   "module": "trust",
+   "role": "All roles",
+   "purpose": "Terms of Service reader.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "",
+   "states": "",
+   "perm": "Any",
+   "name": "LegalDoc",
+   "new": false,
+   "v1_ref": "68",
+   "improved": [
+    "Pending date; no invented legal text or address"
+   ],
+   "destinations": [
+    "Agreements"
+   ],
+   "entry_points": [
+    "HostAgreements",
+    "PolicyUpdate",
+    "Profile",
+    "SignedAgreements"
+   ],
+   "broken": []
+  },
+  {
+   "title": "New sign in alert",
+   "module": "trust",
+   "role": "All roles",
+   "purpose": "Alert for a new sign in.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "",
+   "states": "",
+   "perm": "Own account",
+   "name": "NewSignInAlert",
+   "new": false,
+   "v1_ref": "34",
+   "improved": [],
+   "destinations": [
+    "Home",
+    "SecureAccount"
+   ],
+   "entry_points": [
+    "NotificationCenter"
+   ],
+   "broken": []
+  },
+  {
+   "title": "Updated terms",
+   "module": "trust",
+   "role": "All roles",
+   "purpose": "Accept updated terms.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "",
+   "states": "",
+   "perm": "Any",
+   "name": "PolicyUpdate",
+   "new": false,
+   "v1_ref": "41",
+   "improved": [],
+   "destinations": [
+    "Home",
+    "LegalDoc"
+   ],
+   "entry_points": [
+    "NotificationDetail"
+   ],
+   "broken": []
+  },
+  {
+   "title": "Account secured",
+   "module": "trust",
+   "role": "All roles",
+   "purpose": "Account secured after an alert.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "",
+   "states": "Success",
+   "perm": "Own account",
+   "name": "SecureAccount",
+   "new": false,
+   "v1_ref": "34b",
+   "improved": [],
+   "destinations": [
+    "ForgotPassword",
+    "Home",
+    "Support"
+   ],
+   "entry_points": [
+    "NewSignInAlert",
+    "RecoveryVerify",
+    "SecurityActivity"
+   ],
+   "broken": []
+  },
+  {
+   "title": "Security and privacy",
+   "module": "trust",
+   "role": "All roles",
+   "purpose": "Security and privacy settings.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "",
+   "states": "",
+   "perm": "Own account",
+   "name": "Security",
+   "new": false,
+   "v1_ref": "25",
+   "improved": [],
+   "destinations": [
+    "Agreements",
+    "DeleteAccount",
+    "Devices",
+    "ForgotPassword",
+    "Main",
+    "Profile"
+   ],
+   "entry_points": [
+    "DeleteAccount",
+    "Devices",
+    "Profile",
+    "SecurityActivity"
+   ],
+   "broken": []
+  },
+  {
+   "title": "Strike notice",
+   "module": "trust",
+   "role": "Athlete",
+   "purpose": "A strike was recorded.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Strike",
+   "states": "",
+   "perm": "Athlete",
+   "name": "StrikeNotice",
+   "new": false,
+   "v1_ref": "56",
+   "improved": [],
+   "destinations": [
+    "Contact",
+    "HouseRules",
+    "Trip"
+   ],
+   "entry_points": [
+    "DemoEvents"
+   ],
+   "broken": []
+  },
+  {
+   "name": "ReportUser",
+   "title": "Report user",
+   "module": "trust",
+   "role": "All roles",
+   "purpose": "Report a member for unsafe or off-platform behavior.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Report reason, details",
+   "states": "",
+   "perm": "Signed in",
+   "new": true,
+   "destinations": [
+    "Conversations",
+    "ReportSent"
+   ],
+   "entry_points": [
+    "AttachmentPreview",
+    "HostTenant"
+   ],
+   "broken": []
+  },
+  {
+   "name": "ReportSent",
+   "title": "Report received",
+   "module": "trust",
+   "role": "All roles",
+   "purpose": "Confirmation after a report.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "",
+   "states": "",
+   "perm": "Reporter",
+   "new": true,
+   "destinations": [
+    "Conversations"
+   ],
+   "entry_points": [
+    "ReportUser"
+   ],
+   "broken": []
+  },
+  {
+   "name": "BlockUser",
+   "title": "Block user",
+   "module": "trust",
+   "role": "All roles",
+   "purpose": "Stop someone from contacting you.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "",
+   "states": "",
+   "perm": "Signed in",
+   "new": true,
+   "destinations": [
+    "Conversations"
+   ],
+   "entry_points": [
+    "DemoEvents"
+   ],
+   "broken": []
+  },
+  {
+   "name": "VerificationRejected",
+   "title": "Verification rejected",
+   "module": "trust",
+   "role": "Athlete, Host",
+   "purpose": "Explains why verification failed and what to do next.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Decision, reason",
+   "states": "",
+   "perm": "Applicant",
+   "new": true,
+   "destinations": [
+    "Profile",
+    "VerificationAppeal",
+    "VerifyID"
+   ],
+   "entry_points": [
+    "VerificationAppeal"
+   ],
+   "broken": []
+  },
+  {
+   "name": "VerificationAppeal",
+   "title": "Verification appeal",
+   "module": "trust",
+   "role": "Athlete, Host",
+   "purpose": "Ask for a second review with supporting files.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Appeal text, files",
+   "states": "",
+   "perm": "Applicant",
+   "new": true,
+   "destinations": [
+    "AppealSent",
+    "VerificationRejected"
+   ],
+   "entry_points": [
+    "VerificationRejected"
+   ],
+   "broken": []
+  },
+  {
+   "name": "AppealSent",
+   "title": "Appeal submitted",
+   "module": "trust",
+   "role": "Athlete, Host",
+   "purpose": "Confirmation of a submitted appeal.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "",
+   "states": "",
+   "perm": "Applicant",
+   "new": true,
+   "destinations": [
+    "Profile"
+   ],
+   "entry_points": [
+    "SuspensionAppeal",
+    "VerificationAppeal"
+   ],
+   "broken": []
+  },
+  {
+   "name": "AccountSuspended",
+   "title": "Account suspended",
+   "module": "trust",
+   "role": "All roles",
+   "purpose": "What a suspended member sees when they open the app.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Suspension record",
+   "states": "",
+   "perm": "Suspended member",
+   "new": true,
+   "destinations": [
+    "SupportNew",
+    "SuspensionAppeal"
+   ],
+   "entry_points": [
+    "SuspensionAppeal"
+   ],
+   "broken": []
+  },
+  {
+   "name": "SuspensionAppeal",
+   "title": "Suspension appeal",
+   "module": "trust",
+   "role": "All roles",
+   "purpose": "Appeal a suspension.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Appeal",
+   "states": "",
+   "perm": "Suspended member",
+   "new": true,
+   "destinations": [
+    "AccountSuspended",
+    "AppealSent"
+   ],
+   "entry_points": [
+    "AccountSuspended"
+   ],
+   "broken": []
+  },
+  {
+   "name": "AccountRestricted",
+   "title": "Restricted account",
+   "module": "trust",
+   "role": "All roles",
+   "purpose": "Partial restriction with the exact fix.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Restriction reason",
+   "states": "",
+   "perm": "Member",
+   "new": true,
+   "destinations": [
+    "DocumentUpload"
+   ],
+   "entry_points": [
+    "StatesGallery"
+   ],
+   "broken": []
+  },
+  {
+   "name": "AccountRecovery",
+   "title": "Account recovery",
+   "module": "trust",
+   "role": "All roles",
+   "purpose": "Get back in without the usual second factor.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "",
+   "states": "Rate limited",
+   "perm": "Public",
+   "new": true,
+   "destinations": [
+    "RecoveryVerify",
+    "SignIn"
+   ],
+   "entry_points": [
+    "DemoEvents",
+    "RecoveryVerify"
+   ],
+   "broken": []
+  },
+  {
+   "name": "RecoveryVerify",
+   "title": "Recovery identity check",
+   "module": "trust",
+   "role": "All roles",
+   "purpose": "Identity check during recovery.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Selfie (simulated)",
+   "states": "Failed match",
+   "perm": "Public",
+   "new": true,
+   "destinations": [
+    "AccountRecovery",
+    "SecureAccount"
+   ],
+   "entry_points": [
+    "AccountRecovery"
+   ],
+   "broken": []
+  },
+  {
+   "name": "PrivacyPrefs",
+   "title": "Privacy preferences",
+   "module": "trust",
+   "role": "All roles",
+   "purpose": "Control what others see and manage personal data.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "Privacy settings",
+   "states": "",
+   "perm": "Own account",
+   "new": true,
+   "destinations": [
+    "Conversations",
+    "DataRequest",
+    "DataRetention",
+    "DownloadData",
+    "Home",
+    "IDDocuments",
+    "MyTrips",
+    "Profile",
+    "Search"
+   ],
+   "entry_points": [
+    "DataRequest",
+    "DataRetention",
+    "DownloadData",
+    "IDDocuments"
+   ],
+   "broken": []
+  },
+  {
+   "name": "IDDocuments",
+   "title": "Identity document management",
+   "module": "trust",
+   "role": "All roles",
+   "purpose": "What identity documents ProKribs holds and their status.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Document list",
+   "states": "",
+   "perm": "Owner",
+   "new": true,
+   "destinations": [
+    "DocExpiring",
+    "PrivacyPrefs"
+   ],
+   "entry_points": [
+    "PrivacyPrefs"
+   ],
+   "broken": []
+  },
+  {
+   "name": "DataRetention",
+   "title": "Data retention information",
+   "module": "trust",
+   "role": "All roles",
+   "purpose": "Retention for each data type, set by legal.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "",
+   "states": "",
+   "perm": "Public",
+   "new": true,
+   "destinations": [
+    "PrivacyPrefs"
+   ],
+   "entry_points": [
+    "PrivacyPrefs"
+   ],
+   "broken": []
+  },
+  {
+   "name": "DataRequest",
+   "title": "Data request",
+   "module": "trust",
+   "role": "All roles",
+   "purpose": "Start an access, correction or deletion request.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "",
+   "states": "",
+   "perm": "Own account",
+   "new": true,
+   "destinations": [
+    "DownloadData",
+    "PrivacyPrefs"
+   ],
+   "entry_points": [
+    "PrivacyPrefs"
+   ],
+   "broken": []
+  },
+  {
+   "name": "DownloadData",
+   "title": "Download your data",
+   "module": "trust",
+   "role": "All roles",
+   "purpose": "Status of a data export.",
+   "priority": "P2",
+   "scope": "Core",
+   "data": "Export job",
+   "states": "Ready, expired",
+   "perm": "Own account",
+   "new": true,
+   "destinations": [
+    "PrivacyPrefs"
+   ],
+   "entry_points": [
+    "DataRequest",
+    "PrivacyPrefs"
+   ],
+   "broken": []
+  },
+  {
+   "name": "DeletionConfirmed",
+   "title": "Deletion confirmation",
+   "module": "trust",
+   "role": "All roles",
+   "purpose": "After confirming delete account.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "",
+   "states": "",
+   "perm": "Own account",
+   "new": true,
+   "destinations": [
+    "Main"
+   ],
+   "entry_points": [
+    "DemoEvents"
+   ],
+   "broken": []
+  },
+  {
+   "name": "SecurityActivity",
+   "title": "Security activity history",
+   "module": "trust",
+   "role": "All roles",
+   "purpose": "Recent sign ins and security changes.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "Security events",
+   "states": "",
+   "perm": "Own account",
+   "new": true,
+   "destinations": [
+    "SecureAccount",
+    "Security"
+   ],
+   "entry_points": [
+    "DemoEvents"
+   ],
+   "broken": []
+  },
+  {
+   "name": "ProtectionOverview",
+   "title": "Protection overview",
+   "module": "protect",
+   "role": "Athlete, Host",
+   "purpose": "Hub for proposed protection products.",
+   "priority": "P3",
+   "scope": "Future",
+   "data": "",
+   "states": "",
+   "perm": "Signed in",
+   "new": true,
+   "destinations": [
+    "Profile",
+    "ProtectCancel",
+    "ProtectCompare",
+    "ProtectDamage",
+    "ProtectDeposit",
+    "ProtectHost",
+    "ProtectLiability",
+    "ProtectRenters"
+   ],
+   "entry_points": [
+    "ProtectCancel",
+    "ProtectClaim",
+    "ProtectCompare",
+    "ProtectDamage",
+    "ProtectDeposit",
+    "ProtectHost",
+    "ProtectLiability",
+    "ProtectRenters"
+   ],
+   "broken": []
+  },
+  {
+   "name": "ProtectRenters",
+   "title": "Renters insurance",
+   "module": "protect",
+   "role": "Athlete",
+   "purpose": "Proposed: covers your belongings and liability while you stay.",
+   "priority": "P3",
+   "scope": "Future",
+   "data": "",
+   "states": "",
+   "perm": "Signed in",
+   "new": true,
+   "destinations": [
+    "ProtectionOverview"
+   ],
+   "entry_points": [
+    "ProtectionOverview"
+   ],
+   "broken": []
+  },
+  {
+   "name": "ProtectDamage",
+   "title": "Damage protection",
+   "module": "protect",
+   "role": "Athlete",
+   "purpose": "Proposed: could cover accidental damage instead of using your deposit.",
+   "priority": "P3",
+   "scope": "Future",
+   "data": "",
+   "states": "",
+   "perm": "Signed in",
+   "new": true,
+   "destinations": [
+    "ProtectionOverview"
+   ],
+   "entry_points": [
+    "ProtectionOverview"
+   ],
+   "broken": []
+  },
+  {
+   "name": "ProtectDeposit",
+   "title": "Deposit alternative",
+   "module": "protect",
+   "role": "Athlete",
+   "purpose": "Proposed: pay a small fee instead of holding a deposit.",
+   "priority": "P3",
+   "scope": "Future",
+   "data": "",
+   "states": "",
+   "perm": "Signed in",
+   "new": true,
+   "destinations": [
+    "ProtectionOverview"
+   ],
+   "entry_points": [
+    "ProtectionOverview"
+   ],
+   "broken": []
+  },
+  {
+   "name": "ProtectCancel",
+   "title": "Trade and release protection",
+   "module": "protect",
+   "role": "Athlete",
+   "purpose": "Proposed: could cover remaining rent if you're traded or released mid-stay.",
+   "priority": "P3",
+   "scope": "Future",
+   "data": "",
+   "states": "",
+   "perm": "Signed in",
+   "new": true,
+   "destinations": [
+    "ProtectionOverview"
+   ],
+   "entry_points": [
+    "ProtectionOverview"
+   ],
+   "broken": []
+  },
+  {
+   "name": "ProtectHost",
+   "title": "Host protection",
+   "module": "protect",
+   "role": "Host",
+   "purpose": "Proposed: could cover damage beyond the deposit for hosts.",
+   "priority": "P3",
+   "scope": "Future",
+   "data": "",
+   "states": "",
+   "perm": "Signed in",
+   "new": true,
+   "destinations": [
+    "ProtectionOverview"
+   ],
+   "entry_points": [
+    "ProtectionOverview"
+   ],
+   "broken": []
+  },
+  {
+   "name": "ProtectLiability",
+   "title": "Host liability",
+   "module": "protect",
+   "role": "Host",
+   "purpose": "Proposed: could cover injuries at the property.",
+   "priority": "P3",
+   "scope": "Future",
+   "data": "",
+   "states": "",
+   "perm": "Signed in",
+   "new": true,
+   "destinations": [
+    "ProtectionOverview"
+   ],
+   "entry_points": [
+    "ProtectionOverview"
+   ],
+   "broken": []
+  },
+  {
+   "name": "ProtectCompare",
+   "title": "Protection comparison",
+   "module": "protect",
+   "role": "Athlete",
+   "purpose": "How a deposit compares with a proposed alternative.",
+   "priority": "P3",
+   "scope": "Future",
+   "data": "",
+   "states": "",
+   "perm": "Signed in",
+   "new": true,
+   "destinations": [
+    "ProtectionOverview"
+   ],
+   "entry_points": [
+    "ProtectionOverview"
+   ],
+   "broken": []
+  },
+  {
+   "name": "ProtectClaim",
+   "title": "Protection claim",
+   "module": "protect",
+   "role": "Athlete, Host",
+   "purpose": "Future claim flow, pointing to the live deposit claim.",
+   "priority": "P3",
+   "scope": "Future",
+   "data": "",
+   "states": "",
+   "perm": "Signed in",
+   "new": true,
+   "destinations": [
+    "DamageClaim",
+    "ProtectionOverview"
+   ],
+   "entry_points": [
+    "DemoEvents"
+   ],
+   "broken": []
+  },
+  {
+   "title": "Something went wrong",
+   "module": "states",
+   "role": "All roles",
+   "purpose": "Something went wrong.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "",
+   "states": "Error",
+   "perm": "Any",
+   "name": "ErrorScreen",
+   "new": false,
+   "v1_ref": "72",
+   "improved": [],
+   "destinations": [
+    "Contact",
+    "Home"
+   ],
+   "entry_points": [
+    "StatesGallery"
+   ],
+   "broken": []
+  },
+  {
+   "title": "No access",
+   "module": "states",
+   "role": "All roles",
+   "purpose": "Not allowed to view this.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "",
+   "states": "Unauthorized",
+   "perm": "Any",
+   "name": "NoAccess",
+   "new": false,
+   "v1_ref": "36",
+   "improved": [],
+   "destinations": [
+    "Home"
+   ],
+   "entry_points": [
+    "StatesGallery"
+   ],
+   "broken": []
+  },
+  {
+   "title": "No homes found",
+   "module": "states",
+   "role": "Athlete",
+   "purpose": "No homes match the search.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "",
+   "states": "Empty",
+   "perm": "Athlete",
+   "name": "NoResults",
+   "new": false,
+   "v1_ref": "44",
+   "improved": [],
+   "destinations": [
+    "Filters",
+    "Notifications",
+    "Search"
+   ],
+   "entry_points": [
+    "StatesGallery"
+   ],
+   "broken": []
+  },
+  {
+   "title": "No connection",
+   "module": "states",
+   "role": "All roles",
+   "purpose": "No connection.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "",
+   "states": "Offline",
+   "perm": "Any",
+   "name": "Offline",
+   "new": false,
+   "v1_ref": "71",
+   "improved": [],
+   "destinations": [
+    "CheckInDetails",
+    "Home"
+   ],
+   "entry_points": [
+    "StatesGallery"
+   ],
+   "broken": []
+  },
+  {
+   "title": "Session timed out",
+   "module": "states",
+   "role": "All roles",
+   "purpose": "Session timed out.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "",
+   "states": "Expired",
+   "perm": "Any",
+   "name": "SessionExpired",
+   "new": false,
+   "v1_ref": "35",
+   "improved": [],
+   "destinations": [
+    "Home",
+    "SignIn"
+   ],
+   "entry_points": [
+    "StatesGallery"
+   ],
+   "broken": []
+  },
+  {
+   "name": "LoadingState",
+   "title": "Loading state",
+   "module": "states",
+   "role": "All roles",
+   "purpose": "Pattern for any list while data loads.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "",
+   "states": "Loading",
+   "perm": "Any",
+   "new": true,
+   "destinations": [
+    "Conversations",
+    "Home",
+    "MyTrips",
+    "Profile",
+    "Search"
+   ],
+   "entry_points": [
+    "StatesGallery"
+   ],
+   "broken": []
+  },
+  {
+   "name": "EmptyState",
+   "title": "Empty state",
+   "module": "states",
+   "role": "All roles",
+   "purpose": "Pattern for an empty list with one clear next step.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "",
+   "states": "Empty",
+   "perm": "Any",
+   "new": true,
+   "destinations": [
+    "Conversations",
+    "Home",
+    "MyTrips",
+    "Profile",
+    "Search"
+   ],
+   "entry_points": [
+    "StatesGallery"
+   ],
+   "broken": []
+  },
+  {
+   "name": "ProcessingState",
+   "title": "Pending / processing state",
+   "module": "states",
+   "role": "All roles",
+   "purpose": "In-flight state for actions that wait on a server.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "",
+   "states": "Pending",
+   "perm": "Any",
+   "new": true,
+   "destinations": [],
+   "entry_points": [
+    "StatesGallery"
+   ],
+   "broken": []
+  },
+  {
+   "name": "RejectedState",
+   "title": "Rejected state",
+   "module": "states",
+   "role": "All roles",
+   "purpose": "Pattern for a declined request with the reason and a way forward.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "",
+   "states": "Rejected",
+   "perm": "Any",
+   "new": true,
+   "destinations": [
+    "Conversations",
+    "TeamDashboard",
+    "TeamSearch"
+   ],
+   "entry_points": [
+    "StatesGallery"
+   ],
+   "broken": []
+  },
+  {
+   "name": "ExpiredState",
+   "title": "Expired state",
+   "module": "states",
+   "role": "All roles",
+   "purpose": "Pattern for expired invites, links and offers.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "",
+   "states": "Expired",
+   "perm": "Any",
+   "new": true,
+   "destinations": [
+    "Main",
+    "SignIn",
+    "SupportNew"
+   ],
+   "entry_points": [
+    "StatesGallery"
+   ],
+   "broken": []
+  },
+  {
+   "name": "ConfirmState",
+   "title": "Confirmation dialog",
+   "module": "states",
+   "role": "All roles",
+   "purpose": "Pattern for confirming risky or hard to undo actions.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "",
+   "states": "Confirmation",
+   "perm": "Any",
+   "new": true,
+   "destinations": [
+    "Autopay",
+    "FinOverview"
+   ],
+   "entry_points": [
+    "StatesGallery"
+   ],
+   "broken": []
+  },
+  {
+   "name": "RetryState",
+   "title": "Retry state",
+   "module": "states",
+   "role": "All roles",
+   "purpose": "Pattern for a failed load with a retry.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "",
+   "states": "Error, retrying",
+   "perm": "Any",
+   "new": true,
+   "destinations": [
+    "FinOverview"
+   ],
+   "entry_points": [
+    "StatesGallery"
+   ],
+   "broken": []
+  },
+  {
+   "name": "MaintenanceMode",
+   "title": "Maintenance mode",
+   "module": "states",
+   "role": "All roles",
+   "purpose": "What members see during planned downtime.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "",
+   "states": "Maintenance",
+   "perm": "Any",
+   "new": true,
+   "destinations": [
+    "UrgentIssue"
+   ],
+   "entry_points": [
+    "StatesGallery"
+   ],
+   "broken": []
+  },
+  {
+   "name": "StatesGallery",
+   "title": "App states gallery",
+   "module": "states",
+   "role": "Product team",
+   "purpose": "Index of all state patterns for the team and developers.",
+   "priority": "P1",
+   "scope": "Core",
+   "data": "",
+   "states": "",
+   "perm": "Internal",
+   "new": true,
+   "destinations": [
+    "AccountRestricted",
+    "ConfirmState",
+    "EmptyState",
+    "ErrorScreen",
+    "ExpiredState",
+    "LoadingState",
+    "MaintenanceMode",
+    "NoAccess",
+    "NoResults",
+    "Offline",
+    "PaymentConfirmation",
+    "ProcessingState",
+    "RejectedState",
+    "RetryState",
+    "SessionExpired"
+   ],
+   "entry_points": [
+    "DemoHub"
+   ],
+   "broken": []
+  },
+  {
+   "title": "Appearance",
+   "module": "settings",
+   "role": "All roles",
+   "purpose": "Light, dark or system theme.",
+   "priority": "P2",
+   "scope": "Core",
+   "data": "",
+   "states": "",
+   "perm": "Own account",
+   "name": "Appearance",
+   "new": false,
+   "v1_ref": "27",
+   "improved": [],
+   "destinations": [
+    "Profile"
+   ],
+   "entry_points": [
+    "Profile"
+   ],
+   "broken": []
+  },
+  {
+   "title": "Account",
+   "module": "settings",
+   "role": "All roles",
+   "purpose": "Account menu.",
+   "priority": "P0",
+   "scope": "Core",
+   "data": "",
+   "states": "",
+   "perm": "Own account",
+   "name": "Profile",
+   "new": false,
+   "v1_ref": "17",
+   "improved": [
+    "Version label",
+    "Tab bar now opens My trips and Inbox"
+   ],
+   "destinations": [
+    "Appearance",
+    "Contact",
+    "Conversations",
+    "FAQ",
+    "Home",
+    "HostHome",
+    "LegalDoc",
+    "MyTrips",
+    "Notifications",
+    "Payments",
+    "Saved",
+    "Search",
+    "Security"
+   ],
+   "entry_points": [
+    "ActiveStay",
+    "AppealSent",
+    "Appearance",
+    "Contact",
+    "Conversations",
+    "CurrentTenants",
+    "DocumentCenter",
+    "EarningsHistory",
+    "EmptyState",
+    "FAQ",
+    "FinOverview",
+    "Home",
+    "HostEarnings",
+    "HostHome",
+    "HostMaintInbox",
+    "HostPerformance",
+    "HostReservations",
+    "HostReviews",
+    "Invoices",
+    "ListingApprovalStatus",
+    "LoadingState",
+    "MaintDashboard",
+    "MaintDetail",
+    "MaintHistory",
+    "MyTrips",
+    "NotificationCenter",
+    "NotificationPrefs",
+    "Notifications",
+    "PaymentMethods",
+    "PayoutDetail",
+    "Payouts",
+    "Portfolio",
+    "PrivacyPrefs",
+    "PropertyDashboard",
+    "ProtectionOverview",
+    "RecentlyViewed",
+    "RefundStatus",
+    "RelocationDashboard",
+    "Saved",
+    "SavedSearches",
+    "Search",
+    "Security",
+    "SignedAgreements",
+    "Transactions",
+    "Trip",
+    "UpcomingDepartures",
+    "UpcomingPayments",
+    "VerificationRejected"
+   ],
+   "broken": []
+  },
+  {
+   "name": "DemoHub",
+   "title": "Prototype role switcher",
+   "module": "demo",
+   "role": "Product team",
+   "purpose": "Switch between athlete, host, team and admin views in the prototype.",
+   "priority": "P0",
+   "scope": "Prototype",
+   "data": "",
+   "states": "",
+   "perm": "Prototype only",
+   "new": true,
+   "destinations": [
+    "AdminDashboard",
+    "AdminQueues",
+    "AdminRestricted",
+    "DemoEvents",
+    "DocumentCenter",
+    "FinOverview",
+    "Home",
+    "HostEarnings",
+    "HostHome",
+    "HostMaintInbox",
+    "MessagingPolicy",
+    "MyTrips",
+    "Portfolio",
+    "RelocationDashboard",
+    "StatesGallery",
+    "TeamAssignments",
+    "TeamBudget",
+    "TeamDashboard"
+   ],
+   "entry_points": [
+    "DemoEvents"
+   ],
+   "broken": []
+  },
+  {
+   "name": "DemoEvents",
+   "title": "Event-triggered screens",
+   "module": "demo",
+   "role": "Product team",
+   "purpose": "Direct links to screens that a notification or system event opens.",
+   "priority": "P1",
+   "scope": "Prototype",
+   "data": "",
+   "states": "",
+   "perm": "Prototype only",
+   "new": true,
+   "destinations": [
+    "AccountRecovery",
+    "AdminPropertyReject",
+    "BlockUser",
+    "BookingAccepted",
+    "ChangeDates",
+    "DeletionConfirmed",
+    "DemoHub",
+    "DisputedBooking",
+    "DuplicateAccount",
+    "HostAgreements",
+    "LeasePending",
+    "ListingCorrection",
+    "ListingPreview",
+    "MoreInfoNeeded",
+    "OwnershipProof",
+    "PaymentFailed",
+    "PayoutFailure",
+    "PhotosLocked",
+    "ProtectClaim",
+    "PushPermission",
+    "RecentlyViewed",
+    "RefundRequest",
+    "RelocCompleted",
+    "RelocUpcoming",
+    "RequestDeclined",
+    "RequestDetails",
+    "RequestExpired",
+    "ResumeSignup",
+    "SecurityActivity",
+    "SignInLocked",
+    "StrikeNotice",
+    "TeamAthleteApproval",
+    "TeamDepartures",
+    "TeamEmergencyReloc",
+    "TeamInvite",
+    "TeamReassign"
+   ],
+   "entry_points": [
+    "DemoHub"
+   ],
+   "broken": []
+  }
+ ]
+}

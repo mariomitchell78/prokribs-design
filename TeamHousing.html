@@ -3,20 +3,21 @@
 <head>
 <meta charset="utf-8">
 <title>Team housing</title>
+<script>window.PK_WIRE = {"Previous month": {"toast": "The prototype shows one sample month. The app pages through months here."}, "Next month": {"toast": "The prototype shows one sample month. The app pages through months here."}, "Add photos": {"toast": "Photo added. Uploads are simulated in the prototype."}, "Add photo": {"toast": "Photo added. Uploads are simulated in the prototype."}, "Download PDF": {"toast": "PDF download is simulated in the prototype."}};</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="stylesheet" href="frame.css">
 <script src="runtime.js"></script>
 <script src="frame.js" defer></script>
 </head>
 <body>
-<div class="pk-bar"><a href="index.html">All screens</a><span>22 Team housing</span><button type="button" class="pk-toggle" onclick="pkSetTheme(pkTheme() === 'Light' ? 'Dark' : 'Light')">Switch to <script>document.write(pkTheme() === "Light" ? "dark" : "light")</script> mode</button></div>
+<div class="pk-bar"><a href="index.html">All screens</a><span>Team housing</span><button type="button" class="pk-toggle" onclick="pkSetTheme(pkTheme() === 'Light' ? 'Dark' : 'Light')">Switch theme</button></div>
 <x-dc>
 <helmet>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
 <style>body{margin:0}a{color:var(--pk-accent-text);text-decoration:none}a:hover{opacity:0.85}</style>
 </helmet>
 <div style="{{vars}} width: 390px; height: 844px; box-sizing: border-box; background: var(--pk-bg); color: var(--pk-text); font-family: Inter, system-ui, sans-serif; display: flex; flex-direction: column; padding: 56px 20px 30px; gap: 16px">
-<div style="display: flex; flex-direction: column; gap: 2px"><div style="font-size: 13px; color: var(--pk-muted)">[Team] · 2027 season</div><h1 style="margin: 0; font-family: Outfit, Inter, sans-serif; font-weight: 700; letter-spacing: -0.5px; font-size: 26px">Team housing</h1></div>
+<div style="display: flex; flex-direction: column; gap: 2px"><div style="font-size: 13px; color: var(--pk-muted)">Las Vegas Sentinels · 2027 season</div><h1 style="margin: 0; font-family: Outfit, Inter, sans-serif; font-weight: 700; letter-spacing: -0.5px; font-size: 26px">Team housing</h1></div>
 <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px">
 <div style="padding: 12px; border-radius: 14px; background: var(--pk-card)"><div style="font-size: 22px; font-weight: 700; color: var(--pk-success)">11</div><div style="font-size: 12px; color: var(--pk-muted)">Housed</div></div>
 <div style="padding: 12px; border-radius: 14px; background: var(--pk-card)"><div style="font-size: 22px; font-weight: 700; color: var(--pk-accent-text)">4</div><div style="font-size: 12px; color: var(--pk-muted)">Searching</div></div>
@@ -32,7 +33,7 @@
 </sc-for>
 </div>
 <div style="font-size: 12px; line-height: 1.5; color: var(--pk-muted)">You see housing status only. Payments, addresses and messages stay private to each player.</div>
-<a href="TeamHousing.html" style="margin-top: auto; display: flex; align-items: center; justify-content: center; height: 54px; border-radius: 14px; background: var(--pk-accent); color: var(--pk-on-accent); font-weight: 700; font-size: 16px">Invite players</a>
+<a href="TeamInviteAthlete.html" style="margin-top: auto; display: flex; align-items: center; justify-content: center; height: 54px; border-radius: 14px; background: var(--pk-accent); color: var(--pk-on-accent); font-weight: 700; font-size: 16px">Invite players</a>
 </div>
 </x-dc>
 <script type="text/x-dc" data-dc-script data-props='{"theme":{"editor":"enum","options":["Dark","Light"],"default":"Dark"},"$preview":{"width":390,"height":844}}'>
