@@ -25,10 +25,10 @@ Every screen reads colors from CSS variables (--pk-*). The theme prop (Dark or L
 | muted | #5A616C | #A1A8B3 | Secondary text |
 | accent | #268EF1 | #268EF1 | Primary buttons, selection |
 | on-accent | #000000 | #000000 | Text on accent |
-| accent-text | #1A6FC4 | #5AAAF5 | Links and accent text that must pass contrast |
+| accent-text | #1765B3 | #5AAAF5 | Links and accent text that must pass contrast |
 | accent-soft | #E3F0FD | #10233A | Accent backgrounds |
-| success / success-soft | #1F8A55 / #E2F5EA | #5FD3A0 / #12301F | Paid, verified, approved |
-| warning / warning-soft | #A65F00 / #FFF1DD | #F5A54A / #3A2810 | Pending, due soon, decision pending |
+| success / success-soft | #18774A / #E2F5EA | #5FD3A0 / #12301F | Paid, verified, approved |
+| warning / warning-soft | #985700 / #FFF1DD | #F5A54A / #3A2810 | Pending, due soon, decision pending |
 | danger / danger-soft | #C0392B / #FDE7E4 | #FF8A80 / #3A1616 | Failed, rejected, destructive |
 
 ## Type
