@@ -51,7 +51,7 @@ def index_html(screens, modules, journeys, improved):
     n_new = sum(1 for s in screens if s["new"])
     n_core = sum(1 for s in screens if s.get("scope") == "Core")
     mods = sorted({s["module"] for s in screens})
-    roles = ["Athlete", "Host", "Team staff", "Administrator", "All roles", "Product team"]
+    roles = ["Athlete", "Host", "Team housing coordinator", "Administrator", "Restricted administrator", "All roles", "Product team"]
     opt = lambda vals, lab: "".join(f'<option value="{v}">{lab(v)}</option>' for v in vals)
     jl = "".join(f'<a class="jc" href="journeys.html#{j}"><b>{t}</b><span>{r} · {len(st)} steps</span></a>' for j, t, r, st in journeys)
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">

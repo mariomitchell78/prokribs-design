@@ -69,7 +69,7 @@ EXISTING = {
     'SignUp': dict(title='02 Create account', module='auth', role='All roles', purpose='Create an account and pick a role.', priority='P0', scope='Core', data='Name, email, phone, role', states='Validation errors, duplicate', perm='Public'),
     'StrikeNotice': dict(title='56 Strike notice', module='trust', role='Athlete', purpose='A strike was recorded.', priority='P1', scope='Core', data='Strike', states='', perm='Athlete'),
     'Support': dict(title='16 Help', module='comms', role='All roles', purpose='Help hub.', priority='P0', scope='Core', data='', states='', perm='Any'),
-    'TeamHousing': dict(title='22 Team housing', module='team', role='Team staff', purpose='Roster housing status.', priority='P0', scope='Core', data='Roster status', states='', perm='Team staff'),
+    'TeamHousing': dict(title='22 Team housing', module='team', role='Team housing coordinator', purpose='Roster housing status.', priority='P0', scope='Core', data='Roster status', states='', perm='Team housing coordinator'),
     'TeamInvite': dict(title='40 Team staff invite', module='team', role='Athlete', purpose='Accept a team staff invite.', priority='P1', scope='Core', data='', states='', perm='Invitee'),
     'Trip': dict(title='13 Trip', module='stay', role='Athlete', purpose='Upcoming or active trip hub.', priority='P0', scope='Core', data='Booking', states='', perm='Booking athlete'),
     'TwoStep': dict(title='32 Two step code', module='auth', role='All roles', purpose='Two step code at sign in.', priority='P0', scope='Core', data='Code', states='Wrong code', perm='Signing in user'),

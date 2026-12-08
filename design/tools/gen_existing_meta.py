@@ -1,6 +1,6 @@
 """Writes existing_meta.py with full metadata for the 78 V1 screens."""
 from existing_meta import EXISTING
-A, H, T, AD, ALL, AH = "Athlete", "Host", "Team staff", "Administrator", "All roles", "Athlete, Host"
+A, H, T, AD, ALL, AH = "Athlete", "Host", "Team housing coordinator", "Administrator", "All roles", "Athlete, Host"
 M = {
  "Main": ("auth", ALL, "Welcome and entry to sign up or sign in.", "P0", "", "First launch", "Public"),
  "SignUp": ("auth", ALL, "Create an account and pick a role.", "P0", "Name, email, phone, role", "Validation errors, duplicate", "Public"),
@@ -72,7 +72,7 @@ M = {
  "ConnectPayouts": ("finance", H, "Set up payouts with Stripe Connect.", "P0", "Payout account (simulated)", "", "Host"),
  "Payouts": ("finance", H, "Payout list.", "P1", "Payouts", "", "Host"),
  "DamageClaim": ("maint", H, "File a damage claim.", "P1", "Claim", "", "Host"),
- "TeamHousing": ("team", T, "Roster housing status.", "P0", "Roster status", "", "Team staff"),
+ "TeamHousing": ("team", T, "Roster housing status.", "P0", "Roster status", "", "Team housing coordinator"),
  "TeamInvite": ("team", A, "Accept a team staff invite.", "P1", "", "", "Invitee"),
  "AdminDashboard": ("admin", AD, "Admin overview.", "P0", "Counts", "", "Admin"),
  "AdminVerify": ("admin", AD, "Verify a member.", "P0", "Verification", "", "Admin"),
