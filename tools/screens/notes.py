@@ -123,8 +123,8 @@ LIGHT_NOTE = dict(file="Note_LightMode", key="brandL", kicker="Light mode", tone
 THEME = '''  pkTheme(mode) {
     const T = mode === 'Light' ? {
       bg: '#F5F6F8', card: '#FFFFFF', card2: '#EEF0F3', line: '#DDE1E6', divider: '#ECEEF1',
-      text: '#0A0B0D', muted: '#5A616C', accent: '#268EF1', 'on-accent': '#000000', 'accent-text': '#1A6FC4',
-      'accent-soft': '#E3F0FD', success: '#1F8A55', 'success-soft': '#E2F5EA', warning: '#A65F00', 'warning-soft': '#FFF1DD',
+      text: '#0A0B0D', muted: '#5A616C', accent: '#268EF1', 'on-accent': '#000000', 'accent-text': '#1765B3',
+      'accent-soft': '#E3F0FD', success: '#18774A', 'success-soft': '#E2F5EA', warning: '#985700', 'warning-soft': '#FFF1DD',
       danger: '#C0392B', 'danger-soft': '#FDE7E4'
     } : {
       bg: '#0A0B0D', card: '#16181C', card2: '#1E2126', line: '#2A2E35', divider: '#22252B',
@@ -204,7 +204,7 @@ def write_note(n, theme_default="Dark"):
         data["foot"] = n["foot"]
     if n.get("kind") == "brand":
         data["swatches"] = [{"name": a, "hex": b} for a, b in [
-            ("Brand blue", "#268EF1"), ("Black", "#0A0B0D"), ("White", "#FFFFFF"), ("Link, light", "#1A6FC4"),
+            ("Brand blue", "#268EF1"), ("Black", "#0A0B0D"), ("White", "#FFFFFF"), ("Link, light", "#1765B3"),
             ("Dark card", "#16181C"), ("Light bg", "#F5F6F8"), ("Muted, dark", "#A1A8B3"), ("Muted, light", "#5A616C")]]
     props = {"theme": {"editor": "enum", "options": ["Dark", "Light"], "default": theme_default},
              "$preview": {"width": W, "height": h}}
